@@ -53,7 +53,7 @@
   <div class="hero-bg" aria-hidden="true"><span class="c1"></span><span class="c2"></span><span class="glow"></span></div>
   <div class="wrap hero-main">
     <div class="hero-copy">
-      <a class="pill" href="changelog.html" id="pill"><span class="pill-v" id="pill-v">New</span><span id="pill-t">CEA’s rank pictures and tidier pop-ups</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="pill" href="changelog.html" id="pill"><span class="pill-v" id="pill-v">New</span><span id="pill-t">People as cards and activities on a timeline</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
       <h1><span class="l1">A clearer way</span> <span class="l2">around <em>CEA</em></span></h1>
       <p class="lede">CEA Atlas is a browser extension that gives the Cadet Enterprise Application clearer, faster screens. CEA still runs underneath: it signs you in, decides what you can see, checks what you type and saves it.</p>
       <div class="get">
@@ -222,6 +222,11 @@
       <p class="intro">After each update, CEA Atlas opens a short What's new page of its own, once. The full list of changes for every version is on the <a href="changelog.html">What's new page</a>.</p>
       <div class="news">
         <article class="nv reveal">
+          <span class="vb">0.27</span>
+          <h3>Cards and a timeline</h3>
+          <p>People can show as cards with a face or initials, and activities on a timeline with a band for each unit. Beside both lists, a panel adds up what a search found. Press a count to narrow the search to it.</p>
+        </article>
+        <article class="nv reveal">
           <span class="vb">0.26</span>
           <h3>CEA's own rank pictures</h3>
           <p>Ranks use the picture CEA holds for them, across lists, records, the service record and attendance, fetched once and kept in your browser. System admins also get two tools of their own: one finds stuck work, the other puts permissions in plain words.</p>
@@ -230,11 +235,6 @@
           <span class="vb">0.25</span>
           <h3>Tasks and pop-ups that fit</h3>
           <p>Tasks and notifications have a new box, and every other pop-up has the same look. The task box no longer scrolls sideways, and buttons on a phone share a row instead of running off the side.</p>
-        </article>
-        <article class="nv reveal">
-          <span class="vb">0.24</span>
-          <h3>Plans and the roll</h3>
-          <p>Activity details opens on one page with everything in the plan, and what still needs finishing at the top. Mark at the door is a full-screen roll for a phone, tablet or laptop: tap people as they arrive, and nothing is saved until you press Save.</p>
         </article>
       </div>
       <p class="more"><a class="btn btn-soft" href="changelog.html">See every change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></p>
@@ -262,20 +262,38 @@
   </section>
 
   <section id="install">
+    <div class="wrap">
+      <p class="eyebrow">Install</p>
+      <h2>Install it</h2>
+      <div class="choose" id="choose" hidden>
+        <article class="pick reveal">
+          <span class="ptag">Store version</span>
+          <h3>From the Chrome Web Store</h3>
+          <p class="pv" id="pick-store-v">Updates itself</p>
+          <p>Installs in one click, and your browser keeps it up to date. Google reviews each update before it goes out, so the store is often a version or two behind.</p>
+          <a class="btn btn-main" id="pick-store" href="#" target="_blank" rel="noopener"><span id="pick-store-label">Add to Chrome</span></a>
+        </article>
+        <article class="pick edge reveal">
+          <span class="ptag">Bleeding edge</span>
+          <h3>The newest, from the zip</h3>
+          <p class="pv" id="pick-zip-v">Newest version</p>
+          <p>New features as soon as they're built, before the store has them. That also means less testing: the newest screens may only have been tried on made-up data. It takes four steps to add, once, and it tells you when there's a newer one.</p>
+          <a class="btn btn-soft" id="pick-zip" href="download/cea-atlas.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg><span>Download the zip</span></a>
+        </article>
+      </div>
+    </div>
     <div class="wrap how">
       <div>
-        <p class="eyebrow">Install</p>
-        <h2>Install it</h2>
         <div id="store-steps" hidden>
           <p class="intro">CEA Atlas is on the Chrome Web Store. Your browser installs it and keeps it up to date.</p>
           <ol class="steps">
-            <li><b>Select <span id="store-label">Add to Chrome</span></b> at the top of this page. The store opens.</li>
+            <li><b>Select <span id="store-label">Add to Chrome</span></b> on this page. The store opens.</li>
             <li><b>Select Add to Chrome</b> on the store page, then <b>Add extension</b>.</li>
             <li><b>Open or reload CEA.</b></li>
           </ol>
           <p class="note" id="store-behind" hidden></p>
           <p class="note">Added it from the zip before? Remove that copy on the extensions page first, so you don't have two.</p>
-          <p class="note"><a href="#zip-steps" id="zip-toggle">Can't use the store, or want the newest version now? Install from the zip instead.</a></p>
+          <p class="note"><a href="#zip-steps" id="zip-toggle">See the four steps for the zip</a></p>
         </div>
         <div id="zip-steps">
           <p class="intro">Browsers only install in one click from their own stores. From the zip it takes four steps, once.</p>
@@ -440,10 +458,14 @@
     $('how').hidden = true;
     $('store-steps').hidden = false; $('zip-steps').hidden = true;
     $('update-store').hidden = false; $('update-zip').hidden = true;
-    $('zip-toggle').addEventListener('click', e => {
-      e.preventDefault(); $('zip-steps').hidden = false; $('update-zip').hidden = false; e.target.parentNode.hidden = true;
-      $('zip-steps').scrollIntoView();
-    });
+    const showZip = () => { $('zip-steps').hidden = false; $('update-zip').hidden = false; $('zip-toggle').parentNode.hidden = true; };
+    $('zip-toggle').addEventListener('click', e => { e.preventDefault(); showZip(); $('zip-steps').scrollIntoView(); });
+    // Two cards: the store version, and the newest from the zip.
+    $('choose').hidden = false; document.querySelector('.again').hidden = true;
+    $('pick-store').href = store; $('pick-store-label').textContent = 'Add to ' + where;
+    $('pick-zip').href = S.download;
+    if (S.storeVersion) $('pick-store-v').textContent = 'Version ' + S.storeVersion;
+    $('pick-zip').addEventListener('click', () => { remember('installed'); showZip(); $('zip-steps').classList.add('focus'); setTimeout(() => $('zip-steps').scrollIntoView({ behavior: 'smooth' }), 300); });
   }
 
   // Install prompt: shown on a computer with a Chromium browser. It stops after someone downloads
@@ -518,6 +540,7 @@
     let version = '';
     try { version = (await manifestFrom(buf)).version || ''; } catch { /* still downloadable */ }
     if (version) (store ? alt : get).setAttribute('download', 'CEA Atlas ' + version + '.zip');
+    if (version && store && !mobile) { $('pick-zip-v').textContent = 'Version ' + version; $('pick-zip').setAttribute('download', 'CEA Atlas ' + version + '.zip'); }
     if (version) meta.dataset.version = version;
     const parts = [];
     if (version) { const s = document.createElement('strong'); s.textContent = 'Version ' + version; parts.push(s); }
@@ -529,7 +552,7 @@
     if (store && !mobile && sv && version && newer(version, sv)) {
       const s = document.createElement('strong'); s.textContent = 'Store: version ' + sv;
       meta.replaceChildren(s, document.createTextNode('. The newest, ' + version + ', is in the zip (' + size(buf.byteLength) + '). Chrome, Edge, Brave and other Chromium browsers on a computer.'));
-      const b = $('store-behind'); b.hidden = false;
+      const b = $('store-behind');
       b.textContent = 'The store has version ' + sv + ' for now, and the newest is ' + version + '. Some features on this page are only in the zip until the store catches up. Store copies update by themselves when it does.';
     }
     if (version) fetch('version.json', { cache: 'no-store' }).then(v => v.json()).then(v => {
