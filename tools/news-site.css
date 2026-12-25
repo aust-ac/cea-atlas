@@ -1,0 +1,18 @@
+/* The website's own parts. The rest is the extension's What's new page, copied by tools/news.py. */
+.mast a{color:inherit;text-decoration:none;display:inherit;align-items:inherit;gap:inherit}
+.hero .btn.line{color:#fff}
+.every{display:grid;gap:10px;margin-top:22px}
+.all{border:1px solid var(--line);border-radius:9px;background:var(--surface)}
+.all>summary,.more .all>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;width:auto;min-height:52px;margin:0;padding:8px 18px;font-weight:650;border:0;border-radius:9px;background:none}
+.all>summary::-webkit-details-marker{display:none}
+.all>summary span{display:grid;gap:2px}.all>summary small{font-weight:450;color:var(--muted);font-size:.88em}
+.all>summary svg,.more .all>summary svg{width:15px;height:15px;fill:currentColor;flex:none}
+.all>summary svg:last-child{margin-left:auto;transition:rotate .3s var(--ease)}
+.all>summary svg:not(:last-child){rotate:0deg!important}.all[open]>summary svg:last-child{rotate:180deg}
+.all>summary:hover,.more .all>summary:hover{color:var(--mark);border:0}
+.all ul{margin:0;padding:4px 22px 18px 42px;display:grid;gap:10px;line-height:1.5}
+.all ul ul{padding:8px 0 0 22px;gap:6px}
+.all code{font-size:.9em;background:var(--tint);border-radius:4px;padding:1px 5px}
+.foot .links{border:0;padding:0;margin:0}.foot a{color:#fff}
+#log{width:min(860px,100% - 40px);margin:40px auto}#log .entry{margin-bottom:32px}
+@media (max-width:800px){.all ul{padding-left:34px;padding-right:16px}}

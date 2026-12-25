@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-AU">
+<html lang="en-AU" data-version="0.52.0">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,26 +10,90 @@
 <meta name="theme-color" content="#0b1b33">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="icon" href="img/icon.png" sizes="128x128">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="news/news.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to the page</a>
-<header class="top">
-  <div class="wrap bar">
-    <a class="brand" href="./"><img src="img/icon.svg" alt="" width="36" height="36"><span class="word">CEA Atlas</span></a>
-    <span class="tag">Independent and unofficial</span>
-    <nav aria-label="Site"><a href="./#features">Features</a><a href="./#tour">Tour</a><a href="changelog.html" aria-current="page">What's new</a><a href="./#install">Install</a><a href="privacy.html">Privacy</a></nav>
-  </div>
-</header>
-<div class="page-head">
-  <div class="hero-bg" aria-hidden="true"><span class="c1"></span><span class="glow"></span></div>
-  <div class="wrap lead"><h1>What's new</h1><p>Changes in each version of CEA Atlas, newest first. CEA Atlas also shows you the main ones, once, after it updates. <a href="./#install">Get the latest version</a>.</p></div>
-</div>
-<main class="wrap log" id="main">
-  <nav class="log-nav" aria-label="Versions"><p>Versions</p><ol><li><a href="#v0.45.0">0.45.0</a></li><li><a href="#v0.44.0">0.44.0</a></li><li><a href="#v0.43.0">0.43.0</a></li><li><a href="#v0.42.0">0.42.0</a></li><li><a href="#v0.41.1">0.41.1</a></li><li><a href="#v0.41.0">0.41.0</a></li><li><a href="#v0.40.1">0.40.1</a></li><li><a href="#v0.40.0">0.40.0</a></li><li><a href="#v0.39.0">0.39.0</a></li><li><a href="#v0.38.0">0.38.0</a></li><li><a href="#v0.37.0">0.37.0</a></li><li><a href="#v0.36.0">0.36.0</a></li><li><a href="#v0.35.0">0.35.0</a></li><li><a href="#v0.34.1">0.34.1</a></li><li><a href="#v0.34.0">0.34.0</a></li><li><a href="#v0.33.2">0.33.2</a></li><li><a href="#v0.33.1">0.33.1</a></li><li><a href="#v0.33.0">0.33.0</a></li><li><a href="#v0.32.0">0.32.0</a></li><li><a href="#v0.31.0">0.31.0</a></li><li><a href="#v0.30.0">0.30.0</a></li><li><a href="#v0.29.0">0.29.0</a></li><li><a href="#v0.28.0">0.28.0</a></li><li><a href="#v0.27.0">0.27.0</a></li><li><a href="#v0.26.3">0.26.3</a></li><li><a href="#v0.26.2">0.26.2</a></li><li><a href="#v0.26.1">0.26.1</a></li><li><a href="#v0.26.0">0.26.0</a></li><li><a href="#v0.25.0">0.25.0</a></li><li><a href="#v0.24.0">0.24.0</a></li><li><a href="#v0.23.0">0.23.0</a></li><li><a href="#v0.22.0">0.22.0</a></li><li><a href="#v0.21.0">0.21.0</a></li><li><a href="#v0.20.1">0.20.1</a></li><li><a href="#v0.20.0">0.20.0</a></li><li><a href="#v0.19.0">0.19.0</a></li><li><a href="#v0.18.0">0.18.0</a></li><li><a href="#v0.17.0">0.17.0</a></li><li><a href="#v0.16.0">0.16.0</a></li><li><a href="#v0.15.3">0.15.3</a></li><li><a href="#v0.15.2">0.15.2</a></li><li><a href="#v0.15.1">0.15.1</a></li><li><a href="#v0.15.0">0.15.0</a></li><li><a href="#v0.14.0">0.14.0</a></li><li><a href="#v0.13.0">0.13.0</a></li><li><a href="#v0.12.0">0.12.0</a></li><li><a href="#v0.11.1">0.11.1</a></li></ol></nav>
-  <div class="vers">
-    <article class="ver" id="v0.45.0">
-      <h2><span class="vb">0.45.0</span>Every remaining screen <small>Latest</small></h2>
+  <header class="hero">
+    <div class="scene" aria-hidden="true"></div>
+    <div class="in">
+      <p class="mast"><a href="./"><i class="logo" aria-hidden="true"></i><span>CEA Atlas <small>Unofficial</small></span></a></p>
+      <h1>What’s new</h1>
+      <p class="lead" id="lead"><b>Version 0.52.0.</b> What changed, newest first, each with its full list.</p>
+      <p class="acts"><a class="btn high" href="./#install">Get version 0.52.0</a> <a class="btn line" href="./">About CEA Atlas</a></p>
+    </div>
+  </header>
+  <main id="main"></main>
+  <div id="log">
+    <article class="entry" id="v0.52.0" data-v="0.52">
+      <h2><span class="vb">0.52.0</span></h2>
+      <ul>
+      <li><b>Duty roster board.</b> One day of an activity's roster at a time, with a row for each group or each duty. It marks groups with two duties at once and duties that look like they're missing a shift. A button checks who is in two groups that are on at the same time. A page a day to print, and Excel.</li>
+<li><b>My path.</b> The way to a cadet's next rank as a trail, with what's done and what's left. Cadets can add their own steps. Prints on one page.</li>
+<li><b>Why can't I do this?</b> Every action on a person's record says what it's for. When CEA refuses one, the reason shows under it, with what to do next where Atlas knows.</li>
+<li><b>Duty roster in Atlas builder.</b> Pick any activity you can open.</li>
+<li><b>Fixed:</b> movement on several newer screens wasn't playing.</li>
+<li><b>Help.</b> Three new guides.</li>
+    </ul>
+    </article>
+    <article class="entry" id="v0.51.0" data-v="0.51">
+      <h2><span class="vb">0.51.0</span></h2>
+      <ul>
+      <li><b>Who holds what.</b> A unit's qualifications on one grid, or one qualification at a time with who has it and who doesn't. It marks what runs out soon and what has run out. PDF and Excel.</li>
+<li><b>Promotion board sheet.</b> On Ready for promotion. A line for each cadet, with time in rank, what they hold, what's missing and room to write. In name order, with no scores.</li>
+<li><b>After the activity.</b> How it went, on a page or two: who came, how long it ran, what was learned, and CEA's review. Costs and names only if you tick them. PDF and Excel.</li>
+<li><b>Unit roll by section.</b> Split by the sections and platoons set up in CEA, with a page each if you like.</li>
+<li><b>Fixed:</b> Ready for promotion, Turning 18, the unit roll and your own reports now start on your own unit, where they could ask you to pick it.</li>
+<li><b>Fixed:</b> messages in the corner no longer cover a report's buttons.</li>
+<li><b>Help.</b> Three new guides.</li>
+    </ul>
+    </article>
+    <article class="entry" id="v0.50.0" data-v="0.50">
+      <h2><span class="vb">0.50.0</span></h2>
+      <ul>
+      <li><b>Commander's brief.</b> One unit on one page: strength by rank, who turned up, the next 90 days, and what needs somebody. The quick parts show straight away. The slow parts wait for a button, with a progress bar and a Stop. Prints as one page, with handover pages if you tick them, and opens in Excel.</li>
+<li><b>Unit year in review.</b> A unit's year to play on a big screen at the annual parade, with a poster to match on A4 or A3. Type in awards and last words. Press "Count who came" to add turnout.</li>
+<li><b>Help.</b> Two new guides: Get a one-page brief on a unit, and Show our year at the annual parade.</li>
+    </ul>
+    </article>
+    <article class="entry" id="v0.49.0" data-v="0.49">
+      <h2><span class="vb">0.49.0</span></h2>
+      <ul>
+      <li><b>Ready to run?</b> Everything a unit has coming up on one board, with what's sorted and what isn't: plan, people, risks, first aid, support, consent and approval. Each gap links to the part of CEA that fixes it. Prints as a PDF with a list to tick off, and opens in Excel.</li>
+<li><b>Who could fill this role?</b> CEA's first 20 people who meet a role's rules, asked for once when the button is pressed. Choosing someone fills in CEA's own nominate form, and nothing is saved until Add is pressed there.</li>
+<li><b>Help.</b> A new guide: See what an activity still needs.</li>
+    </ul>
+    </article>
+    <article class="entry" id="v0.48.0" data-v="0.48">
+      <h2><span class="vb">0.48.0</span></h2>
+      <ul>
+      <li><b>Slimmer filters.</b> One search box, one row of small buttons for the filters people use most, and the rest in a drawer behind Filters. The same on every list, with bigger touch areas on phones.</li>
+<li><b>Dates on Activities</b> can be picked by name (this month, next three months, next year) or as two dates.</li>
+<li><b>Same sizes everywhere.</b> Buttons, boxes, text and corners now come from one short list of sizes.</li>
+<li><b>Plainer words</b> where CEA's own drop-downs said "NaN" or "--Choose--".</li>
+    </ul>
+    </article>
+    <article class="entry" id="v0.47.0" data-v="0.47">
+      <h2><span class="vb">0.47.0</span></h2>
+      <ul>
+      <li><b>Year planner.</b> A unit's whole year on one A3 or A4 sheet, the dates as a list, a calendar file for phones, and Excel. Colours by kind of activity, school holidays by state, and usual parade nights pencilled in if CEA doesn't have them yet.</li>
+<li><b>My year.</b> One year in cadets as a poster, and as a full-screen story that plays by itself. Surname, rank and unit can be left off. It says it's a keepsake, not an official document.</li>
+<li><b>Help.</b> Two new guides: Print the year for the wall, and Look back on my year.</li>
+    </ul>
+    </article>
+    <article class="entry" id="v0.46.0" data-v="0.46">
+      <h2><span class="vb">0.46.0</span></h2>
+      <ul>
+      <li><b>Activities.</b> A strip of months over the list, with a bar for how much is on. Press a month to see only that one.</li>
+<li><b>Mark roll.</b> Each roll shows who's here, away and still to mark, and there's a button to the first one still open.</li>
+<li><b>Post activity review.</b> A figure for each place, so it's plain who came and who never confirmed.</li>
+<li><b>Section fronts and Help.</b> A search, and a drawing for each main page. Any number shown is one CEA already sent for Home, so nothing more is asked for.</li>
+<li><b>A person's full record.</b> The parts are in four groups, with the ones opened most at the top.</li>
+<li><b>Home, My details and a person's record.</b> No more tall gaps when one column is shorter.</li>
+<li><b>Fixed.</b> The People side panel fits the window. The gold box around a page's title shows only for people using the keyboard. Turning 18's loading bar uses the theme's colour.</li>
+    </ul>
+    </article>
+    <article class="entry" id="v0.45.0" data-v="0.45">
+      <h2><span class="vb">0.45.0</span>Every remaining screen</h2>
       <ul>
       <li><b>Every remaining screen.</b> My claims, extra days, cashbook statements, activity templates, risk assessments, message moderation, rule sets and workflow definitions.</li>
       <li><b>When CEA sends a fault.</b> The page says so and offers to try again. Before, CEA stayed silent and the page looked as if it was still loading. It also says so if CEA hasn't answered after a minute.</li>
@@ -37,7 +101,7 @@
       <li><b>Fixed.</b> The top box of the unit tree had turned into an oval. The rings in My learning were drawn twice. A menu page with no links could redraw itself over and over.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.44.0">
+    <article class="entry" id="v0.44.0" data-v="0.44">
       <h2><span class="vb">0.44.0</span>Participation, pay claims and strength</h2>
       <ul>
       <li><b>Activity participation.</b> The totals CEA keeps, each month side by side, what's coming up, and every activity by year. For yourself and for people you look after.</li>
@@ -47,14 +111,14 @@
       <li><b>Strength report.</b> Every unit's people against its places, with a search, over and with-room lists, and an Excel download.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.43.0">
+    <article class="entry" id="v0.43.0" data-v="0.43">
       <h2><span class="vb">0.43.0</span>Learning record</h2>
       <ul>
       <li><b>Learning record.</b> Programs and courses someone has finished, with the finish date and a grade or score where CEA has one, and what's under way. It opens from My learning, from someone else's learning page and from Atlas builder. Print it, save it as a PDF or open it in Excel.</li>
       <li><b>Loading is easy to see.</b> Every Atlas report now shows a moving card or bar that says what it's waiting for and how far along it is, and says so if CEA is slow. The roll no longer says "0 people" while it waits.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.42.0">
+    <article class="entry" id="v0.42.0" data-v="0.42">
       <h2><span class="vb">0.42.0</span>Your own report</h2>
       <ul>
       <li><b>Your own report</b>, in Atlas builder. Pick people, activities, leave, applications, units, requests, tasks, invoices, receipts or expenses, then choose the columns, order, groups and rules. <b>Totals</b> counts each group, adds up money and averages days. Print it, save it as a PDF or open it in Excel, and save the design to use again.</li>
@@ -63,7 +127,7 @@
       <li><b>Fixed: the hourly limit.</b> Atlas counted only its last 100 requests, so the limit of 120 an hour never kicked in. It does now.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.41.1">
+    <article class="entry" id="v0.41.1" data-v="0.41">
       <h2><span class="vb">0.41.1</span>Calmer loading and reports</h2>
       <ul>
       <li><b>Fixed: picking an activity or a person.</b> Atlas builder showed a jumble of code while it asked CEA, since 0.40.0. It now shows what it's waiting for with a moving bar, and says so if CEA is slow. Turning 18 and the system admin tools show the same.</li>
@@ -71,7 +135,7 @@
       <li><b>Excel.</b> Reports has a button that saves the list on screen. It replaces CEA's own CSV export and saved searches there, which are still on CEA's version of the page.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.41.0">
+    <article class="entry" id="v0.41.0" data-v="0.41">
       <h2><span class="vb">0.41.0</span>Help on every page</h2>
       <ul>
       <li><b>Help on every page.</b> A line under each page's name says what it's for. About this page opens a panel with what you can do there, what catches people out, step-by-step guides and what CEA's words mean. CEA's own help comes first where it has written any. The panel can stay open and follow along from page to page.</li>
@@ -81,13 +145,13 @@
       <li><b>Forms.</b> They say Still to do until every field CEA needs is filled in. A few fields that had lost their name have it back.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.40.1">
+    <article class="entry" id="v0.40.1" data-v="0.40">
       <h2><span class="vb">0.40.1</span>Unit pickers fixed</h2>
       <ul>
       <li><b>Fixed: unit pickers.</b> In 0.40.0, the unit someone was on was drawn as tall as the whole screen in the list, on Turning 18, Ready for promotion, rolls and every other page with a unit picker. It could still be used, but not comfortably. The same fault reached the marked unit in the unit tree and a few small labels.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.40.0">
+    <article class="entry" id="v0.40.0" data-v="0.40">
       <h2><span class="vb">0.40.0</span>Atlas builder and rolls</h2>
       <ul>
       <li><b>Atlas builder.</b> Every report Atlas makes, on one full screen: rolls, activity pack, service record, Turning 18, Ready for promotion and the applicant tracker. People see only the ones their CEA access allows.</li>
@@ -98,7 +162,7 @@
       <li><b>Fixed: Reports menu.</b> The name of the page you were on couldn't be read.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.39.0">
+    <article class="entry" id="v0.39.0" data-v="0.39">
       <h2><span class="vb">0.39.0</span>Turning 18</h2>
       <ul>
       <li><b>Turning 18.</b> A new page under People. For one unit, with or without its sub-units, it shows who's 18 already, who will be within 30, 60, 90 or 180 days, and who's due by the end of next year. There's a timeline, a list, a PDF and an Excel file.</li>
@@ -108,7 +172,7 @@
       <li><b>Fixed.</b> The Unit snapshot counted too few cadets ageing out, because CEA's own total for that search is only a low estimate.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.38.0">
+    <article class="entry" id="v0.38.0" data-v="0.38">
       <h2><span class="vb">0.38.0</span>Activity pack</h2>
       <ul>
       <li><b>Activity pack.</b> <b>Make a PDF</b> on an activity's overview lays it out on A4 in the service's colours: a cover with the activity's own picture, map, times and contents, then the program, what to bring, food and beds, numbers, staff and roles, groups, support, learning, documents, and each risk before and after what's being done about it.</li>
@@ -119,7 +183,7 @@
       <li><b>Dates in other states.</b> Some answers from CEA give midnight in the server's own time zone, which could show a day early further west. Atlas now reads the day as written, as CEA does.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.37.0">
+    <article class="entry" id="v0.37.0" data-v="0.37">
       <h2><span class="vb">0.37.0</span>Manage learning</h2>
       <ul>
       <li><b>Manage learning</b> is a new screen. The whole program is on the left with what's done and what's left. The right side gives a result, grants an exemption, acknowledges prior learning, or suspends and resumes. It has the same boxes as CEA's eleven forms, and Submit presses CEA's own Submit.</li>
@@ -129,7 +193,7 @@
       <li><b>Workflow history.</b> The drop-downs and section pages said "Member history" and so on. They now say "Member workflow history", and so do the pages themselves. A few long menu names are shorter, such as "Sponsors".</li>
     </ul>
     </article>
-    <article class="ver" id="v0.36.0">
+    <article class="entry" id="v0.36.0" data-v="0.36">
       <h2><span class="vb">0.36.0</span>Drop-downs in the header</h2>
       <ul>
       <li><b>Drop-downs in the header.</b> People, Activities, Learning and Units each open a panel with their best pages first and a line on what each is for. That includes Ready for promotion, the applicant tracker, the activities timeline and the map of units. Pressing the name still opens the main page.</li>
@@ -138,7 +202,7 @@
       <li><b>On phones</b>, the menu button opens the same sections, one at a time, with All pages at the bottom.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.35.0">
+    <article class="entry" id="v0.35.0" data-v="0.35">
       <h2><span class="vb">0.35.0</span>Ready for promotion</h2>
       <ul>
       <li><b>Ready for promotion</b> is a new page under People, for staff CEA lets promote cadets in bulk. Pick a unit and it shows every cadet rank as a step, how many are ready for it, and what CEA asks for.
@@ -150,7 +214,7 @@
       <li>People has a button for it, for the same staff.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.34.1">
+    <article class="entry" id="v0.34.1" data-v="0.34">
       <h2><span class="vb">0.34.1</span>Empty chairs</h2>
       <ul>
       <li><b>Empty chairs</b>, a third tool in the Admin toolbox for system admins. It finds approvals that have nobody to go to.
@@ -161,7 +225,7 @@
         </ul></li>
     </ul>
     </article>
-    <article class="ver" id="v0.34.0">
+    <article class="entry" id="v0.34.0" data-v="0.34">
       <h2><span class="vb">0.34.0</span>Uniform orders</h2>
       <ul>
       <li><b>Uniform orders</b> have a screen of their own. The list can be narrowed by stage, unit or order number. An order shows how far it has got, who it's for, where it's going, the unit's strength, and its items laid out by size with how many were asked for, requisitioned and received. Press a size for its notes and MILIS reference. <b>Copy</b> puts the items on the clipboard for a spreadsheet.</li>
@@ -169,7 +233,7 @@
       <li><b>Pop-ups on older pages</b> are no longer cut off at the bottom when the page inside has scrolled.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.33.2">
+    <article class="entry" id="v0.33.2" data-v="0.33">
       <h2><span class="vb">0.33.2</span>A calmer applicant tracker</h2>
       <ul>
       <li><b>The applicant tracker no longer flashes.</b> Names appear first, with placeholders where the answers will go. Each row fills in without moving, and everyone goes to their group once, at the end.</li>
@@ -179,7 +243,7 @@
       <li><b>Check again</b> keeps the names on show while it reads.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.33.1">
+    <article class="entry" id="v0.33.1" data-v="0.33">
       <h2><span class="vb">0.33.1</span>Workflows that match the number</h2>
       <ul>
       <li><b>Workflows open</b> on the home page opens the workflows you started that are still waiting, so the list matches the number. It used to open everyone's.</li>
@@ -188,7 +252,7 @@
       <li>Running a saved search no longer has your usual starting filters added on top of it.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.33.0">
+    <article class="entry" id="v0.33.0" data-v="0.33">
       <h2><span class="vb">0.33.0</span>The applicant tracker</h2>
       <ul>
       <li><b>The applicant tracker</b> (People &gt; Applicant tracker): everyone who's joining, adults and cadets, with where each one is up to and what they still need.</li>
@@ -200,7 +264,7 @@
       <li>Links to the tracker from Tasks, Applications and the People front page.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.32.0">
+    <article class="entry" id="v0.32.0" data-v="0.32">
       <h2><span class="vb">0.32.0</span>The review after an activity</h2>
       <ul>
       <li><b>The review after an activity, one step at a time:</b> who came, learning, volunteer days, money, documents and how it went. Atlas shows what's done and what CEA still needs before it will take the review.</li>
@@ -210,7 +274,7 @@
       <li>Fixed: after CEA refused to send a learning result, its Submit button stayed off until the page was loaded again.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.31.0">
+    <article class="entry" id="v0.31.0" data-v="0.31">
       <h2><span class="vb">0.31.0</span>A front page for every section</h2>
       <ul>
       <li><b>A front page for every section.</b> People, Units, Learning, Cashbook and the rest open on cards with a picture and a line on what each page is for, instead of a plain list of links. Anything Atlas doesn't know is still listed underneath.</li>
@@ -221,7 +285,7 @@
       <li>Fixed: a section page that isn't in someone's CEA menu showed a loading screen for ever. It now says so.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.30.0">
+    <article class="entry" id="v0.30.0" data-v="0.30">
       <h2><span class="vb">0.30.0</span>Applications, one part at a time</h2>
       <ul>
       <li><b>Applications, one part at a time.</b> A list of parts shows what's done, what's still needed and what's optional. The bar at the foot names what the open part is missing.</li>
@@ -235,7 +299,7 @@
       <li>Fixed: ticks and crosses in some of CEA's tables were blank in pop-ups.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.29.0">
+    <article class="entry" id="v0.29.0" data-v="0.29">
       <h2><span class="vb">0.29.0</span>Tasks like an inbox</h2>
       <ul>
       <li><b>Tasks work like an inbox.</b> The list stays on the left, grouped into late, today, the next 7 days, later and no due date. The open task sits beside it.</li>
@@ -249,7 +313,7 @@
       <li>Fixed: after finishing some tasks in a long list, CEA skipped the same number when it loaded more.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.28.0">
+    <article class="entry" id="v0.28.0" data-v="0.28">
       <h2><span class="vb">0.28.0</span>A unit's own front page</h2>
       <ul>
       <li><b>A unit's own front page</b>: parade night, cadet numbers, what's still missing, and a card for each part showing what's in it.</li>
@@ -263,7 +327,7 @@
       <li>Fixed: the hour and minute boxes for a time are named for screen readers.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.27.0">
+    <article class="entry" id="v0.27.0" data-v="0.27">
       <h2><span class="vb">0.27.0</span>People as cards, activities on a timeline</h2>
       <ul>
       <li><b>People as cards.</b> A face or initials, rank slide, position and unit. A button swaps between the list and the cards, and Atlas remembers which.</li>
@@ -276,7 +340,7 @@
       <li>Fixed: lists of permission groups said "Open" where CEA leaves a repeated name blank.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.26.3">
+    <article class="entry" id="v0.26.3" data-v="0.26">
       <h2><span class="vb">0.26.3</span>Typing in the roll search</h2>
       <ul>
       <li><b>Fixed: searching while marking a roll.</b> The search box lost its place after every letter, so names had to be typed one letter at a time and the space bar scrolled the page. A box you're typing in now keeps its place on every screen, even when the list under it redraws.</li>
@@ -284,20 +348,20 @@
       <li><b>Settings</b> is one window with the theme, light or dark, Arrange home, notification sound, additional enhancements, seasonal effects and the way back to the original CEA.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.26.2">
+    <article class="entry" id="v0.26.2" data-v="0.26">
       <h2><span class="vb">0.26.2</span>Permissions in plain words</h2>
       <ul>
       <li>A second tool for system admins, which puts CEA's permission settings in plain words: one role, two compared, or everyone who can do a thing. Only they see it. It can't change a permission, and keeps nothing.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.26.1">
+    <article class="entry" id="v0.26.1" data-v="0.26">
       <h2><span class="vb">0.26.1</span>Finding stuck work</h2>
       <ul>
       <li>A tool for system admins that finds late tasks, and workflows that have stopped moving. Only they see it. It asks CEA for nothing until it's opened, then for 100 rows at a time, and keeps nothing.</li>
       <li>The enhancements' list of requests now says when one came from the admin toolbox.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.26.0">
+    <article class="entry" id="v0.26.0" data-v="0.26">
       <h2><span class="vb">0.26.0</span>CEA's own rank pictures</h2>
       <ul>
       <li><b>CEA's own rank pictures.</b> Ranks now use the picture CEA holds for them, on the People list, records, service record and PDF, attendance and My card. That adds pictures for officers of cadets up to colonel and for serving Defence members. Where CEA has no picture, Army Cadets ranks keep our own drawing, and anything else stays as words.</li>
@@ -306,7 +370,7 @@
       <li>A small convenience for system admins, which only they see.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.25.0">
+    <article class="entry" id="v0.25.0" data-v="0.25">
       <h2><span class="vb">0.25.0</span>Tasks and pop-ups that fit</h2>
       <ul>
       <li><b>The task box no longer scrolls sideways.</b> CEA puts tasks in a kind of group that refuses to be narrower than its longest line. That's fixed, on phones too, where the box was also 64 pixels too narrow.</li>
@@ -317,7 +381,7 @@
       <li>The "Waiting for you" message doesn't appear over an open pop-up.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.24.0">
+    <article class="entry" id="v0.24.0" data-v="0.24">
       <h2><span class="vb">0.24.0</span>Plans and the roll</h2>
       <ul>
       <li><b>Activity details opens on the plan.</b> Every part of an activity is on one page with what's in it: dates, place, limits, nomination windows, roles filled, risk, medical care, documents and consent. Parts that need finishing are at the top beside CEA's own Submit button and due date. It's read from what CEA has already loaded, so it makes no requests.</li>
@@ -329,7 +393,7 @@
       <li>The overview puts the map beside the address, so its two columns are closer in length.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.23.0">
+    <article class="entry" id="v0.23.0" data-v="0.23">
       <h2><span class="vb">0.23.0</span>Seasonal touches</h2>
       <ul>
       <li><b>Seasonal effects.</b> The top of Home changes on a few days of the year: snow that settles and a sleigh in December, fireworks at New Year, painted eggs and a bilby at Easter, confetti for the Army Cadets' birthday (Army theme only), and bats and pumpkins at Halloween.</li>
@@ -338,7 +402,7 @@
       <li>They sit behind the words, never take a click, stop when out of sight or after three minutes with nobody about, and stand still for anyone who has asked their computer for less motion. Away from Home only light snow shows.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.22.0">
+    <article class="entry" id="v0.22.0" data-v="0.22">
       <h2><span class="vb">0.22.0</span>Smoother maps</h2>
       <ul>
       <li><b>The unit tree's 3D maps move evenly.</b> A trip across the map is one timed move, with distance, height and direction starting and stopping together. Dragging follows the pointer, runs on a little and settles, and the wheel zooms to where you point. The old uneven speed came from two animation clocks running at once; there is only ever one now.</li>
@@ -351,7 +415,7 @@
       <li>On the map of Australia, dragging now moves the map. The other mouse button, or Shift, turns it. On the 3D model it's the other way round.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.21.0">
+    <article class="entry" id="v0.21.0" data-v="0.21">
       <h2><span class="vb">0.21.0</span>Arrange Home your way</h2>
       <ul>
       <li><b>Arranging Home has been rebuilt.</b> The page steps back so more of it fits, and a panel beside it holds everything to choose from. Any part of a widget picks it up, the others glide out of the way, and a dashed outline shows exactly where it will land. Undo and redo cover every change.</li>
@@ -362,7 +426,7 @@
       <li><b>Look:</b> a full or slim top, which numbers show there, spacing, and map contours behind the widgets. Most widgets can also be tinted.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.20.1">
+    <article class="entry" id="v0.20.1" data-v="0.20">
       <h2><span class="vb">0.20.1</span>Past members and Find</h2>
       <ul>
       <li><b>Past members can be searched.</b> "Include past members" changed CEA's Access filter, which is about who can sign in, so it never listed anyone who had left. People now has <b>Current members</b> and <b>Past members</b>, and the second runs CEA's own "Historical members" search. It works with units, sub-units, ranks and names. CEA lists one or the other, never both at once.</li>
@@ -371,7 +435,7 @@
       <li>Someone picked in an earlier search no longer stays beside results they aren't in.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.20.0">
+    <article class="entry" id="v0.20.0" data-v="0.20">
       <h2><span class="vb">0.20.0</span>Qualifications on one board</h2>
       <ul>
       <li><b>Qualifications are on one board</b>, in the Qualifications tab and in the full record. Long records used to leave big gaps under short groups. Now each group takes only the columns it needs, small groups share a row, and groups with something expired or due within 90 days come first.</li>
@@ -381,7 +445,7 @@
       <li><b>A line on Home when a newer version is out</b>, for copies added from the zip. It has links to get it and to see what's changed, and <b>Not now</b> puts it away until the next version. A switch is in the pop-up and at the bottom of What's new, and the pop-up has <b>Check now</b>.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.19.0">
+    <article class="entry" id="v0.19.0" data-v="0.19">
       <h2><span class="vb">0.19.0</span>Never miss a change</h2>
       <ul>
       <li><b>What's new.</b> After an update, a page inside the extension opens once, beside CEA, and shows the main changes since the version you had. It waits until you next open CEA and are signed in.</li>
@@ -390,7 +454,7 @@
       <li>CEA's own list of changes is now called <b>Changes to CEA</b>, at the foot of the page.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.18.0">
+    <article class="entry" id="v0.18.0" data-v="0.18">
       <h2><span class="vb">0.18.0</span>Your service, on paper</h2>
       <ul>
       <li><b>Service record.</b> A new button on every record, including your own, lays out someone's service on A4 to print or save as a PDF: photo, rank slide, key figures, the path through the ranks, a career chart, highlights, then ranks, positions, membership, qualifications and every activity attended, by year. It comes as one page or the full record, with a live preview and a tick for each part.</li>
@@ -402,7 +466,7 @@
       <li>Fixed: qualifications due to run out within 90 days had their names in white on white.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.17.0">
+    <article class="entry" id="v0.17.0" data-v="0.17">
       <h2><span class="vb">0.17.0</span>Reports that fit</h2>
       <ul>
       <li><b>Reports use the whole screen.</b> A report used to sit small at the left. It now sits in the middle like a page, sized to suit the screen with the viewer's own zoom. <b>Best fit</b> is the default, <b>Full width</b> always fills the screen, and there are set sizes from 75% to 200%. The choice is kept.</li>
@@ -414,7 +478,7 @@
       <li>Full screen shows the report's name. The options and the space around the report follow dark mode, and the report itself stays as printed.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.16.0">
+    <article class="entry" id="v0.16.0" data-v="0.16">
       <h2><span class="vb">0.16.0</span>Atlas Reports</h2>
       <ul>
       <li><b>Atlas Reports.</b> One bar above every report: pages, find, size, options, run again, full screen and export. Each button works the control in CEA's own report viewer, so paging, finding and exports are still CEA's. The report itself is shown exactly as CEA made it.</li>
@@ -425,7 +489,7 @@
       <li>The page heading is lower on reports, to leave the report more room.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.15.3">
+    <article class="entry" id="v0.15.3" data-v="0.15">
       <h2><span class="vb">0.15.3</span>Reports fill the window</h2>
       <ul>
       <li><b>Reports fill the window.</b> CEA holds each report in a column 1,170 pixels wide and a fixed height. They now use the full width and height, and follow the window when it changes size. A <b>Full screen</b> button is at the top.</li>
@@ -435,19 +499,19 @@
       <li>Older (version 4) pages now show "Loading" the first time they open, not only after a press.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.15.2">
+    <article class="entry" id="v0.15.2" data-v="0.15">
       <h2><span class="vb">0.15.2</span></h2>
       <ul>
       <li>Fixed: the loading screen fills the whole window again.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.15.1">
+    <article class="entry" id="v0.15.1" data-v="0.15">
       <h2><span class="vb">0.15.1</span></h2>
       <ul>
       <li>The store description says "Unofficial" again.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.15.0">
+    <article class="entry" id="v0.15.0" data-v="0.15">
       <h2><span class="vb">0.15.0</span></h2>
       <ul>
       <li>Six new built-in sounds: Race radio (the new default), Ping, Marimba, Bubble, Doorbell and Two tone. With Radio call, Chime and Knock that makes nine. All are made in the browser from plain tones, so there are still no sound files in the extension.</li>
@@ -462,14 +526,14 @@
       <li>Small layout fixes on a person's record and an activity's header.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.14.0">
+    <article class="entry" id="v0.14.0" data-v="0.14">
       <h2><span class="vb">0.14.0</span></h2>
       <ul>
       <li><b>A sound for new notifications.</b> It plays once however many arrive together, never more than once in 30 seconds, and only in one tab when CEA is open in several. New tasks can be included, and start off. Settings are under the person's name: on or off, Radio call, Chime or Knock, a file of their own, volume, and a test button.</li>
       <li><b>Tasks inbox in the header</b>, next to the bell, with a red count. Both counts stop at 99+. On phones the unit's name makes way for it; the badge still goes Home.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.13.0">
+    <article class="entry" id="v0.13.0" data-v="0.13">
       <h2><span class="vb">0.13.0</span></h2>
       <ul>
       <li><b>Workflow history as a route.</b> A checkpoint for each thing that moved the request along, how long each leg took, the slowest leg picked out, small dots for messages sent on the way, and a dotted line to the finish if it hasn't got there. Replay plays it from the start, the slider drags through it, and pressing a checkpoint goes to that part of the story. It can be hidden, and stays hidden until it's shown again.</li>
@@ -477,7 +541,7 @@
       <li><b>Less motion.</b> With that setting on, nothing travels or slides, and Replay steps from one checkpoint to the next.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.12.0">
+    <article class="entry" id="v0.12.0" data-v="0.12">
       <h2><span class="vb">0.12.0</span></h2>
       <ul>
       <li><b>Four themes.</b> Army (AAC), Navy (ANC), Air Force (AAFC) and Neutral. Each has its own colours in light and dark, its badge and name in the header and on the loading screen, its button shape and type, and its own landscape behind the page title: hills, sea or cloud. The light colours, badges and landscapes come from the CadetOne UI kit, where the Navy and Air Force colours are marked as placeholders. The dark versions are new.</li>
@@ -486,7 +550,7 @@
       <li>The toolbar pop-up now uses the bundled fonts. It was pointing at files that weren't there.</li>
     </ul>
     </article>
-    <article class="ver" id="v0.11.1">
+    <article class="entry" id="v0.11.1" data-v="0.11">
       <h2><span class="vb">0.11.1</span></h2>
       <ul>
       <li><b>New name: CEA Atlas.</b> It replaces "AAC look for CEA" in the manifest, the toolbar pop-up, the page footer, the loading screen, the "Use CEA Atlas" button and the README. "Unofficial" stays beside it, in the footer, the pop-up, the loading screen and the store description.</li>
@@ -495,15 +559,13 @@
     </ul>
     </article>
   </div>
-</main>
-<footer>
-  <div class="wrap">
-    <a class="brand" href="./"><img src="img/icon.svg" alt="" width="32" height="32"><span class="word">CEA Atlas</span></a>
-    <p><b>CEA Atlas</b> is an independent project, offered free and without warranty. It isn't made, approved or endorsed by Defence, the Australian Army Cadets, Australian Navy Cadets, Australian Air Force Cadets or CadetNet.</p>
-    <p class="links"><a href="./">Home</a> · <a href="changelog.html">What's new</a> · <a href="privacy.html">Privacy policy</a> · <a href="./#disclaimer">Disclaimer</a> · <a href="https://github.com/aust-ac/cea-atlas/issues">Report a problem</a></p>
-  </div>
-</footer>
-<script>(()=>{const t=document.querySelector('.top'),f=()=>t.classList.toggle('stuck',scrollY>8);addEventListener('scroll',f,{passive:true});f()})()</script>
-<script>(()=>{const ls=[...document.querySelectorAll('.log-nav a')],io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)ls.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-30% 0px -60% 0px'});document.querySelectorAll('.ver').forEach(v=>io.observe(v))})()</script>
+  <footer>
+    <div class="foot">
+      <p>CEA Atlas is an independent project, offered free and without warranty. It isn’t made, approved or endorsed by Defence, the Australian Army Cadets, Australian Navy Cadets, Australian Air Force Cadets or CadetNet.</p>
+      <p class="links"><a href="./">Home</a> · <a href="./#install">Install</a> · <a href="privacy.html">Privacy policy</a> · <a href="./#disclaimer">Disclaimer</a> · <a href="https://github.com/aust-ac/cea-atlas/issues">Report a problem</a></p>
+    </div>
+  </footer>
+  <script src="news/assets.js"></script>
+  <script src="news/news.js"></script>
 </body>
 </html>

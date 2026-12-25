@@ -1,0 +1,310 @@
+/*
+ * What's new, on the CEA Atlas website. Made by tools/news.py from the extension's own page: change it there.
+ *
+ * To add a version, put it at the top of NEWS. Keep each line to what someone would notice. A version with "show" gets a
+ * drawing beside each of its items; the drawings are at the bottom of whats-new.css.
+ */
+(() => {
+  'use strict';
+  const NEWS = [
+    { v: '0.52', t: 'What’s next, what’s stopping you, and who’s on duty', items: [
+      ['clock', 'Duty roster board', 'One day at a time, with the gaps, the groups with two duties at once, and anyone in both.', 'dtn', 'Open an activity, then <b>Conduct</b>, <b>Roster</b> and <b>By day</b>'],
+      ['flag', 'My path', 'The way to your next rank as a trail, with what’s done and what’s left.', 'mpn', 'Open <b>Learning</b>, then <b>My path</b>'],
+      ['circle-question', 'Why can’t I do this?', 'Each action says what it’s for. If CEA won’t let you, it says why.', 'wyn', 'Open a person’s record, then <b>Actions</b>'],
+      ['print', 'Duty roster to print', 'A page for each day to put on the wall, with who’s in each group if you want it.', 'dpn', 'Open <b>Atlas builder</b>, then <b>Duty roster</b>'],
+    ] },
+    { v: '0.51', t: 'Know your people, and look back well', items: [
+      ['award', 'Who holds what', 'A unit’s qualifications on one grid. See who has first aid, who doesn’t, and whose runs out soon.', 'hwn', 'Open <b>People</b>, then <b>Who holds what</b>'],
+      ['clipboard-check', 'After the activity', 'How it went, on a page or two: who came, what was learned, and what to change next time.', 'afn', 'Open <b>Atlas builder</b>, then <b>After the activity</b>'],
+      ['medal', 'Promotion board sheet', 'A line for each cadet, with time in rank, courses, what’s missing and room to write.', 'bsn', 'Open <b>Ready for promotion</b>, then <b>Board sheet</b>'],
+      ['users', 'Rolls by section', 'Print a unit’s roll split into its own sections, with a page each if you like.', 'rsn', 'Open <b>Unit roll</b>, then <b>Group people by</b>'],
+    ] },
+    { v: '0.50', t: 'Your unit at a glance, and on the big screen', items: [
+      ['flag', 'Commander’s brief', 'One page on a unit: strength by rank, who turned up, the next 90 days, and what needs you. Print it for a meeting, or add handover pages when someone takes over.', 'brd', 'Open <b>Units</b>, then <b>Commander’s brief</b>'],
+      ['people-group', 'Unit year in review', 'Your unit’s year to play on the big screen at the annual parade. Type in the awards and your own last words, then print a poster to match.', 'uyn', 'Open <b>Atlas builder</b>, then <b>Unit year in review</b>'],
+    ] },
+    { v: '0.49', t: 'Know what’s left before the day', items: [
+      ['list-check', 'Ready to run?', 'Everything your unit has coming up on one board: the plan, people, risks, first aid, support, consent and approval. Press an activity to see what’s left, with a link to the part of CEA that fixes it.', 'rdy', 'Open <b>Activities</b>, then <b>Ready to run?</b>'],
+      ['users', 'Who could fill this role?', 'When an activity is short of someone, ask CEA who meets the role’s rules. Choose a person and their name goes into CEA’s form, ready for you to check and add.', 'wcf', 'Open an activity’s <b>Roles</b>'],
+    ] },
+    { v: '0.48', t: 'Filters that stay out of the way', items: [
+      ['sliders', 'Slimmer filters', 'The filters you use most are small buttons in one row, such as unit, dates and rank. Press one, pick, and the list changes. The rest are in a drawer behind Filters, so the list starts higher up the page.', 'flt', 'Open <b>People</b> or <b>Activities</b>'],
+      ['circle-check', 'One look everywhere', 'Search boxes, buttons, headings and cards now come in the same few sizes on every page, in every theme.'],
+    ] },
+    { v: '0.47', t: 'The whole year, on one page', items: [
+      ['calendar-days', 'Year planner', 'Your unit’s whole year on one sheet for the depot wall, coloured by the kind of activity, with school holidays shaded for your state. The dates come as a list for a newsletter, and as a calendar file families can add to a phone.', 'wyp', 'Open <b>Atlas builder</b> from Reports'],
+      ['star', 'My year', 'One year in cadets as a poster to keep: parade nights, camps, nights away, a new rank and what was learned. Press Play and it runs as a short story, full screen.', 'wmy', 'Open <b>My details</b>, then <b>My year</b>'],
+    ] },
+    { v: '0.46', t: 'Polished all round', items: [
+      ['calendar-days', 'Press a month', 'A strip of months sits over your activities, with a bar for how much is on. Press one to see only that month, and press it again to see everything.', 'mos', 'Open <b>Activities</b>'],
+      ['list-check', 'Rolls at a glance', 'Every roll shows who’s here, who’s away and who’s still to mark, with a button straight to the next one that’s open. The review after an activity shows a figure for each place.'],
+      ['compass', 'Every section has a proper front', 'People, Activities, Units, Learning and Reports open with a search and a picture for each page. Help has one too, with the things people ask most.'],
+      ['id-card', 'A shorter full record', 'The parts of a person’s record are in four groups, with the ones you open most at the top.'],
+    ] },
+    { v: '0.45', t: 'Every screen, and lighter on CEA', items: [
+      ['triangle-exclamation', 'CEA stopped answering? Now you’ll know', 'CEA says nothing when its server has a fault, so a page could look as if it was loading for ever. Atlas tells you what happened and has a Try again button.', 'again'],
+      ['coins', 'Your claims and extra days', 'See the days you have left this year, and where every claim and request is up to. Cashbook statements have a new look too.', '', 'Open <b>My claims</b>'],
+      ['list-check', 'Templates and risk assessments', 'Work through one part at a time. The outline shows which parts are finished.'],
+      ['clock', 'Quicker, and it asks for less', 'Lists CEA has already sent are used again, and pictures are fetched once and made small. Going back to People takes 3 requests instead of 12.'],
+    ] },
+    { v: '0.44', t: 'More of CEA, done properly', items: [
+      ['calendar-days', 'Claim days from a calendar', 'Volunteer pay shows the days you can claim, the ones you already have and the ones that are too late. Press the first day, then the last, and the dates are filled in.', 'days', 'Open <b>My claims</b>, then <b>New claim</b>'],
+      ['campground', 'Everything you’ve been part of', 'Activity participation adds up what you’ve been to, shows each month side by side and lists what’s coming up.'],
+      ['graduation-cap', 'A whole program in view', 'If you write learning programs, the outline stays beside the part you’re working on, and the history reads as a timeline.'],
+      ['people-group', 'Places and people', 'Unit establishments shows what’s left at each rank as you share places out. The strength report shows who’s over and who has room.'],
+    ] },
+    { v: '0.43', t: 'Your learning, ready to keep', items: [
+      ['graduation-cap', 'Learning record', 'Everything you’ve finished and what’s under way, laid out to keep. Each course has its finish date, and a grade or score where CEA has one. Print it, save it as a PDF or open it in Excel.', 'lrn', 'Open <b>My learning</b> and press <b>Learning record</b>'],
+      ['compass', 'You can’t miss it loading', 'While CEA is still answering, every Atlas report shows a moving card that says what it’s waiting for and how far along it is. It says so when everything’s in.'],
+    ] },
+    { v: '0.42', t: 'Make your own reports', items: [
+      ['sliders', 'Your own report', 'Pick a subject, such as people, activities or invoices. Then choose the columns, the groups and what to leave out. Turn it into totals with one press, and save it as a PDF or an Excel file.', 'own', 'Open <b>Reports</b>, <b>Atlas builder</b>, then <b>Your own report</b>'],
+      ['clock', 'You can see it coming', 'A bar shows how far through the list Atlas is, rows appear as they arrive, and Stop keeps what you have. One report reads 12 pages of a CEA list at most.'],
+      ['star', 'Save the design', 'Save a report you’ll want again. Atlas keeps your choices, never the names or figures in it.'],
+    ] },
+    { v: '0.41', t: 'CEA, explained', items: [
+      ['circle-question', 'What’s this page for?', 'Every page now says what it’s for, in a line under its name. Press “About this page” for what you can do there, what catches people out, and what CEA’s words mean.', 'ask', 'Open any page and press <b>About this page</b>'],
+      ['life-ring', 'A help centre', 'Step-by-step guides for the jobs people ask about most, such as marking the roll or finding where a request is stuck. Search it in your own words.', '', 'Press <b>Help</b> at the foot of any page'],
+      ['table', 'More of CEA has a new look', 'Most of the pages that still looked like the old CEA now have an Atlas screen, with the same fields and the same checks.'],
+      ['shield-halved', 'For system admins', 'The pages CEA leaves out of its menus have a proper home in the toolbox, sorted by how much care they need.'],
+    ] },
+    { v: '0.40', t: 'Print the roll, your way', items: [
+      ['clipboard-check', 'Rolls to print', 'A sign-in sheet, a tick for each day, or just the names, for an activity or a whole unit. Group people by section or unit, add your own columns such as “Paid” or “Bus”, then print it or open it in Excel.', 'roll', 'Open an activity and press <b>Print a roll</b>'],
+      ['compass', 'Atlas builder', 'Every report Atlas makes, on one full screen. Pick a report, choose what goes in, and watch the pages change as you go.', '', 'Open <b>Reports</b>, then <b>Atlas builder</b>'],
+      ['magnifying-glass', 'Report search is back up top', 'The row of Atlas reports is now one slim line. Open it out when you want it, and it stays how you left it.'],
+      ['triangle-exclamation', 'Activity pack: print rolls again', 'The pack’s roll was missing people CEA lists as supervisors. That’s fixed. If you printed one from the last two versions, print a new one.'],
+    ] },
+    { v: '0.39', t: 'Know who’s turning 18', items: [
+      ['calendar-days', 'Turning 18', 'Every cadet in a unit who’s 18 already, close to it, or due by the end of next year, on one timeline. Pick 30, 60, 90 or 180 days, then save it as a PDF or an Excel file.', 'year', 'Open <b>People</b>, then <b>Turning 18</b>'],
+      ['chart-column', 'Atlas Reports has its own shelf', 'The reports Atlas makes itself now sit together at the top of Reports, away from CEA’s own list.'],
+      ['table', 'Proper Excel files', 'Turning 18, Ready for promotion and the applicant tracker all download as real Excel files, with headings that stay put and filters ready to use.'],
+      ['id-card', 'Age on a cadet’s card', 'A cadet’s card and record say when they turn 18 if it’s close, or that they’re 18 already.'],
+    ] },
+    { v: '0.38', t: 'Take the whole activity with you', items: [
+      ['print', 'Activity pack', 'Everything about an activity as a PDF: a cover with its own picture, the program, what to bring, staff and groups, risks and what’s being done about them. Tick what goes in, or keep it to one page.', 'pack', 'Open an activity and press <b>Make a PDF</b>'],
+      ['triangle-exclamation', 'A page for when something goes wrong', 'The back page has where you are, where to meet the ambulance, the closest hospital and its number, and room to write down what happened. Put it up where everyone can see it.'],
+      ['clipboard-check', 'A roll for when there’s no signal', 'Tick it to add everyone’s names, group by group, with boxes to mark as they arrive and leave. Names stay out unless you ask for them.'],
+    ] },
+    { v: '0.37', t: 'Give a result, then the next one', items: [
+      ['graduation-cap', 'Manage learning', 'A new screen for giving results, exemptions and prior learning. The whole program is on one side, with what’s done and what’s left. After each result it takes you to the next one, and can carry the date and comment across.', 'marks', 'Open <b>Manage learning</b> from someone’s record actions'],
+      ['clock-rotate-left', 'Clearer names in the menus', 'Member, unit, learning and activity history are now called workflow history everywhere, the same as the pages they open.'],
+    ] },
+    { v: '0.36', t: 'The best pages, one press away', items: [
+      ['compass', 'Drop-downs in the header', 'Rest your mouse on People, Activities, Learning or Units to see what’s inside, with a line on what each page is for. Press the name itself to go straight to the main page.', 'fold', 'Rest your mouse on <b>People</b>, or press the arrow beside it'],
+      ['magnifying-glass', 'Search from anywhere', 'People, Activities and Units each have a search box at the top. Type part of a name and press Enter.'],
+      ['bars', 'A proper menu on phones', 'The menu button now opens those same sections, one at a time. All pages is still there at the bottom.'],
+    ] },
+    { v: '0.35', t: 'Who’s ready for the next rank', items: [
+      ['medal', 'Every step up, side by side', 'Pick a unit and see how many cadets can go up to each rank today, and what CEA asks for. Press a step for their names.', 'stair', 'Open <b>People</b> and press <b>Ready for promotion</b>'],
+      ['calendar-days', 'When the rest will be', 'Not yet shows who’s still waiting, how long they’ve held their rank, and the date they’ll have the time.'],
+      ['list-check', 'Look for more than CEA does', 'Add up to four courses or qualifications your unit cares about, and see who has them. When you’ve decided, one button takes you to CEA to promote them.'],
+    ] },
+    { v: '0.34', t: 'Uniform orders, by size', items: [
+      ['boxes-stacked', 'See an order at a glance', 'Every size is a tag, in order, with how many were asked for and how many are in. A line across the top shows how far the order has got.', 'tags', 'Open <b>All pages</b>, then <b>Organisation</b>, <b>Uniforms</b> and <b>View</b>'],
+      ['magnifying-glass', 'Find the right order', 'Pick a stage, or type part of a unit’s name. Press a size for its notes, or copy the lot into a spreadsheet.'],
+      ['bars', 'Tasks as a list', 'If you’d rather see your tasks in columns, press the list button beside To do, On hold and Completed. Sort by any heading. Atlas remembers which one you like.'],
+    ] },
+    { v: '0.33', t: 'Every applicant in one place', items: [
+      ['clipboard-check', 'Who’s joining, and what’s missing', 'Everyone waiting on you, adults and cadets, sorted into who’s ready for a decision and who still needs something. Atlas reads each one’s checks for a missing file or expiry date.', 'track', 'Open <b>People</b>, then <b>Applicant tracker</b>'],
+      ['list-check', 'Your own checklist', 'Add the things CEA doesn’t know you look for. Mark each one as asked, done or not needed, and set a day to follow up.'],
+      ['print', 'A report when you need one', 'Print it, save it as a PDF, or copy it straight into Excel. Atlas can also write the message asking for what’s missing, ready for you to send.'],
+    ] },
+    { v: '0.32', t: 'Finish an activity, step by step', items: [
+      ['clipboard-check', 'The review, one step at a time', 'Who came, what they learnt, volunteer days, money, documents and how it went. Atlas shows what’s done and what CEA still needs before it will close the activity.', 'close', 'Open an activity that’s over and pick <b>Post activity review</b>'],
+      ['award', 'Award learning to the right people', 'Pick what, who and the result, then check the list of names before it’s sent. Anyone who was away or isn’t enrolled is marked.'],
+      ['coins', 'Volunteer days in a few taps', 'Endorse everyone, or only supervisors, and watch the days add up.'],
+    ] },
+    { v: '0.31', t: 'A front page for every section', items: [
+      ['coins', 'See how the money moves', 'Cashbook opens on a drawing: an invoice is paid by a receipt, receipts go to the bank together, and everything is checked at the end. Press any step to open it.', 'flow', 'Open <b>All pages</b>, then <b>Organisation</b>, <b>Cashbook</b> and <b>All of Cashbook</b>'],
+      ['flag', 'Your unit comes first', 'Units opens with your own parade night, place and phone number, and a box to find any other unit. Learning opens with yours, and People with a search.'],
+      ['circle-info', 'What each page is for', 'The pages people use most have a picture and a plain line on what they do. Everything else in CEA’s menu is listed underneath.'],
+    ] },
+    { v: '0.30', t: 'Forms that show the way', items: [
+      ['id-card', 'Applications, one part at a time', 'See what’s done, what’s still needed and what you can leave out. Before you start, Atlas lists what to have ready, and the last page takes you through signing.', 'steps', 'Open <b>People</b>, then <b>Applications</b>'],
+      ['list-check', 'Where each one is up to', 'The list of applications shows how far each has got, what it still needs, and why one was sent back.'],
+      ['envelope', 'See a message before you send it', 'It takes shape beside you as you write, with who it’s going to in plain words. Atlas points out things like an attachment you mentioned but didn’t add.'],
+    ] },
+    { v: '0.29', t: 'Your tasks, one after another', items: [
+      ['inbox', 'Tasks work like an inbox', 'Your list stays on the left, grouped into late, today, the next 7 days and later. The task you pick opens beside it.', 'inb', 'Press the <b>tray</b> beside your name'],
+      ['arrow-right', 'The next one opens by itself', 'Submit a decision and Atlas opens the next task in line. Press Back to the list if that’s enough for now.'],
+      ['clock', 'What needs you first', 'Before you open anything, see how many are late, what’s up first and which has waited longest.'],
+    ] },
+    { v: '0.28', t: 'Units get a front page', items: [
+      ['flag', 'See a unit at a glance', 'Parade night, how many cadets, phone numbers, addresses and photos on one page. It also shows what’s still missing, with a button to add it.', 'unit', 'Open <b>Units</b> and pick one'],
+      ['pen', 'Every part has its own page', 'Photos are pictures, strength is a chart, and elements are drawn as a tree. If you leave with changes you haven’t submitted, Atlas asks first.'],
+      ['id-card', 'Straight to a profile', 'In People, press a name to open the profile. Press anywhere else on the row to see the person beside the list.'],
+    ] },
+    { v: '0.27', t: 'Your people and activities, at a glance', items: [
+      ['timeline', 'Activities on a timeline', 'See parade nights, weekends and courses side by side, with a line for each unit. Drag to move along it, and zoom out to see the whole year.', 'tline', 'Open <b>Activities</b> and press <b>Timeline</b>'],
+      ['cards', 'People as cards', 'Faces, rank and position, easy to scan. Atlas remembers whether you like the list or the cards.', null, 'Open <b>People</b> and press <b>Cards</b>'],
+      ['chart-column', 'What a search adds up to', 'Beside both lists: cadets and adults, ranks, units, months, and what’s starting soon but isn’t approved. Press a count to narrow the search to it.'],
+    ] },
+    { v: '0.26', t: 'CEA’s own rank pictures', items: [
+      ['medal', 'The right picture for the rank', 'Ranks now use the picture CEA holds, so officers of cadets, colonels and serving Defence members have one too. Where CEA has none, Army Cadets ranks keep our drawing.', null, 'Open <b>People</b>, or anyone’s record'],
+      ['circle-check', 'Fetched once, then kept', 'Each picture is kept in your browser, so CEA isn’t asked for it again.'],
+    ] },
+    { v: '0.25', t: 'Every pop-up, redrawn', items: [
+      ['list-check', 'Tasks have room to breathe', 'When it’s due, how late it is and who it’s about are easy to find. The choices are big and side by side, and the buttons never scroll away.', 'box', 'Open <b>Tasks</b> and press any task. Tick a few first to move through them with <b>Next</b>'],
+      ['triangle-exclamation', 'One look for all of them', 'Questions, warnings, saved searches and messages now match. A warning still has the hazard tape, and a delete button is red.'],
+      ['sliders', 'A better fit on phones and tablets', 'Nothing in a pop-up runs off the side. Filters line up on a phone, Home leaves no holes on a tablet, and tabs fade where there’s more to see.'],
+    ] },
+    { v: '0.24', t: 'Activities at a glance', items: [
+      ['clipboard-check', 'The whole plan on one page', 'Activity details opens on every part of the activity at once: dates, places, who’s filled which role, risk, medical and paperwork. Whatever still needs finishing is at the top.', 'plan', 'Open an activity and pick <b>Activity details</b>, then press any part'],
+      ['user-check', 'Mark the roll at the door', 'Everyone on a full screen. Tap people as they arrive, or type a name and press Enter. There’s undo, and nothing is saved until you say so.', 'door', 'In an activity, open <b>Conduct</b>, then <b>Mark Roll</b>, pick a roll and press <b>Mark at the door</b>'],
+      ['expand', 'Shorter pages', 'Each part uses the full width, with side-by-side cards. Long explanations wait behind a small button.'],
+      ['calendar-check', 'The roll on the day', 'When an activity is on, its overview has a button that goes to the roll.'],
+      ['location-dot', 'Where a unit parades', 'The street map is gone from the unit map, because CEA’s tree only gives us a unit’s town.', null, 'Pick a unit, then press <b>Find in Google Maps</b> to see where it parades'],
+    ] },
+    { v: '0.23', t: 'Something for the season', items: [
+      ['star', 'Snow at Christmas, fireworks at New Year', 'Home dresses up on special days. There are painted eggs and a bilby at Easter, bats at Halloween, and confetti for the Army Cadets’ birthday.', 'snow', 'See them all under your name: <b>Settings</b>, <b>Seasonal effects</b>, then <b>Show me</b>'],
+      ['clock', 'Quiet on the days that matter', 'Anzac Day and Remembrance Day have poppies and three words, and nothing else.'],
+      ['sliders', 'Easy to turn off', 'One switch, under your name or in the CEA Atlas button. They sit behind the words, and stand still if your computer asks for less motion.'],
+    ] },
+    { v: '0.22', t: 'A closer look at Australia', items: [
+      ['location-dot', 'Zoom from Australia to a town', 'Keep zooming and the land levels off, town names come in, and every flag stands at its own town.', 'map', 'Open <b>Unit tree</b>, then choose <b>Australia</b>'],
+      ['people-group', 'Every unit can be seen', 'Units close together share one flag with a number on it. Zoom in, or press the number, and they spread out.'],
+      ['wind', 'Smooth from start to stop', 'Moving about the 3D maps is one even glide. Drag to move, use the other button to turn, and the wheel zooms to where you point.'],
+      ['mountain-sun', 'Calmer land', 'Hills are lower, and lie down as you get close, so nothing hides behind them.'],
+    ] },
+    { v: '0.21', t: 'Make Home yours', items: [
+      ['sliders', 'A new way to arrange Home', 'The page steps back and everything you can add sits beside it. Pick a widget up by any part and the others make room. There’s undo and redo, and it works by keyboard and touch.', 'home', 'Press <b>Arrange home</b> under your widgets, or drag the small handle at the top of one'],
+      ['clipboard-check', 'What needs doing', 'A new widget puts late tasks, returned requests and this week’s activities in one list, most urgent first.'],
+      ['calendar-check', 'Four more widgets', 'A countdown to your next activity, the week ahead, a card with your rank slide, and the date and time group.'],
+      ['palette', 'More say in how it looks', 'Choose a full or slim top, which numbers show there, the space between widgets, and map contours behind them. There are six ready-made homes to start from.'],
+      ['users', 'Past members', 'People search can list past members. Find now searches what you picked under Look for.'],
+    ] },
+    { v: '0.20', t: 'Long records, easy to read', items: [
+      ['award', 'Qualifications on one board', 'What’s expired or due soon comes first. Groups share rows, so a long record has no big gaps. Press one to see its dates, files and certificates.', 'board', 'Open a record and pick <b>Qualifications</b>'],
+      ['download', 'Certificates in one place', 'Every certificate is under its course, newest first, ready to download.'],
+      ['magnifying-glass', 'Find a qualification', 'Search a long record by name, group or reference.'],
+      ['bell', 'Know when there’s an update', 'If you added CEA Atlas from the zip, Home tells you when a newer version is out. You can turn that off below.'],
+    ] },
+    { v: '0.19', t: 'Never miss a change', items: [
+      ['star', 'A page for every update', 'After an update, the main changes open here one time. You can switch that off at the bottom of this page.', 'tab', 'Come back from the foot of any page: <b>What’s new in CEA Atlas</b>'],
+    ] },
+    { v: '0.18', t: 'Your service, on paper', items: [
+      ['award', 'Service record', 'Print a record on A4, or save it as a PDF: photo, rank slide, career chart, qualifications and every activity attended. Pick one page or the full history. Personal details stay out unless you tick them.', 'paper', 'Open a record and press <b>Service record</b>'],
+      ['sliders', 'Report options', 'Choosing what goes in a report has its own panel, with search, tick lists, calendars and quick dates. After a run it folds away and says what you picked.', 'opts', 'Open <b>Reports</b> and pick one'],
+      ['id-card', 'Full record', 'Ranks with their slides, how long each position was held, and activities by year with nights away.', 'record', 'The <b>Full record</b> tab on a record'],
+      ['triangle-exclamation', 'When a report won’t open', 'A clear message says why, and where to go next.', 'tape'],
+    ] },
+    { v: '0.17', t: 'Reports that fit', items: [
+      ['chart-column', 'Reports use the whole screen', 'A report sits in the middle like a page, sized to suit your screen.'],
+      ['table', 'Read every page into one table', 'Table view can put all of a report’s pages together, to sort and filter.'],
+      ['star', 'A new reports list', 'Every report on one page in groups, with search and stars.'],
+    ] },
+    { v: '0.16', t: 'Atlas Reports', items: [
+      ['chart-column', 'One bar for every report', 'Pages, finding, size, full screen and exports, all in one place.'],
+      ['table', 'Table view', 'Read a report as a table you can sort and filter.'],
+    ] },
+  ];
+
+  const A = window.__aacCea, root = document.documentElement, NS = 'http://www.w3.org/2000/svg';
+  const h = (tag, cls, ...kids) => { const e = document.createElement(tag); if (cls) e.className = cls; e.append(...kids.filter((x) => x != null)); return e; };
+  const svg = (box, ...paths) => { const s = document.createElementNS(NS, 'svg'); s.setAttribute('viewBox', box); s.setAttribute('aria-hidden', 'true'); for (const [d, style] of paths) { const p = document.createElementNS(NS, 'path'); p.setAttribute('d', d); if (style) p.style.cssText = style; s.append(p); } return s; };
+  const glyph = (n) => { const [box, d] = A.icons[n] || A.icons.star; return svg(box, [d]); };
+  const icon = (n) => h('span', 'ic', glyph(n));
+  // The hints are written here, never read from anywhere, and only hold <b>.
+  const hint = (t) => { const s = h('span'); t.split(/<b>|<\/b>/).forEach((x, i) => s.append(i % 2 ? h('b', '', x) : x)); return h('p', 'hint', glyph('arrow-right'), s); };
+  const bits = (n, tag = 'i') => Array.from({ length: n }, () => h(tag));
+  const DRAW = {
+    paper: () => [h('div', 'sheet s3'), h('div', 'sheet s2'), h('div', 'sheet s1', h('div', 'top', h('i', 'face'), h('div', 'nm', ...bits(3)), h('i', 'slide')), h('div', 'nums', ...bits(4)), h('div', 'path', ...bits(5)), h('div', 'bars', ...bits(3)), h('div', 'cols', ...bits(6)))],
+    opts: () => [h('div', 'panel', h('div', 'fields', ...bits(6)), h('div', 'go')), h('div', 'chips', ...bits(4)), h('div', 'rows', ...bits(6))],
+    record: () => [h('div', 'list', ...Array.from({ length: 3 }, () => h('div', '', h('i', 'slide'), h('div', '', ...bits(2)), h('span', '', h('i')))))],
+    map: () => [h('div', 'mp', h('i', 'ld'), h('b', 'f a', '18'), h('b', 'f b'), h('b', 'f c'), h('b', 'f d'))],
+    plan: () => [h('div', 'pn', h('u'), ...Array.from({ length: 6 }, () => h('div', '', ...bits(2))))],
+    own: () => [h('div', 'owd', h('u'), ...Array.from({ length: 5 }, () => h('span', '', h('i'), h('b'))))],
+    wyp: () => [h('div', 'wypg', ...Array.from({ length: 12 }, (_, i) => h('i', '', h('u'), ...((i * 5) % 4 === 2 ? [h('b')] : []))))],
+    wmy: () => [h('div', 'wmyp', h('i', 'sun'), h('i', 'hill'), h('i', 'tent'), h('b'), h('div', '', ...Array.from({ length: 4 }, () => h('u'))), h('p', '', ...[3, 5, 2, 6, 4, 6, 1, 4, 5, 3].map(() => h('s'))))],
+    brd: () => [h('div', 'bdn', h('p', 'n', h('b'), h('b'), h('b')), h('p', 'r', ...Array.from({ length: 5 }, () => h('i'))), h('p', 'c', ...Array.from({ length: 7 }, () => h('i'))))],
+    uyn: () => [h('div', 'uyb', ...Array.from({ length: 14 }, () => h('i')), h('b'), h('u'))],
+    hwn: () => [h('div', 'hwx', ...Array.from({ length: 28 }, (_, i) => h('i', i % 7 === 0 ? 'n' : [5, 18].includes(i) ? 'w' : [2, 11, 15, 24, 27].includes(i) ? 'o' : null)))],
+    afn: () => [h('div', 'afx', ...Array.from({ length: 7 }, () => h('i')))],
+    bsn: () => [h('div', 'bsx', ...Array.from({ length: 3 }, () => h('p', null, h('b'), h('u'), h('i'), h('s'))))],
+    rsn: () => [h('div', 'rsx', ...Array.from({ length: 3 }, () => h('p', null, h('b'), h('i'), h('i'), h('i'), h('i'))))],
+    dtn: () => [h('div', 'dtx', ...Array.from({ length: 4 }, () => h('p', null, h('b'), h('i'), h('i'))))],
+    mpn: () => [h('div', 'mpx', ...Array.from({ length: 5 }, () => h('i')))],
+    wyn: () => [h('div', 'wyx', ...Array.from({ length: 4 }, () => h('p', null, h('i'), h('b'))), h('u'))],
+    dpn: () => [h('div', 'dpx', ...Array.from({ length: 3 }, () => h('p', null, h('b'), h('i'), h('i'), h('i'))))],
+    rdy: () => [h('div', 'ryb', ...Array.from({ length: 4 }, (_, r) => h('p', '', h('b'), ...Array.from({ length: 6 }, () => h('i')))))],
+    wcf: () => [h('div', 'wfl', h('p', '', h('i'), h('b'), h('u')), h('p', 'on', h('i'), h('b'), h('u')), h('p', '', h('i'), h('b'), h('u')))],
+    flt: () => [h('div', 'fls', h('i'), h('b')), h('div', 'flp', h('u'), h('u'), h('u'), h('u')), h('div', 'flm', h('i'), h('i'), h('i')), h('div', 'fll', h('i'), h('i'), h('i'))],
+    mos: () => [h('div', 'mst', ...[3, 5, 4, 8, 6, 9, 4, 6, 7, 5, 8, 2].map((n) => h('i', '', h('u'))))],
+    again: () => [h('div', 'agn', h('i'), h('b'), h('p', '', h('u'), h('u')), h('em'))],
+    days: () => [h('div', 'dys', h('header', '', h('b'), h('i')), h('p', '', ...Array.from({ length: 28 }, (_, i) => h('u', [9, 10].includes(i) ? 'a' : [19, 20, 21].includes(i) ? 'b' : ''))))],
+    lrn: () => [h('div', 'lrd', h('header', '', h('b'), h('i')), ...Array.from({ length: 3 }, () => h('p', '', h('i'), h('u'))))],
+    ask: () => [h('div', 'akp', h('div', 'akl', h('b', '', 'Roll'), h('span', '', h('i'), h('em')), ...Array.from({ length: 4 }, () => h('p'))), h('div', 'akr', h('b', '', '?'), ...Array.from({ length: 5 }, () => h('p'))))],
+    roll: () => [h('div', 'rlp', h('b', '', 'Roll'), ...Array.from({ length: 7 }, () => h('p', '', h('i'), h('u'), h('u'), h('u'))))],
+    year: () => [h('div', 'yr', h('u'), ...bits(9), h('b', '', '18'))],
+    pack: () => [h('div', 'pkb', h('div', 'z'), h('div', 'pkl', ...bits(3)), h('div', 'pkr', ...bits(3)), h('div', 'pkl', ...bits(4))), h('div', 'pka', h('div', 'pkh', h('i'), h('b'), h('b')), h('div', 'pks', ...bits(3)), h('div', 'pkl', ...bits(5)))],
+    marks: () => [h('div', 'mkd', h('ol', '', ...Array.from({ length: 5 }, () => h('li', '', h('b'), h('span', '', ...bits(2))))), h('div', 'mkc', h('u'), ...bits(3)))],
+    fold: () => [h('div', 'fld', h('div', 'bar', ...bits(4)), h('div', 'pan', ...Array.from({ length: 6 }, () => h('div', '', h('b'), h('span', '', ...bits(2))))))],
+    stair: () => [h('div', 'stp', ...[2, 5, 3, 4].map((n) => h('div', '', h('b'), h('span', '', ...bits(n)))))],
+    tags: () => [h('div', 'tgs', ...[3, 5, 6, 3, 2, 4, 1, 2].map((n) => h('div', '', h('b'), h('s', '', `×${n}`), h('i'))))],
+    track: () => [h('div', 'trk', ...Array.from({ length: 4 }, () => h('div', '', h('b'), h('s'), h('s'), h('i'))))],
+    close: () => [h('div', 'clo', ...Array.from({ length: 5 }, () => h('div', '', h('i'), h('b'), h('s'))), h('u'))],
+    flow: () => [h('div', 'fw', ...Array.from({ length: 4 }, () => h('div', 'fb', h('i'), h('b'), h('b'))), h('u'))],
+    steps: () => [h('div', 'spr', h('u'), ...Array.from({ length: 5 }, () => h('div', '', h('i'), h('b')))), h('div', 'spf', ...bits(6), h('s'))],
+    inb: () => [h('div', 'ibl', ...Array.from({ length: 4 }, () => h('div', '', ...bits(2)))), h('div', 'ibt', h('u'), h('div', 'ibc', ...bits(4)), h('s'))],
+    unit: () => [h('div', 'un', h('div', 'wk', h('u'), h('div', 'dy', ...bits(7)), h('s')), h('div', 'rg'), ...Array.from({ length: 3 }, () => h('div', 'cd', ...bits(3))))],
+    tline: () => [h('div', 'tl', h('u'), ...Array.from({ length: 6 }, () => h('i')), h('b'))],
+    box: () => [h('div', 'bx', h('u'), h('div', 'fx', ...bits(4)), h('div', 'mx', ...bits(3), h('s'), h('s')), h('div', 'gx', ...bits(2)))],
+    door: () => [h('div', 'dr', ...Array.from({ length: 8 }, () => h('div', '', h('s'), ...bits(2))))],
+    snow: () => [h('div', 'sn', ...Array.from({ length: 5 }, () => h('i')), h('b'))],
+    home: () => [h('div', 'hm', ...Array.from({ length: 6 }, () => h('div', '', ...bits(2))))],
+    board: () => [h('div', 'qb', h('div', 'mix', ...bits(4)), h('div', 'tiles', ...Array.from({ length: 9 }, () => h('div', '', ...bits(3)))))],
+    tab: () => [h('div', 'win', h('div', 'strip', ...bits(2)), h('div', 'pg', h('div', '', ...bits(3))))],
+    tape: () => [h('div', 'tape'), h('div', 'mark', icon('triangle-exclamation')), h('div', 'words', ...bits(3))],
+  };
+
+  const num = (v) => { const [a, b] = String(v || '').split('.').map(Number); return (a || 0) * 1000 + (b || 0); };
+  // The page always wears CEA Atlas's own colours, whatever theme CEA has. Only light or dark follows the person's choice.
+  const wear = (theme) => { const dark = theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches); root.toggleAttribute('data-dark', dark); root.style.colorScheme = dark ? 'dark' : 'light'; };
+  const land = (paths) => { const s = svg('0 0 1360 230', ...paths); s.setAttribute('class', 'land'); s.setAttribute('preserveAspectRatio', 'none'); return s; };
+  const scene = () => {
+    const el = (tag, at, ...kids) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); e.append(...kids); return e; };
+    const tick = (a, from, to) => { const r = (a * Math.PI) / 180, p = (d) => `${(200 + d * Math.sin(r)).toFixed(1)} ${(200 - d * Math.cos(r)).toFixed(1)}`; return `M${p(from)}L${p(to)}`; };
+    const ticks = Array.from({ length: 72 }, (_, i) => i * 5), main = (a) => a % 90 === 0;
+    const compass = el('svg', { viewBox: '0 0 400 400', class: 'compass' },
+      el('circle', { cx: 200, cy: 200, r: 198 }), el('circle', { cx: 200, cy: 200, r: 122 }),
+      el('g', { class: 'turn' }, el('g', { class: 'dial' }, el('path', { class: 't', d: ticks.filter((a) => !main(a)).map((a) => tick(a, a % 30 ? 180 : 172, 188)).join('') }), el('path', { class: 'tt', d: ticks.filter(main).map((a) => tick(a, 170, 188)).join('') }),
+        ...['N', 'E', 'S', 'W'].map((t, i) => el('text', { x: 200, y: 60, transform: `rotate(${i * 90} 200 200)` }, t)))),
+      el('g', { class: 'needle' }, el('path', { d: 'M200 96 126 290 200 246Z', fill: '#fff' }), el('path', { d: 'M200 96 274 290 200 246Z', fill: '#27a3ef' })));
+    document.querySelector('.scene').append(compass, land(A.ridges.map((d, i) => [d, `fill:color-mix(in oklab,var(--frame),var(--high) ${[26, 17, 8, 0][i]}%)`])));
+    document.querySelector('footer').prepend(land(A.ridges.slice(-3).map((d) => [d])));
+    document.querySelectorAll('[data-back]').forEach((b) => b.prepend(glyph('arrow-left')));
+  };
+
+  // On the website there's no "since you last looked": the newest two versions are open, the rest wait under Earlier versions.
+  // Under each version is the full list of its changes, which the page holds already in #log so it reads without the script.
+  const now = root.dataset.version;
+  const draw = () => {
+    const all = NEWS.filter((n) => num(n.v) <= num(now)), top = all.slice(0, 2), rest = all.slice(2);
+    const log = [...document.querySelectorAll('#log .entry')], oldest = all.length ? num(all[all.length - 1].v) : 0;
+    const every = (list) => list.length ? h('div', 'every', ...list.map((e) => {
+      const d = h('details', 'all', h('summary', '', glyph('list-check'), h('span', '', `All the changes in ${e.id.slice(1)}`), glyph('chevron-down')));
+      const t = e.querySelector('h2'); if (t && t.textContent.trim() !== e.id.slice(1)) d.querySelector('span').append(h('small', '', t.textContent.replace(e.id.slice(1), '').trim()));
+      d.append(e.querySelector('ul')); d.id = e.id; return d; })) : null;
+    const part = (n, list) => h('section', 'ver', h('div', 'stop', h('span', 'num', n.v)), h('div', '', h('h2', '', n.t), n.items.length ? h('div', 'items', ...n.items.map(([ico, t, x, pic, where]) => {
+      const el = h('article', pic ? 'big' : 'small', pic ? h('div', `pic ${pic}`, ...DRAW[pic]()) : icon(ico), h('div', 'say', h('h3', '', t), h('p', '', x), where ? hint(where) : null)); if (pic) el.firstElementChild.setAttribute('aria-hidden', 'true'); return el; })) : null, every(list)));
+    const mine = (n) => log.filter((e) => e.dataset.v === n.v);
+    document.getElementById('lead').replaceChildren(h('b', '', `Version ${now}. `), 'What changed, newest first, each with its full list.');
+    const main = document.getElementById('main'); main.replaceChildren(...top.map((n) => part(n, mine(n))));
+    const first = log.filter((e) => num(e.dataset.v) < oldest);
+    const older = [...rest.map((n) => part(n, mine(n))), ...(first.length ? [part({ v: 'Before', t: 'The first versions', items: [] }, first)] : [])];
+    if (older.length) main.append(h('details', 'more', h('summary', '', 'Earlier versions', glyph('chevron-down')), ...older));
+    document.getElementById('log').remove();
+    const seen = new IntersectionObserver((l) => l.forEach((e) => e.target.classList.toggle('on', e.isIntersecting)), { threshold: 0.25 }); // the drawings only move while they're on screen
+    main.querySelectorAll('.pic').forEach((p) => seen.observe(p));
+  };
+  // A link to one version (changelog.html#v0.45.0) opens it, and whatever it's folded inside.
+  const show = () => {
+    const t = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!t) return;
+    for (let d = t; d; d = d.parentElement) if (d.tagName === 'DETAILS') d.open = true;
+    t.scrollIntoView({ block: 'start' });
+  };
+  const dark = matchMedia('(prefers-color-scheme: dark)');
+  wear('auto'); dark.addEventListener('change', () => wear('auto'));
+  scene(); draw(); root.dataset.ready = ''; show(); addEventListener('hashchange', show);
+})();
