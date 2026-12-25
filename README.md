@@ -66,7 +66,7 @@ This repository is the download page, served by GitHub Pages from the root of `m
 - **New version:** replace `download/cea-atlas.zip` and commit it. That's the only file that changes. The page reads the version, size and date from the manifest inside the zip. The zip must hold one folder, `CEA Atlas`, with `manifest.json` inside it.
 - **Version file:** also change `version` and `released` in `version.json`. CEA Atlas reads it to tell zip users a new version is out, so it must match the zip. The page shows a warning in the browser console if they differ.
 - **What's new:** add the new version's changes to the top of `changelog.html`. CEA Atlas links to it from its own What's new page.
-- **Store link:** once the Chrome Web Store approves the listing, put its address in `chromeStore` near the top of `index.html`. The button then becomes **Add to Chrome**.
+- **Store version:** the main button installs from the [Chrome Web Store](https://chromewebstore.google.com/detail/cea-atlas/kfagbdplfmookdhkdphfdlamlgpfiied). When the store publishes an update, change `storeVersion` near the top of `index.html`. While the zip is newer, the page says so.
 
 ## Licences
 

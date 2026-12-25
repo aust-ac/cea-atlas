@@ -21,10 +21,13 @@
   // Once CEA Atlas is on the Chrome Web Store (listed or unlisted), paste its address
   // into chromeStore. The main button then says "Add to Chrome" and installs from the store.
   // edgeStore is the same for Microsoft Edge Add-ons. Edge uses chromeStore if it's empty.
+  // storeVersion is the version the store has published. When the zip is newer, the page
+  // says so. Change it when the store publishes an update.
   window.SITE = {
     download: "download/cea-atlas.zip",
-    chromeStore: "",
-    edgeStore: ""
+    chromeStore: "https://chromewebstore.google.com/detail/cea-atlas/kfagbdplfmookdhkdphfdlamlgpfiied",
+    edgeStore: "",
+    storeVersion: "0.15.2"
   };
 </script>
 </head>
@@ -270,7 +273,9 @@
             <li><b>Select Add to Chrome</b> on the store page, then <b>Add extension</b>.</li>
             <li><b>Open or reload CEA.</b></li>
           </ol>
-          <p class="note"><a href="#zip-steps" id="zip-toggle">Can't use the store? Install from the zip instead.</a></p>
+          <p class="note" id="store-behind" hidden></p>
+          <p class="note">Added it from the zip before? Remove that copy on the extensions page first, so you don't have two.</p>
+          <p class="note"><a href="#zip-steps" id="zip-toggle">Can't use the store, or want the newest version now? Install from the zip instead.</a></p>
         </div>
         <div id="zip-steps">
           <p class="intro">Browsers only install in one click from their own stores. From the zip it takes four steps, once.</p>
@@ -518,6 +523,14 @@
     parts.push(document.createTextNode((version ? ' · ' : '') + size(buf.byteLength) + (date ? ' · ' + date : '')));
     parts.push(document.createTextNode(' · Chrome, Edge, Brave and other Chromium browsers on a computer'));
     meta.replaceChildren(...parts);
+    // The store reviews each update, so it can be behind the zip for a while.
+    const sv = S.storeVersion, newer = (a, b) => { const x = a.split('.').map(Number), y = b.split('.').map(Number); for (let i = 0; i < 3; i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); return false; };
+    if (store && !mobile && sv && version && newer(version, sv)) {
+      const s = document.createElement('strong'); s.textContent = 'Store: version ' + sv;
+      meta.replaceChildren(s, document.createTextNode('. The newest, ' + version + ', is in the zip (' + size(buf.byteLength) + '). Chrome, Edge, Brave and other Chromium browsers on a computer.'));
+      const b = $('store-behind'); b.hidden = false;
+      b.textContent = 'The store has version ' + sv + ' for now, and the newest is ' + version + '. Some features on this page are only in the zip until the store catches up. Store copies update by themselves when it does.';
+    }
     if (version) fetch('version.json', { cache: 'no-store' }).then(v => v.json()).then(v => {
       if (v.version !== version) console.warn('CEA Atlas: version.json says ' + v.version + ' but the zip is ' + version + '. Update version.json.');
     }).catch(() => {});
