@@ -23,11 +23,11 @@
 </header>
 <div class="page-head">
   <div class="hero-bg" aria-hidden="true"><span class="c1"></span><span class="glow"></span></div>
-  <div class="wrap lead"><h1>Privacy policy</h1><p>Last updated 25 December 2026. Applies to CEA Atlas 0.15.1 and later. The new version check starts in 0.20.0, and Streets in 0.22.0.</p></div>
+  <div class="wrap lead"><h1>Privacy policy</h1><p>Last updated 25 December 2026. Applies to CEA Atlas 0.15.1 and later. The version check starts in 0.20.0. Streets was in 0.22.0 and 0.23.0 only.</p></div>
 </div>
 <main class="wrap doc" id="main">
 
-  <p>CEA Atlas is an independent browser extension that redraws the screens of the Cadet Enterprise Application (CEA). It isn't made, approved or endorsed by Defence, any cadet service or CadetNet. This policy says what it does with data. In short: <b>it talks to CEA itself. It also talks to a website of your choosing only if you add a sound link, to Geoscience Australia only if you turn on street maps, and, for copies added from the zip, to this website once a day to check for a new version. It keeps your settings in your own browser, and sends personal details nowhere.</b></p>
+  <p>CEA Atlas is an independent browser extension that redraws the screens of the Cadet Enterprise Application (CEA). It isn't made, approved or endorsed by Defence, any cadet service or CadetNet. This policy says what it does with data. In short: <b>it talks to CEA itself. It also talks to a website of your choosing only if you add a sound link, and, for copies added from the zip, to this website once a day to check for a new version. It keeps your settings in your own browser, and sends personal details nowhere.</b></p>
 
   <h2>Where it runs</h2>
   <p>Only on CEA's pages at <code>https://apps.cadetnet.gov.au</code>. It does nothing on any other website.</p>
@@ -40,7 +40,8 @@
   <ul>
     <li><b>CEA's own server.</b> It uses CEA's own requests, signed in as you. To make CEA lighter, it swaps CEA's slow two-minute Home request for CEA's own lighter one, and asks for a few lists that CEA's own pages use.</li>
     <li><b>Optional extras</b>, such as Qualifications watch and Unit snapshot, are off until you turn them on. When on, they read from CEA one request at a time, with a limit each hour.</li>
-    <li><b>Geoscience Australia, only if you turn on Streets (0.22.0 and later).</b> Streets is an option on the unit tree's map of Australia, and it's off until you turn it on. While it's on and you're zoomed well in, your browser asks <code>services.ga.gov.au</code>, run by Geoscience Australia (an Australian Government agency), for street map pictures. Each request holds only the number of a map square. Geoscience Australia sees your internet address and browser type, that the request came from CadetNet, and which part of the map you're looking at. No unit, name, record or cookie is sent. Turn Streets off and the requests stop.</li>
+    <li><b>Google Maps, only if you press Find in Google Maps (0.24.0 and later).</b> A unit's card on the map has a <b>Find in Google Maps</b> link. Pressing it opens Google Maps in a new tab, searching for the parade location CEA holds for that unit. Nothing is sent to Google unless you press it.</li>
+    <li><b>Geoscience Australia, in 0.22.0 and 0.23.0 only, and only if you turned on Streets.</b> 0.24.0 removed Streets, so newer versions never ask Geoscience Australia for anything. In those two versions, Streets was off until you turned it on. While it was on and you were zoomed well in, your browser asked <code>services.ga.gov.au</code>, run by Geoscience Australia (an Australian Government agency), for street map pictures. Each request held only the number of a map square. Geoscience Australia saw your internet address and browser type, that the request came from CadetNet, and which part of the map you were looking at. No unit, name, record or cookie was sent. Turning Streets off stopped the requests.</li>
     <li><b>A sound link, only if you add one.</b> If you paste a link to your own notification sound, your browser fetches the sound from that website. When you first add it, that website can see the request came from CEA's address. If the website allows it, a copy is kept in your browser and the website isn't asked again. No personal details are sent.</li>
     <li><b>This website, to check for a new version (0.20.0 and later).</b> If you added CEA Atlas from the zip, it checks this website at most once a day, while CEA is open, to see if there's a newer version. The request says nothing about you, your settings or CEA. The website is hosted by GitHub, which sees what any website sees (your internet address and browser type) and the ID Chrome gave your copy of the extension. You can turn it off in the pop-up under <b>Tell me about new versions</b>, or at the bottom of What's new. Copies from the Chrome Web Store never check, because Chrome updates them.</li>
     <li><b>No one else.</b> There are no analytics, no tracking, no advertising and no servers of CEA Atlas's own. Fonts, pictures and the built-in sounds are inside the extension. It doesn't run code from anywhere else.</li>
@@ -52,7 +53,7 @@
     <li>Your settings: on or off, light or dark, your theme and which cadet service you're in (Army, Navy, Air Force or neither), which optional extras are on, and the notification sound's settings.</li>
     <li>Your Home layout, and any list filters you choose to keep. Never anything you typed into a field.</li>
     <li>Whether you've hidden the route on workflow history.</li>
-    <li>Whether Streets is on, whether seasonal effects are on, and the day snow last fell on Home, so it only falls down the page once a day.</li>
+    <li>Whether seasonal effects are on, and the day snow last fell on Home, so it only falls down the page once a day.</li>
     <li>Whether to show What's new after an update, and which version you had before the last update.</li>
     <li>For the new version check (zip copies only): the newest version number it has seen, when it last asked, and which version's notice you put away.</li>
     <li>To tell what's new, the highest task and notification numbers you've seen, and when a sound last played.</li>
