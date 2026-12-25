@@ -271,3 +271,24 @@
   .show-list{margin-right:-24px;padding-right:24px}
 }
 .show-list button:focus-visible,.gal-chips button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+
+/* Your own report and Help */
+.mk-col-list{display:flex;flex-direction:column;gap:.3em}
+.mk-col-list span{padding:.35em .7em;border:1px solid var(--m-line);border-radius:.45em;background:var(--m-bg);color:var(--m-ink)}
+.mk-own{flex:1;padding:1.4em 1.6em;display:flex;flex-direction:column;gap:.4em;min-width:0}
+.mk-prog-bar{position:relative;height:1.9em;border-radius:.5em;background:var(--m-soft);border:1px solid var(--m-line);overflow:hidden;display:flex;align-items:center}
+.mk-prog-bar i{position:absolute;left:0;top:0;bottom:0;background:color-mix(in srgb,var(--sky) 30%,transparent)}
+.mk-prog-bar span{position:relative;padding:0 .8em;font-size:.9em;color:var(--m-ink);font-weight:600}
+.mk-grp em{font-style:normal;font-weight:600;color:var(--m-mut);font-size:.9em;margin-left:.4em}
+.mk-own .mk-grp{color:var(--link)}
+.mk-t.ui td{border-color:var(--m-line);background:var(--m-card);color:var(--m-ink)}
+.mk-t.ui th{color:var(--m-mut)}
+.mk-t.ui td:not(:first-child){width:auto}
+.mk-helppage{flex:1;padding:1.6em 1.8em;display:flex;flex-direction:column;gap:.5em}
+.mk-sub{margin:0;font-size:1.05em}
+.mk-ghost.two{grid-template-columns:repeat(2,1fr);padding:.6em 0;opacity:.5}
+.mk-help{width:38%;background:var(--m-card);border-left:1px solid var(--m-line);padding:1.3em 1.4em;display:flex;flex-direction:column;gap:.3em;box-shadow:-.6em 0 1.6em rgba(11,27,51,.08)}
+.mk-help p{margin:0}
+.mk-help-h{display:flex;justify-content:space-between;align-items:center;font-size:1.25em;padding-bottom:.4em;border-bottom:1px solid var(--m-line)}
+.mk-help-h span{font-size:.6em;padding:.2em .7em;border-radius:99em;background:color-mix(in srgb,var(--sky) 18%,var(--m-card));color:var(--m-ink);font-weight:700}
+.mk-tip{background:#fff4e5;border-left:.25em solid #d97706;padding:.4em .6em;border-radius:.3em;color:#5b3a06}

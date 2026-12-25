@@ -54,7 +54,7 @@
   <div class="hero-bg" aria-hidden="true"><span class="c1"></span><span class="c2"></span><span class="glow"></span></div>
   <div class="wrap hero-main">
     <div class="hero-copy">
-      <a class="pill" href="changelog.html" id="pill"><span class="pill-v" id="pill-v">New</span><span id="pill-t">Atlas builder, rolls, activity packs and Turning 18</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="pill" href="changelog.html" id="pill"><span class="pill-v" id="pill-v">New</span><span id="pill-t">Your own reports, help on every page and every screen redrawn</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
       <h1><span class="l1">A clearer way</span> <span class="l2">around <em>CEA</em></span></h1>
       <p class="lede">CEA Atlas is a browser extension that gives the Cadet Enterprise Application clearer, faster screens. CEA still runs underneath: it signs you in, decides what you can see, checks what you type and saves it.</p>
       <div class="get">
@@ -85,10 +85,12 @@
     <div class="wrap">
       <p class="eyebrow">The big jobs</p>
       <h2>Made for the work units actually do</h2>
-      <p class="intro">Rolls, joiners, promotions, tasks and activity paperwork, each on a screen of its own. These are drawings of the real screens, with made-up people and units. Every Submit still presses CEA's own button.</p>
+      <p class="intro">Rolls, joiners, promotions, tasks, your own reports and activity paperwork, each on a screen of its own. These are drawings of the real screens, with made-up people and units. Every Submit still presses CEA's own button.</p>
       <div class="show">
         <div class="show-list" role="tablist" aria-label="Features" aria-orientation="vertical">
           <button type="button" role="tab" id="st-builder" aria-controls="sp-builder" aria-selected="true" tabindex="0"><b>Atlas builder and rolls</b><span>Every report Atlas makes, on one screen. Rolls to print, save as a PDF or open in Excel.</span></button>
+          <button type="button" role="tab" id="st-own" aria-controls="sp-own" aria-selected="false" tabindex="-1"><b>Your own report</b><span>Pick a list, the columns, groups and rules. Totals, Excel and PDF.</span></button>
+          <button type="button" role="tab" id="st-help" aria-controls="sp-help" aria-selected="false" tabindex="-1"><b>Help on every page</b><span>What a page is for, what catches people out, and what CEA's words mean.</span></button>
           <button type="button" role="tab" id="st-pack" aria-controls="sp-pack" aria-selected="false" tabindex="-1"><b>Activity pack</b><span>An activity on A4: cover, program, numbers, staff, risks and an emergency page.</span></button>
           <button type="button" role="tab" id="st-door" aria-controls="sp-door" aria-selected="false" tabindex="-1"><b>Mark at the door</b><span>A full-screen roll made for touch. Tap people in as they arrive.</span></button>
           <button type="button" role="tab" id="st-tasks" aria-controls="sp-tasks" aria-selected="false" tabindex="-1"><b>Tasks like an inbox</b><span>Late, today and this week, with the next task opening by itself.</span></button>
@@ -144,6 +146,69 @@
               </div>
             </div>
             <p class="mk-cap"><b>Atlas builder.</b> Rolls for an activity or a unit: sign in and out, tick them off, or just the names. Pick the days, group people, add your own columns and blank lines. People only see the reports their CEA access allows.</p>
+          </div>
+
+          <!-- Your own report -->
+          <div class="mk-wrap" role="tabpanel" id="sp-own" aria-labelledby="st-own" hidden>
+            <div class="mk" aria-hidden="true">
+              <div class="mk-bar"><i class="mk-logo"></i><b>Sample Unit</b><span class="mk-nav"><u>Home</u><u>People</u><u>Activities</u><u>Learning</u><u>Units</u><u class="on">Reports</u></span></div>
+              <div class="mk-body mk-builder">
+                <div class="mk-side">
+                  <p class="mk-h">Your own report</p>
+                  <p class="mk-k">About</p>
+                  <div class="mk-chips"><span class="on">People</span><span>Activities</span><span>Leave</span><span>Expenses</span></div>
+                  <p class="mk-k">Columns</p>
+                  <div class="mk-col-list"><span>⋮⋮ Name</span><span>⋮⋮ Rank</span><span>⋮⋮ Unit</span><span>⋮⋮ Joined</span></div>
+                  <p class="mk-k">Group by</p>
+                  <div class="mk-field">Unit <em>▾</em></div>
+                  <p class="mk-k">Rules</p>
+                  <div class="mk-field">Status is <b>Active</b></div>
+                  <div class="mk-btns"><span class="mk-b">Run</span><span class="mk-b soft">Save design</span></div>
+                </div>
+                <div class="mk-own">
+                  <div class="mk-prog-bar"><i style="width:66%"></i><span>Reading page 8 of 12 · Stop</span></div>
+                  <div class="mk-grp">Sample Unit <em>24 people</em></div>
+                  <table class="mk-t ui">
+                    <tr><th>Name</th><th>Rank</th><th>Unit</th><th>Joined</th></tr>
+                    <tr><td>A Rivers</td><td>CDTSGT</td><td>Sample Unit</td><td>Feb 2022</td></tr>
+                    <tr><td>B Okafor</td><td>CDTCPL</td><td>Sample Unit</td><td>Jul 2023</td></tr>
+                    <tr><td>C Lindqvist</td><td>CDT</td><td>Sample Unit</td><td>Mar 2025</td></tr>
+                  </table>
+                  <div class="mk-grp">Sample Depot <em>11 people</em></div>
+                  <table class="mk-t ui">
+                    <tr><td>E Haddad</td><td>CDTLCPL</td><td>Sample Depot</td><td>Aug 2024</td></tr>
+                    <tr><td>G Patel</td><td>CDT</td><td>Sample Depot</td><td>Jan 2026</td></tr>
+                  </table>
+                  <div class="mk-btns end"><span class="mk-b soft">Print</span><span class="mk-b soft">PDF</span><span class="mk-b">Excel</span></div>
+                </div>
+              </div>
+            </div>
+            <p class="mk-cap"><b>Your own report.</b> In Atlas builder: pick from ten read-only lists CEA's own screens already use, then the columns, order, groups and rules. Totals count groups, add up money and average days. Rows appear as they arrive, and Stop keeps what's there.</p>
+          </div>
+
+          <!-- Help -->
+          <div class="mk-wrap" role="tabpanel" id="sp-help" aria-labelledby="st-help" hidden>
+            <div class="mk" aria-hidden="true">
+              <div class="mk-bar"><i class="mk-logo"></i><b>Sample Unit</b><span class="mk-nav"><u>Home</u><u>People</u><u class="on">Activities</u><u>Learning</u><u>Units</u><u>Reports</u></span></div>
+              <div class="mk-body mk-builder">
+                <div class="mk-helppage">
+                  <p class="mk-h">Activity nominations</p>
+                  <p class="mk-sub">Put people forward for an activity, and see who has been approved.</p>
+                  <div class="mk-ghost two"><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="mk-help">
+                  <p class="mk-help-h"><b>About this page</b><span>Follows you ✓</span></p>
+                  <p class="mk-k">What you can do</p>
+                  <p>Nominate cadets and staff, change a role, or take a nomination back before it's approved.</p>
+                  <p class="mk-k">What catches people out</p>
+                  <p class="mk-tip">Nothing is sent until you press CEA's own Submit button.</p>
+                  <p class="mk-k">Words CEA uses</p>
+                  <p><b>Nomination window</b> · the dates nominations can be made</p>
+                  <p class="mk-more">Open the help centre →</p>
+                </div>
+              </div>
+            </div>
+            <p class="mk-cap"><b>Help on every page.</b> A line under each page's name says what it's for. About this page has what you can do there, what catches people out, step-by-step guides and CEA's words, with CEA's own help first where it has any.</p>
           </div>
 
           <!-- Activity pack -->
@@ -514,19 +579,19 @@
       <p class="intro">After each update, CEA Atlas opens a short What's new page of its own, once. The full list of changes for every version is on the <a href="changelog.html">What's new page</a>.</p>
       <div class="news">
         <article class="nv reveal">
-          <span class="vb">0.40</span>
-          <h3>Atlas builder and rolls</h3>
-          <p>Every report Atlas makes, on one full screen. Rolls for an activity or a unit, with your own columns, to print, save as a PDF or open in Excel.</p>
+          <span class="vb">0.45</span>
+          <h3>Every remaining screen</h3>
+          <p>The last of CEA's old screens are redrawn, from claims and cashbook statements to risk assessments. Pages say when CEA sends a fault and offer to try again, and ask CEA for less.</p>
         </article>
         <article class="nv reveal">
-          <span class="vb">0.39</span>
-          <h3>Turning 18</h3>
-          <p>Who in a unit is reaching the age limit, and when: a timeline, a list, a PDF and a real Excel workbook.</p>
+          <span class="vb">0.42</span>
+          <h3>Your own report</h3>
+          <p>Pick people, activities, leave, applications or money, then choose the columns, groups and rules. Totals, Excel and PDF, and a design you can save.</p>
         </article>
         <article class="nv reveal">
-          <span class="vb">0.38</span>
-          <h3>Activity pack</h3>
-          <p>An activity on A4 in your service's colours, with an emergency page at the back. Names stay out until they're ticked.</p>
+          <span class="vb">0.41</span>
+          <h3>Help on every page</h3>
+          <p>A line under each page's name says what it's for, and About this page explains what you can do there and what catches people out. There's a help centre too.</p>
         </article>
       </div>
       <p class="more"><a class="btn btn-soft" href="changelog.html">See every change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></p>
