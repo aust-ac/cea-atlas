@@ -7,6 +7,17 @@
 (() => {
   'use strict';
   const NEWS = [
+    { v: '0.54', t: 'Every role on one map', items: [
+      ['table', 'Role map', 'For system admins. What every role can do in CEA and on the older pages, side by side.', 'rmn', 'Open <b>Toolbox</b>, then <b>Role map</b>'],
+      ['coins', 'Roles by CVP tier', 'Which roles get each tier, which have none set, and what changes soon.', 'cvn', 'Open <b>Role map</b>, then <b>CVP tiers</b>'],
+      ['magnifying-glass', 'Worth a look', 'Roles that do the same thing, roles that do nothing, and permissions nobody uses.', 'wln', 'Open <b>Role map</b>, then <b>Worth a look</b>'],
+    ] },
+    { v: '0.53', t: 'Faster reports, and activities you can sort', items: [
+      ['list-check', 'Sort your activities', 'Tell Atlas what’s a parade night, what’s field and what’s community. Every report uses it.', 'kdn', 'Open <b>Year planner</b>, then <b>Sort them one by one</b>'],
+      ['arrow-up-right-from-square', 'Quicker to load', 'Reports that read a lot of records now read up to three at once.', 'fsn', 'Open any report. There’s nothing to turn on'],
+      ['clock', 'You can see it working', 'The commander’s brief says what it’s getting and how far along it is.', 'ldn', 'Open <b>Units</b>, then <b>Commander’s brief</b>'],
+      ['table', 'Tidier old pages', 'Buttons, search boxes and tables line up on the pages CEA hasn’t rebuilt.', 'oln', 'Open one of CEA’s older pages'],
+    ] },
     { v: '0.52', t: 'What’s next, what’s stopping you, and who’s on duty', items: [
       ['clock', 'Duty roster board', 'One day at a time, with the gaps, the groups with two duties at once, and anyone in both.', 'dtn', 'Open an activity, then <b>Conduct</b>, <b>Roster</b> and <b>By day</b>'],
       ['flag', 'My path', 'The way to your next rank as a trail, with what’s done and what’s left.', 'mpn', 'Open <b>Learning</b>, then <b>My path</b>'],
@@ -226,6 +237,13 @@
     mpn: () => [h('div', 'mpx', ...Array.from({ length: 5 }, () => h('i')))],
     wyn: () => [h('div', 'wyx', ...Array.from({ length: 4 }, () => h('p', null, h('i'), h('b'))), h('u'))],
     dpn: () => [h('div', 'dpx', ...Array.from({ length: 3 }, () => h('p', null, h('b'), h('i'), h('i'), h('i'))))],
+    kdn: () => [h('div', 'kdx', ...Array.from({ length: 4 }, () => h('p', null, h('i'), h('b'), h('u'))))],
+    fsn: () => [h('div', 'fsx', ...Array.from({ length: 3 }, () => h('p', null, ...Array.from({ length: 4 }, () => h('i')))))],
+    ldn: () => [h('div', 'ldx', h('b'), h('u', null, h('i')), ...Array.from({ length: 3 }, () => h('p')))],
+    oln: () => [h('div', 'olx', h('p', null, h('b'), h('b')), ...Array.from({ length: 4 }, () => h('i')))],
+    rmn: () => [h('div', 'rmx', ...Array.from({ length: 48 }, () => h('i')))],
+    cvn: () => [h('div', 'cvx', ...Array.from({ length: 4 }, () => h('i')))],
+    wln: () => [h('div', 'wlx', h('p', null, h('i'), h('i'), h('i')), h('p', null, h('i'), h('i'), h('i')), h('b'))],
     rdy: () => [h('div', 'ryb', ...Array.from({ length: 4 }, (_, r) => h('p', '', h('b'), ...Array.from({ length: 6 }, () => h('i')))))],
     wcf: () => [h('div', 'wfl', h('p', '', h('i'), h('b'), h('u')), h('p', 'on', h('i'), h('b'), h('u')), h('p', '', h('i'), h('b'), h('u')))],
     flt: () => [h('div', 'fls', h('i'), h('b')), h('div', 'flp', h('u'), h('u'), h('u'), h('u')), h('div', 'flm', h('i'), h('i'), h('i')), h('div', 'fll', h('i'), h('i'), h('i'))],
