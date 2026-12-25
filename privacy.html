@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy: CEA Atlas</title>
+<meta name="description" content="How the CEA Atlas browser extension handles data.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b1b33">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon.png" sizes="128x128">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="img/icon.svg" alt="" width="36" height="36"><span class="word">CEA Atlas</span></a>
+    <span class="tag">Independent and unofficial</span>
+    <nav aria-label="Site"><a href="./#features">Features</a><a href="./#tour">Tour</a><a href="changelog.html">What's new</a><a href="./#install">Install</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
+  </div>
+</header>
+<div class="page-head">
+  <div class="hero-bg" aria-hidden="true"><span class="c1"></span><span class="glow"></span></div>
+  <div class="wrap lead"><h1>Privacy policy</h1><p>Last updated 25 December 2026. Applies to CEA Atlas 0.15.1 and later. The new version check starts in 0.20.0, and Streets in 0.22.0.</p></div>
+</div>
+<main class="wrap doc" id="main">
+
+  <p>CEA Atlas is an independent browser extension that redraws the screens of the Cadet Enterprise Application (CEA). It isn't made, approved or endorsed by Defence, any cadet service or CadetNet. This policy says what it does with data. In short: <b>it talks to CEA itself. It also talks to a website of your choosing only if you add a sound link, to Geoscience Australia only if you turn on street maps, and, for copies added from the zip, to this website once a day to check for a new version. It keeps your settings in your own browser, and sends personal details nowhere.</b></p>
+
+  <h2>Where it runs</h2>
+  <p>Only on CEA's pages at <code>https://apps.cadetnet.gov.au</code>. It does nothing on any other website.</p>
+
+  <h2>What it reads</h2>
+  <p>To draw its screens, CEA Atlas reads what CEA already shows you and what CEA's server sends your browser. That can include personal details, such as names, ranks, units, contact details, qualifications, activities, tasks and messages. It can only see what your own CEA account is allowed to see.</p>
+  <p>This happens inside your browser. CEA Atlas shows it on the page and then lets it go. It doesn't copy it, save it or send it anywhere.</p>
+
+  <h2>Who it talks to</h2>
+  <ul>
+    <li><b>CEA's own server.</b> It uses CEA's own requests, signed in as you. To make CEA lighter, it swaps CEA's slow two-minute Home request for CEA's own lighter one, and asks for a few lists that CEA's own pages use.</li>
+    <li><b>Optional extras</b>, such as Qualifications watch and Unit snapshot, are off until you turn them on. When on, they read from CEA one request at a time, with a limit each hour.</li>
+    <li><b>Geoscience Australia, only if you turn on Streets (0.22.0 and later).</b> Streets is an option on the unit tree's map of Australia, and it's off until you turn it on. While it's on and you're zoomed well in, your browser asks <code>services.ga.gov.au</code>, run by Geoscience Australia (an Australian Government agency), for street map pictures. Each request holds only the number of a map square. Geoscience Australia sees your internet address and browser type, that the request came from CadetNet, and which part of the map you're looking at. No unit, name, record or cookie is sent. Turn Streets off and the requests stop.</li>
+    <li><b>A sound link, only if you add one.</b> If you paste a link to your own notification sound, your browser fetches the sound from that website. When you first add it, that website can see the request came from CEA's address. If the website allows it, a copy is kept in your browser and the website isn't asked again. No personal details are sent.</li>
+    <li><b>This website, to check for a new version (0.20.0 and later).</b> If you added CEA Atlas from the zip, it checks this website at most once a day, while CEA is open, to see if there's a newer version. The request says nothing about you, your settings or CEA. The website is hosted by GitHub, which sees what any website sees (your internet address and browser type) and the ID Chrome gave your copy of the extension. You can turn it off in the pop-up under <b>Tell me about new versions</b>, or at the bottom of What's new. Copies from the Chrome Web Store never check, because Chrome updates them.</li>
+    <li><b>No one else.</b> There are no analytics, no tracking, no advertising and no servers of CEA Atlas's own. Fonts, pictures and the built-in sounds are inside the extension. It doesn't run code from anywhere else.</li>
+  </ul>
+
+  <h2>What it keeps, and where</h2>
+  <p>Everything below stays in your browser, on your computer. None of it is sent anywhere, and none of it is linked to your name.</p>
+  <ul>
+    <li>Your settings: on or off, light or dark, your theme and which cadet service you're in (Army, Navy, Air Force or neither), which optional extras are on, and the notification sound's settings.</li>
+    <li>Your Home layout, and any list filters you choose to keep. Never anything you typed into a field.</li>
+    <li>Whether you've hidden the route on workflow history.</li>
+    <li>Whether Streets is on, whether seasonal effects are on, and the day snow last fell on Home, so it only falls down the page once a day.</li>
+    <li>Whether to show What's new after an update, and which version you had before the last update.</li>
+    <li>For the new version check (zip copies only): the newest version number it has seen, when it last asked, and which version's notice you put away.</li>
+    <li>To tell what's new, the highest task and notification numbers you've seen, and when a sound last played.</li>
+    <li>The names and descriptions of learning programs you can start, for up to 30 days.</li>
+    <li>For the optional extras, totals and the times they asked CEA. Never names or record numbers.</li>
+    <li>Message templates you put on the template shelf, and your own sound file or sound link. Only if you choose to.</li>
+  </ul>
+
+  <h2>What it never does</h2>
+  <ul>
+    <li>Sell, share or transfer any data to anyone.</li>
+    <li>Use data for advertising, profiling, credit or lending decisions, or anything other than drawing CEA's screens for you.</li>
+    <li>Save anything to CEA by itself. When you save, it presses CEA's own button, and CEA checks it as usual.</li>
+    <li>Follow you to other websites, or send personal details anywhere.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><b>Access to CEA's pages</b>, so it can draw its screens there.</li>
+    <li><b><code>storage</code></b>, so your settings are still there next time.</li>
+  </ul>
+
+  <h2>Removing your data</h2>
+  <p>Remove CEA Atlas from your browser's extensions page and its settings go with it. To clear what it kept in CEA's pages without removing it, clear your browser's site data for <code>apps.cadetnet.gov.au</code>. That also signs you out of CEA.</p>
+
+  <h2>Changes</h2>
+  <p>If a new version handles data differently, this page will change before that version is released, and the date at the top will show when.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy, or about CEA Atlas: <a href="https://github.com/aust-ac/cea-atlas/issues">raise an issue on GitHub</a>. Issues are public, so please don't put personal details or anything from CEA in one.</p>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon.svg" alt="" width="32" height="32"><span class="word">CEA Atlas</span></a>
+    <p><b>CEA Atlas</b> is an independent project, offered free and without warranty. It isn't made, approved or endorsed by Defence, the Australian Army Cadets, Australian Navy Cadets, Australian Air Force Cadets or CadetNet.</p>
+    <p class="links"><a href="./">Home</a> · <a href="changelog.html">What's new</a> · <a href="privacy.html">Privacy policy</a> · <a href="./#disclaimer">Disclaimer</a> · <a href="https://github.com/aust-ac/cea-atlas/issues">Report a problem</a></p>
+  </div>
+</footer>
+<script>(()=>{const t=document.querySelector('.top'),f=()=>t.classList.toggle('stuck',scrollY>8);addEventListener('scroll',f,{passive:true});f()})()</script>
+</body>
+</html>

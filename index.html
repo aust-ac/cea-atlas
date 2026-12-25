@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CEA Atlas: a clearer way around CEA</title>
+<meta name="description" content="CEA Atlas is an independent browser extension that gives the Cadet Enterprise Application clearer, faster screens. Not made, approved or endorsed by Defence, the cadet services or CadetNet.">
+<!-- Keeps search engines away for now. Remove it when you want the page to be found. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b1b33">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon.png" sizes="128x128">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+  document.documentElement.classList.add('js');
+  // For a new version, replace download/cea-atlas.zip. The page reads the version from inside it.
+  //
+  // Once CEA Atlas is on the Chrome Web Store (listed or unlisted), paste its address
+  // into chromeStore. The main button then says "Add to Chrome" and installs from the store.
+  // edgeStore is the same for Microsoft Edge Add-ons. Edge uses chromeStore if it's empty.
+  window.SITE = {
+    download: "download/cea-atlas.zip",
+    chromeStore: "",
+    edgeStore: ""
+  };
+</script>
+</head>
+<body>
+<div class="scrollbar" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to the page</a>
+
+<div class="strip" role="note">
+  <div class="wrap"><b>Independent and unofficial.</b> CEA Atlas isn't made, approved or endorsed by Defence, any cadet service or CadetNet. <a href="#disclaimer">Read the disclaimer</a></div>
+</div>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="img/icon.svg" alt="" width="36" height="36"><span class="word">CEA Atlas</span></a>
+    <span class="tag">Independent and unofficial</span>
+    <nav aria-label="On this page">
+      <a href="#features">Features</a><a href="#tour">Tour</a><a href="changelog.html">What's new</a><a href="#install">Install</a><a href="#questions">Questions</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-bg" aria-hidden="true"><span class="c1"></span><span class="c2"></span><span class="glow"></span></div>
+  <div class="wrap hero-main">
+    <div class="hero-copy">
+      <a class="pill" href="changelog.html" id="pill"><span class="pill-v" id="pill-v">New</span><span id="pill-t">Seasonal touches, a rebuilt Home and smoother maps</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <h1><span class="l1">A clearer way</span> <span class="l2">around <em>CEA</em></span></h1>
+      <p class="lede">CEA Atlas is a browser extension that gives the Cadet Enterprise Application clearer, faster screens. CEA still runs underneath: it signs you in, decides what you can see, checks what you type and saves it.</p>
+      <div class="get">
+        <a class="btn btn-main" id="get" href="download/cea-atlas.zip" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+          <span id="get-label">Download for Chrome</span>
+        </a>
+        <a class="btn btn-quiet" id="alt" href="#install" hidden></a>
+        <a class="btn btn-quiet" id="how" href="#install">How to install</a>
+      </div>
+      <p class="meta" id="meta">For Chrome, Edge, Brave and other Chromium browsers on a computer.</p>
+      <p class="fit" id="fit" aria-live="polite"></p>
+    </div>
+    <div class="hero-art">
+      <figure class="window">
+        <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>apps.cadetnet.gov.au</span></div>
+        <img src="img/home.jpg" width="1280" height="800" alt="CEA Atlas Home: a greeting, counts of tasks and notifications, a month calendar and lists of tasks and notifications, with made-up people" fetchpriority="high">
+      </figure>
+      <span class="chip k1" aria-hidden="true"><kbd>Ctrl</kbd><kbd>K</kbd> Find anything</span>
+      <span class="chip k2" aria-hidden="true"><i class="dot"></i> Light or dark</span>
+      <span class="chip k3" aria-hidden="true"><i class="dot on"></i> CEA still saves it</span>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <section id="features">
+    <div class="wrap">
+      <p class="eyebrow">What it does</p>
+      <h2>CEA, redrawn. Still CEA underneath.</h2>
+      <p class="intro">CEA Atlas changes how CEA looks in your browser and adds a few optional extras. It never saves anything by itself: every Submit presses CEA's own button, so CEA's checks still run.</p>
+      <div class="bento">
+        <article class="card big reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></div>
+          <h3>A home you arrange</h3><p>Choose from 17 widgets, drag them where you want them and size them to suit.</p>
+          <img class="peek" src="img/home.jpg" width="1280" height="800" alt="" loading="lazy">
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg></div>
+          <h3>Reports that fit</h3><p>Reports fill the screen, with one bar for pages, find, size and export. Table view reads every page into one table to sort and filter.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></svg></div>
+          <h3>Your service, on paper</h3><p>A service record on A4, to print or save as a PDF. Personal details stay out unless you tick them.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+          <h3>Easier to find things</h3><p>A finder on <kbd>Ctrl</kbd> + <kbd>K</kbd>, lists that show which filters are on, and a unit tree with a map.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 18c6 0 4-12 10-12" stroke-dasharray="3 3"/></svg></div>
+          <h3>Requests as a route</h3><p>Workflow history shows what happened to a request and who has it now, with a route you can replay.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
+          <h3>Tasks and notifications</h3><p>A tasks inbox beside the bell, and a choice of nine sounds when something new arrives, if you want one.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></div>
+          <h3>Your colours, light or dark</h3><p>Army, Navy and Air Force cadet themes and a neutral one, each in light and dark.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+          <h3>Quick and steady</h3><p>Pages open as soon as CEA knows who you are, hold still while they load, and work well with a keyboard or screen reader.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div>
+          <h3>Optional extras</h3><p>Qualifications watch, a unit snapshot, search as you type, calendar files and a template shelf. All off until you turn them on.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/></svg></div>
+          <h3>Off in one press</h3><p><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd>, the toolbar icon, or <b>Use the original CEA</b> at the bottom of any page.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tour" class="tour-sec">
+    <div class="wrap">
+      <p class="eyebrow">Take a look</p>
+      <h2>A tour, in the neutral theme</h2>
+      <p class="intro">Every picture uses made-up people and units. Select a picture to see it full size.</p>
+      <div class="tour">
+        <div class="tabs" role="tablist" aria-label="Screens">
+          <button type="button" role="tab" id="t-home" aria-controls="p-home" aria-selected="true" tabindex="0"><img src="img/home.jpg" alt="" width="1280" height="800" loading="lazy"><span>Home</span></button>
+          <button type="button" role="tab" id="t-dark" aria-controls="p-dark" aria-selected="false" tabindex="-1"><img src="img/home-dark.jpg" alt="" width="1280" height="800" loading="lazy"><span>Home in dark</span></button>
+          <button type="button" role="tab" id="t-finder" aria-controls="p-finder" aria-selected="false" tabindex="-1"><img src="img/finder.jpg" alt="" width="1280" height="800" loading="lazy"><span>Finder</span></button>
+          <button type="button" role="tab" id="t-person" aria-controls="p-person" aria-selected="false" tabindex="-1"><img src="img/person.jpg" alt="" width="1280" height="800" loading="lazy"><span>A person</span></button>
+          <button type="button" role="tab" id="t-record" aria-controls="p-record" aria-selected="false" tabindex="-1"><img src="img/full-record.jpg" alt="" width="1280" height="800" loading="lazy"><span>Full record</span></button>
+          <button type="button" role="tab" id="t-paper" aria-controls="p-paper" aria-selected="false" tabindex="-1"><img src="img/service-record.jpg" alt="" width="1280" height="800" loading="lazy"><span>Service record</span></button>
+          <button type="button" role="tab" id="t-reports" aria-controls="p-reports" aria-selected="false" tabindex="-1"><img src="img/reports-list.jpg" alt="" width="1280" height="800" loading="lazy"><span>Reports list</span></button>
+          <button type="button" role="tab" id="t-report" aria-controls="p-report" aria-selected="false" tabindex="-1"><img src="img/report-bar.jpg" alt="" width="1280" height="800" loading="lazy"><span>A report</span></button>
+          <button type="button" role="tab" id="t-options" aria-controls="p-options" aria-selected="false" tabindex="-1"><img src="img/report-options.jpg" alt="" width="1280" height="800" loading="lazy"><span>Report options</span></button>
+          <button type="button" role="tab" id="t-table" aria-controls="p-table" aria-selected="false" tabindex="-1"><img src="img/report-table.jpg" alt="" width="1280" height="800" loading="lazy"><span>Table view</span></button>
+          <button type="button" role="tab" id="t-activity" aria-controls="p-activity" aria-selected="false" tabindex="-1"><img src="img/activity.jpg" alt="" width="1280" height="800" loading="lazy"><span>An activity</span></button>
+          <button type="button" role="tab" id="t-units" aria-controls="p-units" aria-selected="false" tabindex="-1"><img src="img/unit-map.jpg" alt="" width="1280" height="800" loading="lazy"><span>Unit tree</span></button>
+          <button type="button" role="tab" id="t-route" aria-controls="p-route" aria-selected="false" tabindex="-1"><img src="img/route.jpg" alt="" width="1280" height="800" loading="lazy"><span>Workflow route</span></button>
+          <button type="button" role="tab" id="t-news" aria-controls="p-news" aria-selected="false" tabindex="-1"><img src="img/whats-new.jpg" alt="" width="1280" height="800" loading="lazy"><span>What's new</span></button>
+        </div>
+        <div class="stage">
+          <figure class="panel" role="tabpanel" id="p-home" aria-labelledby="t-home">
+            <a href="img/home.jpg" data-full><img src="img/home.jpg" width="1280" height="800" alt="CEA Atlas Home: a greeting, counts of tasks and notifications, a month calendar and lists of tasks and notifications. Made-up people and units." loading="eager"></a>
+            <figcaption><b>Home.</b> A greeting, your counts, a calendar and your tasks, in widgets you arrange.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-dark" aria-labelledby="t-dark" hidden>
+            <a href="img/home-dark.jpg" data-full><img src="img/home-dark.jpg" width="1280" height="800" alt="The same Home screen in the neutral theme's dark colours. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>Light or dark.</b> Every screen comes in both, and can follow your computer.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-finder" aria-labelledby="t-finder" hidden>
+            <a href="img/finder.jpg" data-full><img src="img/finder.jpg" width="1280" height="800" alt="The finder open over Home, with "rep" typed and matching pages, reports and searches listed. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>Finder.</b> Press <kbd>Ctrl</kbd> + <kbd>K</kbd> anywhere and type. Pages, reports, people and activities.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-person" aria-labelledby="t-person" hidden>
+            <a href="img/person.jpg" data-full><img src="img/person.jpg" width="1280" height="800" alt="A made-up cadet's record: years of service, qualifications coming due and service details. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>A person.</b> Key figures, service details and qualifications coming due, at a glance.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-record" aria-labelledby="t-record" hidden>
+            <a href="img/full-record.jpg" data-full><img src="img/full-record.jpg" width="1280" height="800" alt="The full record of a made-up cadet: ranks with how long each was held, and main positions. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>Full record.</b> Ranks, positions and qualifications, laid out clearly, with <b>As CEA shows it</b> for each part.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-paper" aria-labelledby="t-paper" hidden>
+            <a href="img/service-record.jpg" data-full><img src="img/service-record.jpg" width="1280" height="800" alt="The service record print preview: tick boxes for what goes in, beside an A4 cover with key figures and the path through the ranks. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>Service record.</b> Print it or save it as a PDF. Health, discipline, passport and Medicare details never go in, and personal details stay out unless you tick them.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-reports" aria-labelledby="t-reports" hidden>
+            <a href="img/reports-list.jpg" data-full><img src="img/reports-list.jpg" width="1280" height="800" alt="The reports list: search, groups by subject, and starred reports at the top. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>Reports list.</b> Every report on one page, in groups, with search and stars.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-report" aria-labelledby="t-report" hidden>
+            <a href="img/report-bar.jpg" data-full><img src="img/report-bar.jpg" width="1280" height="800" alt="A made-up strength report with the CEA Atlas bar for pages, find, size, options, table view and export. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>A report.</b> One bar for pages, find, size and export, and the report fills the screen.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-options" aria-labelledby="t-options" hidden>
+            <a href="img/report-options.jpg" data-full><img src="img/report-options.jpg" width="1280" height="800" alt="Report options with the unit tree open and a unit chosen. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>Report options.</b> A unit tree with search, tick lists, calendars and quick dates.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-table" aria-labelledby="t-table" hidden>
+            <a href="img/report-table.jpg" data-full><img src="img/report-table.jpg" width="1280" height="800" alt="Table view of a made-up report, with filters, groups and a button to read all pages. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>Table view.</b> Sort and filter a report, or read all its pages into one table.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-activity" aria-labelledby="t-activity" hidden>
+            <a href="img/activity.jpg" data-full><img src="img/activity.jpg" width="1280" height="800" alt="A made-up field weekend: its dates, status, description, pictures and roles open for nomination. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>An activity.</b> Dates, status, what to bring, pictures and the roles you can nominate for.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-units" aria-labelledby="t-units" hidden>
+            <a href="img/unit-map.jpg" data-full><img src="img/unit-map.jpg" width="1280" height="800" alt="The unit tree: a searchable list of made-up units beside a map of Australia. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>Unit tree.</b> Every unit, with search, and on a map of Australia.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-route" aria-labelledby="t-route" hidden>
+            <a href="img/route.jpg" data-full><img src="img/route.jpg" width="1280" height="800" alt="Workflow history for a made-up approval, drawn as a route from started to finished. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>Workflow route.</b> Each step a request took, how long it waited, and a replay.</figcaption>
+          </figure>
+          <figure class="panel" role="tabpanel" id="p-news" aria-labelledby="t-news" hidden>
+            <a href="img/whats-new.jpg" data-full><img src="img/whats-new.jpg" width="1280" height="800" alt="CEA Atlas's What's new page, for version 0.19.0, listing the changes since 0.17.0. Made-up people and units." loading="lazy"></a>
+            <figcaption><b>What's new.</b> Opens once after an update, with the changes since your last version.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="new" class="new-sec">
+    <div class="wrap">
+      <p class="eyebrow">What's new</p>
+      <h2>Recent changes</h2>
+      <p class="intro">After each update, CEA Atlas opens a short What's new page of its own, once. The full list of changes for every version is on the <a href="changelog.html">What's new page</a>.</p>
+      <div class="news">
+        <article class="nv reveal">
+          <span class="vb">0.23</span>
+          <h3>Seasonal touches</h3>
+          <p>Snow in December, fireworks at New Year and more on a few days of the year, with quiet poppies on Anzac Day and Remembrance Day. One switch turns them all off, and they hold still for anyone who asks for less motion.</p>
+        </article>
+        <article class="nv reveal">
+          <span class="vb">0.22</span>
+          <h3>Smoother maps</h3>
+          <p>The unit tree's maps move evenly, every unit shows on the map of Australia, flags stand at the middle of their town, and street maps are there if you turn them on.</p>
+        </article>
+        <article class="nv reveal">
+          <span class="vb">0.21</span>
+          <h3>Arrange Home your way</h3>
+          <p>Arranging Home has been rebuilt, with undo, keyboard and touch. There are five new widgets, including What needs doing, and six ready-made homes.</p>
+        </article>
+      </div>
+      <p class="more"><a class="btn btn-soft" href="changelog.html">See every change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></p>
+    </div>
+  </section>
+
+  <section id="disclaimer">
+    <div class="wrap">
+      <div class="notice reveal">
+        <div class="notice-head">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6z"/><path d="M12 8v5M12 16.5v.01"/></svg></div>
+          <div><h2>Before you install</h2>
+          <p>CEA Atlas is an independent project, made by a volunteer in their own time. Please read this first.</p></div>
+        </div>
+        <ul>
+          <li><b>It isn't official.</b> It isn't made, approved or endorsed by Defence, the Australian Army Cadets, Australian Navy Cadets, Australian Air Force Cadets or CadetNet, and none of them supports it. CadetNet's ICT team hasn't reviewed it.</li>
+          <li><b>CEA is still the record.</b> CEA Atlas is an overlay on CEA, not a replacement for it. Everything it shows comes from CEA, under your own sign-in, and it keeps no copies of anyone's records. If something matters, check it with CEA Atlas turned off.</li>
+          <li><b>Your organisation's rules come first.</b> Follow the ICT rules that apply to you. If your unit or CadetNet asks you not to use it, remove it.</li>
+          <li><b>No help desk.</b> Please don't contact the CadetNet help desk about CEA Atlas. Turn it off and check whether the problem is in CEA itself. To report a problem with CEA Atlas, <a href="https://github.com/aust-ac/cea-atlas/issues">raise an issue on GitHub</a>.</li>
+          <li><b>As it is.</b> It's offered free and without any warranty. You use it at your own discretion.</li>
+        </ul>
+        <p class="small">CEA Atlas doesn't supply CEA's data or keep copies of anyone's records. It only redraws the CEA pages you already open. The cadet services' names and badges belong to them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap how">
+      <div>
+        <p class="eyebrow">Install</p>
+        <h2>Install it</h2>
+        <div id="store-steps" hidden>
+          <p class="intro">CEA Atlas is on the Chrome Web Store. Your browser installs it and keeps it up to date.</p>
+          <ol class="steps">
+            <li><b>Select <span id="store-label">Add to Chrome</span></b> at the top of this page. The store opens.</li>
+            <li><b>Select Add to Chrome</b> on the store page, then <b>Add extension</b>.</li>
+            <li><b>Open or reload CEA.</b></li>
+          </ol>
+          <p class="note"><a href="#zip-steps" id="zip-toggle">Can't use the store? Install from the zip instead.</a></p>
+        </div>
+        <div id="zip-steps">
+          <p class="intro">Browsers only install in one click from their own stores. From the zip it takes four steps, once.</p>
+          <ol class="steps">
+            <li><b>Download the zip</b> with the button at the top, and unzip it somewhere it can stay, such as your Documents folder. Your browser keeps using that folder, so don't delete it.</li>
+            <li><b>Open the extensions page.</b> Copy this address into the address bar and press <kbd>Enter</kbd>. Browsers don't let a web page open it for you.<br>
+              <span class="copy"><span id="ext-page">chrome://extensions</span><button type="button" id="copy">Copy</button></span></li>
+            <li><b>Turn on Developer mode.</b> It's a switch at the top right of that page (in Edge, down the left side).</li>
+            <li><b>Select Load unpacked</b> and choose the <b>CEA Atlas</b> folder, the one with <code>manifest.json</code> in it. Then open or reload CEA.</li>
+          </ol>
+          <p class="note">Your browser will say the extension can read and change CEA's pages. That's how it draws the new screens. It may also remind you now and then that a developer-mode extension is on.</p>
+        </div>
+        <div class="again">
+          <a class="btn btn-main" href="download/cea-atlas.zip" id="get2" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+            <span>Download the zip</span>
+          </a>
+        </div>
+      </div>
+      <div class="side">
+        <div class="card reveal">
+          <h3>Updating</h3>
+          <p id="update-store" hidden>From the store, your browser updates it for you. CEA Atlas then shows you what's new, once.</p>
+          <p id="update-zip">Download the new zip and replace the files in your folder. Then press the reload arrow on the extension's card on the extensions page, and reload CEA. Your settings and Home layout stay, and CEA Atlas shows you what's new, once.</p>
+        </div>
+        <div class="card popcard reveal">
+          <img src="img/popup.jpg" width="320" height="812" alt="The CEA Atlas pop-up: switches to turn it on or off, show the way back and turn on extras, theme buttons for Army, Navy, Air Force and Neutral, and light or dark" loading="lazy">
+          <div>
+            <h3>Turning it off</h3>
+            <ul>
+              <li><b>Use the original CEA</b>, at the bottom of each page</li>
+              <li><kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd></li>
+              <li>the CEA Atlas icon in the toolbar, which opens this pop-up</li>
+              <li><b>Remove</b> on its card on the extensions page, to take it out completely</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <p class="eyebrow">Privacy</p>
+      <h2>What it touches</h2>
+      <p class="intro">CEA holds personal details, so here is exactly what the extension does with them. The <a href="privacy.html">privacy policy</a> has the full list.</p>
+      <dl class="facts">
+        <div class="reveal"><dt>Runs on</dt><dd>CEA only, at <code>apps.cadetnet.gov.au</code>. No other website.</dd></div>
+        <div class="reveal"><dt>Talks to</dt><dd>CEA's own server. It swaps CEA's slow two-minute Home request for CEA's own lighter one. The optional extras read from CEA one request at a time, with a limit each hour.</dd></div>
+        <div class="reveal"><dt>Sends elsewhere</dt><dd>No personal details. No analytics, no tracking, no ads. Fonts, pictures, sounds and the What's new page are inside the extension. If you paste a link to your own notification sound, your browser fetches the sound from that website. Copies added from the zip check this website once a day for a new version, sending nothing about you. If you turn on Streets on the unit tree's map, street pictures come from Geoscience Australia, which can see the part of the map you're looking at. Both can be turned off.</dd></div>
+        <div class="reveal"><dt>Keeps</dt><dd>Your settings and Home layout, in this browser only. Never names or record numbers.</dd></div>
+        <div class="reveal"><dt>Saves to CEA</dt><dd>Never by itself. What you type goes into CEA's own fields, and Submit presses CEA's own button.</dd></div>
+        <div class="reveal"><dt>Permissions</dt><dd><code>storage</code>, for its settings, plus access to CEA's pages.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="questions">
+    <div class="wrap">
+      <div class="qa">
+      <div class="qa-head">
+        <p class="eyebrow">Questions</p>
+        <h2>Questions and answers</h2>
+        <p class="intro">The short answers people ask for most. Something else? <a href="https://github.com/aust-ac/cea-atlas/issues">Raise an issue on GitHub</a>, and leave out personal details.</p>
+      </div>
+      <div class="faq">
+        <details name="faq">
+          <summary>Is it official?</summary>
+          <p>No. CEA Atlas is an independent project. It isn't made, approved or endorsed by Defence, any cadet service or CadetNet. It gives screens CEA already has a new look, and adds a few optional extras.</p>
+        </details>
+        <details name="faq">
+          <summary>Can it change my records?</summary>
+          <p>Not by itself. It shows what CEA sends, and when you save, it presses CEA's own buttons. CEA still decides what you can see and checks everything you type.</p>
+        </details>
+        <details name="faq">
+          <summary>Something in CEA looks wrong. What should I do?</summary>
+          <p>Turn CEA Atlas off with <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd> and look again. If CEA's own screen is fine, the problem is in CEA Atlas, so please don't raise it with the CadetNet help desk. <a href="https://github.com/aust-ac/cea-atlas/issues">Raise an issue on GitHub</a> instead, and leave out personal details.</p>
+        </details>
+        <details name="faq">
+          <summary>How will I know what's changed?</summary>
+          <p>After an update, CEA Atlas opens a short What's new page once, beside CEA. You can turn that off on the page itself. Every change is also listed on this site's <a href="changelog.html">What's new page</a>.</p>
+        </details>
+        <details name="faq">
+          <summary>Does it work on a phone or tablet?</summary>
+          <p>No. Phone and tablet browsers don't run extensions like this. Use Chrome, Edge or Brave on a computer.</p>
+        </details>
+        <details name="faq">
+          <summary>What if CEA changes?</summary>
+          <p>If a screen can't be matched to CEA's own page, CEA Atlas steps aside and shows CEA's page instead, so you can always carry on.</p>
+        </details>
+        <details name="faq">
+          <summary>How do I take it out?</summary>
+          <p>Open the extensions page, find CEA Atlas and select <b>Remove</b>. Its settings go with it, and CEA is exactly as it was.</p>
+        </details>
+      </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon.svg" alt="" width="32" height="32"><span class="word">CEA Atlas</span></a>
+    <p><b>CEA Atlas</b> is an independent project, offered free and without warranty. It isn't made, approved or endorsed by Defence, the Australian Army Cadets, Australian Navy Cadets, Australian Air Force Cadets or CadetNet. It's an overlay that redraws CEA's pages in your browser, not a replacement for CEA, and it doesn't supply CEA's data or keep copies of anyone's records. The cadet services' names and badges belong to them. The screenshots show the look CEA Atlas gives CEA, with made-up people and units.</p>
+    <p class="links"><a href="changelog.html">What's new</a> · <a href="privacy.html">Privacy policy</a> · <a href="#disclaimer">Disclaimer</a> · <a href="https://github.com/aust-ac/cea-atlas/issues">Report a problem</a> · Font: Inter, under the <a href="fonts/OFL-Inter.txt">SIL Open Font License</a></p>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Picture, full size">
+  <form method="dialog"><button class="lb-close" aria-label="Close">×</button></form>
+  <img id="lb-img" src="" alt="">
+  <p id="lb-cap"></p>
+</dialog>
+
+<aside class="prompt" id="prompt" role="dialog" aria-labelledby="prompt-title" aria-describedby="prompt-text" hidden>
+  <img src="img/icon.svg" alt="" width="48" height="48">
+  <div class="prompt-body">
+    <p class="prompt-title" id="prompt-title">Install CEA Atlas for <span class="pb">Chrome</span></p>
+    <p class="prompt-text" id="prompt-text">Free. Independent and unofficial. Works on CEA only.</p>
+  </div>
+  <div class="prompt-actions">
+    <button type="button" class="btn btn-main" id="prompt-go">Install</button>
+    <button type="button" class="prompt-later" id="prompt-later">Not now</button>
+  </div>
+</aside>
+
+<script>
+(() => {
+  const S = window.SITE || {};
+  const $ = id => document.getElementById(id);
+  const get = $('get'), label = $('get-label'), alt = $('alt'), meta = $('meta'), fit = $('fit');
+  get.href = S.download;
+
+  // Which browser is this?
+  const ua = navigator.userAgent;
+  const brands = ((navigator.userAgentData && navigator.userAgentData.brands) || []).map(b => b.brand);
+  const mobile = (navigator.userAgentData && navigator.userAgentData.mobile) ||
+    /Android|iPhone|iPad|iPod|Mobile/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  let name = null, page = 'chrome://extensions';
+  const notChromium = /Firefox\/|FxiOS/.test(ua) || (/Safari\//.test(ua) && !/Chrome\/|Chromium\/|CriOS/.test(ua));
+  if (notChromium) name = null;
+  else if (brands.includes('Microsoft Edge') || /Edg\//.test(ua)) { name = 'Edge'; page = 'edge://extensions'; }
+  else if (navigator.brave) { name = 'Brave'; page = 'brave://extensions'; }
+  else if (brands.includes('Opera') || /OPR\//.test(ua)) { name = 'Opera'; page = 'opera://extensions'; }
+  else if (brands.includes('Google Chrome') || /Chrome\//.test(ua)) name = 'Chrome';
+  else if (brands.includes('Chromium')) name = 'Chromium';
+
+  $('ext-page').textContent = page;
+  if (name) label.textContent = 'Download for ' + name;
+
+  if (mobile) fit.textContent = 'Extensions only work in a browser on a computer. Open this page on your computer to install it.';
+  else if (!name) fit.textContent = 'This browser can’t use it. Open this page in Chrome or Edge to install it.';
+
+  // With a store address, the main button installs from the store and the zip becomes the second choice.
+  const store = name === 'Edge' ? (S.edgeStore || S.chromeStore) : S.chromeStore;
+  if (store && !mobile) {
+    const where = name || 'Chrome';
+    get.href = store; get.removeAttribute('download'); get.target = '_blank'; get.rel = 'noopener';
+    label.textContent = 'Add to ' + where;
+    $('store-label').textContent = 'Add to ' + where;
+    alt.hidden = false; alt.href = S.download; alt.setAttribute('download', ''); alt.textContent = 'Download the zip';
+    $('how').hidden = true;
+    $('store-steps').hidden = false; $('zip-steps').hidden = true;
+    $('update-store').hidden = false; $('update-zip').hidden = true;
+    $('zip-toggle').addEventListener('click', e => {
+      e.preventDefault(); $('zip-steps').hidden = false; $('update-zip').hidden = false; e.target.parentNode.hidden = true;
+      $('zip-steps').scrollIntoView();
+    });
+  }
+
+  // Install prompt: shown on a computer with a Chromium browser. It stops after someone downloads
+  // or installs, and waits a week after "Not now". The browser itself confirms any store install.
+  const prompt = $('prompt');
+  const seen = (() => { try { return localStorage.getItem('atlas-prompt') } catch { return null } })();
+  const remember = v => { try { localStorage.setItem('atlas-prompt', v) } catch {} };
+  const wait = seen && (seen === 'installed' || Date.now() - Number(seen) < 7 * 864e5);
+  if (name && !mobile && !wait) {
+    prompt.querySelectorAll('.pb').forEach(el => el.textContent = name);
+    $('prompt-text').textContent = store
+      ? 'Free from the Chrome Web Store. Independent and unofficial. Works on CEA only.'
+      : 'Free. Download it, then four quick steps. Independent and unofficial. Works on CEA only.';
+    $('prompt-go').textContent = store ? 'Add to ' + name : 'Download and install';
+    setTimeout(() => { prompt.hidden = false; requestAnimationFrame(() => prompt.classList.add('in')); }, 1200);
+  }
+  const closePrompt = () => { prompt.classList.remove('in'); setTimeout(() => prompt.hidden = true, 200); };
+  $('prompt-later').addEventListener('click', () => { remember(String(Date.now())); closePrompt(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !prompt.hidden) closePrompt(); });
+  $('prompt-go').addEventListener('click', () => {
+    remember('installed'); closePrompt();
+    if (store) { open(store, '_blank', 'noopener'); return; }
+    if (get.getAttribute('aria-disabled') !== 'true') get.click();
+    $('zip-steps').classList.add('focus');
+    $('install').scrollIntoView();
+  });
+  get.addEventListener('click', () => { remember('installed'); if (!prompt.hidden) closePrompt(); if (!store) $('zip-steps').classList.add('focus'); });
+
+  // Copy the extensions page address.
+  $('copy').addEventListener('click', async e => {
+    try { await navigator.clipboard.writeText(page); e.target.textContent = 'Copied'; }
+    catch { getSelection().selectAllChildren($('ext-page')); e.target.textContent = 'Press Ctrl+C'; }
+    setTimeout(() => e.target.textContent = 'Copy', 2500);
+  });
+
+  // Read the version from the manifest inside the zip, so only the zip needs changing.
+  async function manifestFrom(buf) {
+    const dv = new DataView(buf), dec = new TextDecoder();
+    let end = -1;
+    for (let i = buf.byteLength - 22; i >= Math.max(0, buf.byteLength - 65557); i--)
+      if (dv.getUint32(i, true) === 0x06054b50) { end = i; break; }
+    if (end < 0) throw new Error('not a zip');
+    let p = dv.getUint32(end + 16, true), best = null;
+    for (let k = dv.getUint16(end + 10, true); k > 0; k--) {
+      if (dv.getUint32(p, true) !== 0x02014b50) break;
+      const nl = dv.getUint16(p + 28, true), xl = dv.getUint16(p + 30, true), cl = dv.getUint16(p + 32, true);
+      const n = dec.decode(new Uint8Array(buf, p + 46, nl));
+      if (/(^|\/)manifest\.json$/.test(n) && !n.startsWith('__MACOSX') && (!best || n.split('/').length < best.n.split('/').length))
+        best = { n, method: dv.getUint16(p + 10, true), size: dv.getUint32(p + 20, true), off: dv.getUint32(p + 42, true) };
+      p += 46 + nl + xl + cl;
+    }
+    if (!best) throw new Error('no manifest');
+    const start = best.off + 30 + dv.getUint16(best.off + 26, true) + dv.getUint16(best.off + 28, true);
+    let bytes = new Uint8Array(buf, start, best.size);
+    if (best.method === 8) {
+      const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+      bytes = new Uint8Array(await new Response(stream).arrayBuffer());
+    } else if (best.method !== 0) throw new Error('unknown compression');
+    return JSON.parse(dec.decode(bytes).replace(/^\uFEFF/, ''));
+  }
+
+  const size = n => n > 1e6 ? (n / 1e6).toFixed(1) + ' MB' : Math.round(n / 1e3) + ' KB';
+  fetch(S.download).then(async r => {
+    if (!r.ok) {
+      if (!store) { get.setAttribute('aria-disabled', 'true'); get.removeAttribute('href'); meta.textContent = 'The download isn’t on this site yet.'; }
+      else alt.hidden = true;
+      return;
+    }
+    const buf = await r.arrayBuffer();
+    const when = r.headers.get('Last-Modified');
+    const date = when ? new Date(when).toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+    let version = '';
+    try { version = (await manifestFrom(buf)).version || ''; } catch { /* still downloadable */ }
+    if (version) (store ? alt : get).setAttribute('download', 'CEA Atlas ' + version + '.zip');
+    const parts = [];
+    if (version) { const s = document.createElement('strong'); s.textContent = 'Version ' + version; parts.push(s); }
+    parts.push(document.createTextNode((version ? ' · ' : '') + size(buf.byteLength) + (date ? ' · ' + date : '')));
+    parts.push(document.createTextNode(' · Chrome, Edge, Brave and other Chromium browsers on a computer'));
+    meta.replaceChildren(...parts);
+    if (version) fetch('version.json', { cache: 'no-store' }).then(v => v.json()).then(v => {
+      if (v.version !== version) console.warn('CEA Atlas: version.json says ' + v.version + ' but the zip is ' + version + '. Update version.json.');
+    }).catch(() => {});
+  }).catch(() => { /* opened from a file, or offline: keep the plain line */ });
+})();
+</script>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+
+  // The second download button follows the first: same file, same name, or the store.
+  const get = $('get'), get2 = $('get2');
+  const sync = () => {
+    if (!get.href) { get2.hidden = true; return; }
+    get2.href = get.href;
+    get.hasAttribute('download') ? get2.setAttribute('download', get.getAttribute('download')) : get2.removeAttribute('download');
+    if (get.target) { get2.target = get.target; get2.rel = get.rel; }
+    get2.querySelector('span').textContent = $('get-label').textContent;
+  };
+  new MutationObserver(sync).observe(get, { attributes: true, subtree: true, childList: true, characterData: true });
+  sync();
+  get2.addEventListener('click', () => get.dispatchEvent(new Event('click')));
+
+  // The pill names the newest version, read from the zip by the script above.
+  new MutationObserver(() => {
+    const s = $('meta').querySelector('strong');
+    if (s) $('pill-v').textContent = s.textContent.replace('Version ', 'New in ');
+  }).observe($('meta'), { childList: true });
+
+  // The header gets a background once the page moves.
+  const top = document.querySelector('.top');
+  const onScroll = () => top.classList.toggle('stuck', scrollY > 8);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // Tour: one picture at a time, chosen by tab, or by the arrow keys.
+  const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
+  const show = (t, focus) => {
+    tabs.forEach(x => {
+      const on = x === t;
+      x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+      $(x.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) t.focus();
+  };
+  const pick = t => document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches
+    ? document.startViewTransition(() => show(t)) : show(t);
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => pick(t));
+    t.addEventListener('keydown', e => {
+      const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+      if (d) { e.preventDefault(); const n = tabs[(i + d + tabs.length) % tabs.length]; show(n, true); }
+    });
+  });
+
+  // Full-size pictures.
+  const lb = $('lightbox');
+  document.querySelectorAll('[data-full]').forEach(a => a.addEventListener('click', e => {
+    if (!lb.showModal) return;
+    e.preventDefault();
+    const img = a.querySelector('img');
+    $('lb-img').src = a.getAttribute('href'); $('lb-img').alt = img.alt;
+    $('lb-cap').innerHTML = a.closest('figure').querySelector('figcaption').innerHTML;
+    lb.showModal();
+  }));
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+})();
+</script>
+</body>
+</html>
