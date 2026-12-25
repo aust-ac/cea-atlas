@@ -19,6 +19,12 @@ CEA Atlas is a free browser extension that gives the Cadet Enterprise Applicatio
 
 | | |
 |---|---|
+| **Atlas builder and rolls** | Every report Atlas makes, on one screen. Rolls for an activity or a unit, to print, save as a PDF or open in Excel. |
+| **Activity pack** | An activity on A4: cover, program, numbers, staff, risks and an emergency page. Names stay out until they're ticked. |
+| **Mark at the door** | A full-screen roll for a phone or tablet. Nothing is saved until you press Save. |
+| **Tasks like an inbox** | Late, today and the next 7 days, with the next task opening by itself. |
+| **Applicant tracker** | Everyone who's joining, where they're up to and what they still need. |
+| **Ready for promotion and Turning 18** | Who's ready to go up a rank, and who's reaching the age limit, with PDF and Excel. |
 | **A home you arrange** | Choose from 17 widgets, then drag and size them to suit. |
 | **Quick and steady** | Pages open as soon as CEA knows who you are, and work well with a keyboard or screen reader. |
 | **Easier to find things** | A finder on <kbd>Ctrl</kbd> + <kbd>K</kbd>, lists that show which filters are on, and a unit tree with a map. |
@@ -32,9 +38,9 @@ CEA Atlas is a free browser extension that gives the Cadet Enterprise Applicatio
 | **Off in one press** | <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>A</kbd>, the toolbar icon, or **Use the original CEA** at the bottom of any page. |
 
 <p align="center">
-  <img src="img/report-bar.jpg" alt="A report with the CEA Atlas bar" width="49%">
-  <img src="img/service-record.jpg" alt="The service record print preview" width="49%">
-  <img src="img/finder.jpg" alt="The finder, open on Ctrl+K" width="49%">
+  <img src="img/atlas-builder.jpg" alt="The Atlas builder" width="49%">
+  <img src="img/task-open.jpg" alt="Tasks like an inbox" width="49%">
+  <img src="img/turning-18.jpg" alt="Turning 18" width="49%">
   <img src="img/home-dark.jpg" alt="Home in dark" width="49%">
 </p>
 
@@ -44,7 +50,9 @@ CEA Atlas is a free browser extension that gives the Cadet Enterprise Applicatio
 
 CEA Atlas works in Chrome, Edge, Brave and other Chromium browsers on a computer.
 
-1. Go to the [download page](https://aust-ac.github.io/cea-atlas/) and download the zip.
+The simplest way is [CEA Atlas on the Chrome Web Store](https://chromewebstore.google.com/detail/cea-atlas/kfagbdplfmookdhkdphfdlamlgpfiied), which updates itself. The store reviews each update, so it can be a version or two behind. For the newest version, use the zip:
+
+1. Go to the [download page](https://aust-ac.github.io/cea-atlas/#install) and download the zip.
 2. Unzip it, and keep the **CEA Atlas** folder somewhere it won't be deleted.
 3. Open your browser's extensions page (`chrome://extensions` or `edge://extensions`) and turn on **Developer mode**.
 4. Choose **Load unpacked**, then pick the **CEA Atlas** folder.
@@ -53,7 +61,7 @@ Then open CEA as usual.
 
 ## Privacy
 
-CEA Atlas works only on CEA's own pages, inside your browser. It keeps your settings in your own browser and sends personal details nowhere. It has no analytics, no tracking and no servers of its own. If you add a link to your own notification sound, your browser fetches it from that website. The [privacy policy](https://aust-ac.github.io/cea-atlas/privacy.html) gives the full details.
+CEA Atlas works only on CEA's own pages, inside your browser. It keeps your settings in your own browser and sends personal details nowhere. It has no analytics, no tracking and no servers of its own. If you add a link to your own notification sound, your browser fetches it from that website. Copies added from the zip check this website once a day for a new version, sending nothing about you. The [privacy policy](https://aust-ac.github.io/cea-atlas/privacy.html) gives the full details.
 
 ## Problems and questions
 

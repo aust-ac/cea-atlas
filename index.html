@@ -14,6 +14,7 @@
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="preload" href="fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="showcase.css">
 <script>
   document.documentElement.classList.add('js');
   // For a new version, replace download/cea-atlas.zip. The page reads the version from inside it.
@@ -44,7 +45,7 @@
     <a class="brand" href="./"><img src="img/icon.svg" alt="" width="36" height="36"><span class="word">CEA Atlas</span></a>
     <span class="tag">Independent and unofficial</span>
     <nav aria-label="On this page">
-      <a href="#features">Features</a><a href="#tour">Tour</a><a href="changelog.html">What's new</a><a href="#install">Install</a><a href="#questions">Questions</a>
+      <a href="#showcase">Features</a><a href="#tour">Pictures</a><a href="changelog.html">What's new</a><a href="#install">Install</a><a href="#questions">Questions</a>
     </nav>
   </div>
 </header>
@@ -53,7 +54,7 @@
   <div class="hero-bg" aria-hidden="true"><span class="c1"></span><span class="c2"></span><span class="glow"></span></div>
   <div class="wrap hero-main">
     <div class="hero-copy">
-      <a class="pill" href="changelog.html" id="pill"><span class="pill-v" id="pill-v">New</span><span id="pill-t">Header drop-downs and Ready for promotion</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="pill" href="changelog.html" id="pill"><span class="pill-v" id="pill-v">New</span><span id="pill-t">Atlas builder, rolls, activity packs and Turning 18</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
       <h1><span class="l1">A clearer way</span> <span class="l2">around <em>CEA</em></span></h1>
       <p class="lede">CEA Atlas is a browser extension that gives the Cadet Enterprise Application clearer, faster screens. CEA still runs underneath: it signs you in, decides what you can see, checks what you type and saves it.</p>
       <div class="get">
@@ -80,9 +81,273 @@
 </div>
 
 <main id="main">
+  <section id="showcase" class="show-sec">
+    <div class="wrap">
+      <p class="eyebrow">The big jobs</p>
+      <h2>Made for the work units actually do</h2>
+      <p class="intro">Rolls, joiners, promotions, tasks and activity paperwork, each on a screen of its own. These are drawings of the real screens, with made-up people and units. Every Submit still presses CEA's own button.</p>
+      <div class="show">
+        <div class="show-list" role="tablist" aria-label="Features" aria-orientation="vertical">
+          <button type="button" role="tab" id="st-builder" aria-controls="sp-builder" aria-selected="true" tabindex="0"><b>Atlas builder and rolls</b><span>Every report Atlas makes, on one screen. Rolls to print, save as a PDF or open in Excel.</span></button>
+          <button type="button" role="tab" id="st-pack" aria-controls="sp-pack" aria-selected="false" tabindex="-1"><b>Activity pack</b><span>An activity on A4: cover, program, numbers, staff, risks and an emergency page.</span></button>
+          <button type="button" role="tab" id="st-door" aria-controls="sp-door" aria-selected="false" tabindex="-1"><b>Mark at the door</b><span>A full-screen roll for a phone or tablet. Tap people in as they arrive.</span></button>
+          <button type="button" role="tab" id="st-tasks" aria-controls="sp-tasks" aria-selected="false" tabindex="-1"><b>Tasks like an inbox</b><span>Late, today and this week, with the next task opening by itself.</span></button>
+          <button type="button" role="tab" id="st-join" aria-controls="sp-join" aria-selected="false" tabindex="-1"><b>Applicant tracker</b><span>Everyone who's joining, where they're up to and what they still need.</span></button>
+          <button type="button" role="tab" id="st-promo" aria-controls="sp-promo" aria-selected="false" tabindex="-1"><b>Ready for promotion</b><span>Every cadet rank as a step, with who's ready and what CEA asks for.</span></button>
+          <button type="button" role="tab" id="st-18" aria-controls="sp-18" aria-selected="false" tabindex="-1"><b>Turning 18</b><span>Who reaches the age limit and when, as a timeline, a list, a PDF or Excel.</span></button>
+          <button type="button" role="tab" id="st-menu" aria-controls="sp-menu" aria-selected="false" tabindex="-1"><b>Header drop-downs</b><span>Each section's best pages and a search box, one click from anywhere.</span></button>
+        </div>
+
+        <div class="show-stage">
+
+          <!-- Atlas builder -->
+          <div class="mk-wrap" role="tabpanel" id="sp-builder" aria-labelledby="st-builder">
+            <div class="mk" aria-hidden="true">
+              <div class="mk-bar"><i class="mk-logo"></i><b>Sample Unit</b><span class="mk-nav"><u>Home</u><u>People</u><u>Activities</u><u>Learning</u><u>Units</u><u class="on">Reports</u></span></div>
+              <div class="mk-body mk-builder">
+                <div class="mk-side">
+                  <p class="mk-h">Atlas builder</p>
+                  <p class="mk-k">Make</p>
+                  <div class="mk-seg"><span class="on">Roll</span><span>Pack</span><span>Turning 18</span></div>
+                  <p class="mk-k">Kind of roll</p>
+                  <div class="mk-opt on"><i></i>Sign in and out</div>
+                  <div class="mk-opt"><i></i>Tick them off</div>
+                  <div class="mk-opt"><i></i>Just the names</div>
+                  <p class="mk-k">Days</p>
+                  <div class="mk-chips"><span class="on">Fri 12</span><span class="on">Sat 13</span><span class="on">Sun 14</span></div>
+                  <p class="mk-k">Group by</p>
+                  <div class="mk-field">Platoon <em>▾</em></div>
+                  <p class="mk-k">Your own columns</p>
+                  <div class="mk-chips"><span>Kit checked</span><span>Meds</span><span class="add">+ Add</span></div>
+                  <div class="mk-btns"><span class="mk-b">Print</span><span class="mk-b">PDF</span><span class="mk-b soft">Excel</span></div>
+                </div>
+                <div class="mk-paper-bg">
+                  <div class="mk-a4">
+                    <div class="mk-a4-h"><b>Field weekend roll</b><span>12 to 14 June · Sample Unit</span></div>
+                    <div class="mk-grp">1 Platoon</div>
+                    <table class="mk-t">
+                      <tr><th>Name</th><th>In</th><th>Out</th><th>Kit</th></tr>
+                      <tr><td>CDTSGT A Rivers</td><td></td><td></td><td></td></tr>
+                      <tr><td>CDTCPL B Okafor</td><td></td><td></td><td></td></tr>
+                      <tr><td>CDT C Lindqvist</td><td></td><td></td><td></td></tr>
+                      <tr><td>CDT D Nguyen</td><td></td><td></td><td></td></tr>
+                    </table>
+                    <div class="mk-grp">2 Platoon</div>
+                    <table class="mk-t">
+                      <tr><td>CDTLCPL E Haddad</td><td></td><td></td><td></td></tr>
+                      <tr><td>CDT F Marsh</td><td></td><td></td><td></td></tr>
+                      <tr><td>CDT G Patel</td><td></td><td></td><td></td></tr>
+                      <tr class="blank"><td></td><td></td><td></td><td></td></tr>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="mk-cap"><b>Atlas builder.</b> Rolls for an activity or a unit: sign in and out, tick them off, or just the names. Pick the days, group people, add your own columns and blank lines. People only see the reports their CEA access allows.</p>
+          </div>
+
+          <!-- Activity pack -->
+          <div class="mk-wrap" role="tabpanel" id="sp-pack" aria-labelledby="st-pack" hidden>
+            <div class="mk mk-desk" aria-hidden="true">
+              <div class="mk-fan">
+                <div class="mk-pg p1">
+                  <div class="mk-cover"><span>Activity pack</span><b>Field weekend</b><em>Sample Ridge Campsite · 12 to 14 June</em></div>
+                  <div class="mk-map"><i></i></div>
+                  <p class="mk-mini"><b>Contents</b>Program · What to bring · Food and beds · Numbers · Staff and roles · Groups · Risks · Emergency</p>
+                </div>
+                <div class="mk-pg p2">
+                  <p class="mk-pg-h">Program</p>
+                  <div class="mk-prog"><b>Fri</b><span>1800 Arrive and set up</span></div>
+                  <div class="mk-prog"><span>1930 Safety brief</span></div>
+                  <div class="mk-prog"><b>Sat</b><span>0700 Breakfast</span></div>
+                  <div class="mk-prog"><span>0800 Navigation, stands 1 to 4</span></div>
+                  <div class="mk-prog"><span>1300 Field cooking</span></div>
+                  <div class="mk-prog"><b>Sun</b><span>0900 Pack up and clean</span></div>
+                  <p class="mk-pg-h">Numbers</p>
+                  <div class="mk-nums"><span><b>42</b>cadets</span><span><b>9</b>staff</span><span><b>3</b>groups</span></div>
+                </div>
+                <div class="mk-pg p3">
+                  <p class="mk-pg-h em">Emergency</p>
+                  <div class="mk-em"><span>Where you are</span><b>Sample Ridge Campsite, gate 2</b></div>
+                  <div class="mk-em"><span>Meet the ambulance</span><b>Car park by the hall</b></div>
+                  <div class="mk-em"><span>Closest care</span><b>Sample District Hospital</b></div>
+                  <div class="mk-em"><span>In an emergency</span><b>Call 000</b></div>
+                  <p class="mk-pg-h">What happened</p>
+                  <div class="mk-lines"><i></i><i></i><i></i><i></i></div>
+                </div>
+              </div>
+            </div>
+            <p class="mk-cap"><b>Activity pack.</b> <b>Make a PDF</b> on an activity lays it out on A4 in your service's colours, with an emergency page at the back. Names stay out until they're ticked, and health and dietary details never go in.</p>
+          </div>
+
+          <!-- Mark at the door -->
+          <div class="mk-wrap" role="tabpanel" id="sp-door" aria-labelledby="st-door" hidden>
+            <div class="mk mk-desk mk-center" aria-hidden="true">
+              <div class="mk-phone">
+                <div class="mk-ph-top"><span>Parade night</span><b>23 <em>of 31 here</em></b></div>
+                <div class="mk-ph-bar"><i style="width:74%"></i></div>
+                <div class="mk-ph-search">Type a name and press Enter</div>
+                <div class="mk-ph-row in"><i>✓</i><span><b>A Rivers</b>CDTSGT · 1 Platoon</span></div>
+                <div class="mk-ph-row in"><i>✓</i><span><b>B Okafor</b>CDTCPL · 1 Platoon</span></div>
+                <div class="mk-ph-row"><i></i><span><b>C Lindqvist</b>CDT · 1 Platoon</span></div>
+                <div class="mk-ph-row in"><i>✓</i><span><b>D Nguyen</b>CDT · 1 Platoon</span></div>
+                <div class="mk-ph-row"><i></i><span><b>E Haddad</b>CDTLCPL · 2 Platoon</span></div>
+                <div class="mk-ph-row in"><i>✓</i><span><b>F Marsh</b>CDT · 2 Platoon</span></div>
+                <div class="mk-ph-foot"><span>Undo</span><span>Absent mode</span><b>Save</b></div>
+              </div>
+              <ul class="mk-notes">
+                <li>Tap people as they arrive, or type a name and press <kbd>Enter</kbd></li>
+                <li>Undo, an absent mode, and one button for everyone who didn't come</li>
+                <li>Keeps the screen awake</li>
+                <li>Nothing is saved until you press Save</li>
+              </ul>
+            </div>
+            <p class="mk-cap"><b>Mark at the door.</b> While an activity is on, and for two days after, its overview has a button to the roll. Every tap presses CEA's own button.</p>
+          </div>
+
+          <!-- Tasks -->
+          <div class="mk-wrap" role="tabpanel" id="sp-tasks" aria-labelledby="st-tasks" hidden>
+            <div class="mk" aria-hidden="true">
+              <div class="mk-bar"><i class="mk-logo"></i><b>Sample Unit</b><span class="mk-nav"><u class="on">Home</u><u>People</u><u>Activities</u><u>Learning</u><u>Units</u><u>Reports</u></span></div>
+              <div class="mk-body mk-inbox">
+                <div class="mk-list">
+                  <p class="mk-g late">Late <em>2</em></p>
+                  <div class="mk-task"><b>Leave request</b><span>CDT C Lindqvist · 3 days late</span></div>
+                  <div class="mk-task"><b>Uniform order</b><span>Sample Unit · 1 day late</span></div>
+                  <p class="mk-g">Today <em>2</em></p>
+                  <div class="mk-task on"><b>Activity nomination</b><span>CDT D Nguyen · Field weekend</span></div>
+                  <div class="mk-task"><b>Change of address</b><span>CDT G Patel</span></div>
+                  <p class="mk-g">Next 7 days <em>4</em></p>
+                  <div class="mk-task"><b>Promotion</b><span>CDTCPL B Okafor</span></div>
+                  <div class="mk-task"><b>Learning result</b><span>First aid, 6 people</span></div>
+                </div>
+                <div class="mk-open">
+                  <div class="mk-open-h"><b>Activity nomination</b><span class="mk-pill">Due today</span><span class="mk-pill soft">Normal priority</span></div>
+                  <div class="mk-kv"><span>Cadet</span><b>CDT D Nguyen</b></div>
+                  <div class="mk-kv"><span>Activity</span><b>Field weekend, 12 to 14 June</b></div>
+                  <div class="mk-kv"><span>Role</span><b>Participant</b></div>
+                  <div class="mk-kv"><span>Consent</span><b class="ok">Received</b></div>
+                  <p class="mk-k">Your decision</p>
+                  <div class="mk-choice"><span class="on">Approve</span><span>Send back</span><span>Decline</span></div>
+                  <div class="mk-btns end"><span class="mk-b soft">Save for later</span><span class="mk-b">Submit</span></div>
+                  <p class="mk-note">The next task opens by itself after Submit.</p>
+                </div>
+              </div>
+            </div>
+            <p class="mk-cap"><b>Tasks.</b> Grouped into late, today, the next 7 days and later. Before you open one, it shows how many are late and which has waited longest. Prefer one line a task? Switch to the list.</p>
+          </div>
+
+          <!-- Applicant tracker -->
+          <div class="mk-wrap" role="tabpanel" id="sp-join" aria-labelledby="st-join" hidden>
+            <div class="mk" aria-hidden="true">
+              <div class="mk-bar"><i class="mk-logo"></i><b>Sample Unit</b><span class="mk-nav"><u>Home</u><u class="on">People</u><u>Activities</u><u>Learning</u><u>Units</u><u>Reports</u></span></div>
+              <div class="mk-body">
+                <p class="mk-h">Applicant tracker <em>With you · 9</em></p>
+                <div class="mk-cols">
+                  <div class="mk-col"><p class="mk-g ok">Ready for a decision <em>2</em></p>
+                    <div class="mk-card"><b>H Brennan</b><span>Cadet · Sample Unit</span><i class="c ok">Nothing missing</i></div>
+                    <div class="mk-card"><b>J Moreau</b><span>Adult · Sample Unit</span><i class="c ok">Nothing missing</i></div></div>
+                  <div class="mk-col"><p class="mk-g warn">Missing something <em>3</em></p>
+                    <div class="mk-card"><b>K Duffy</b><span>Adult · Sample Unit</span><i class="c warn">Working with children check</i></div>
+                    <div class="mk-card"><b>L Santos</b><span>Cadet · Sample Unit</span><i class="c warn">Consent form</i></div>
+                    <div class="mk-card"><b>M Wright</b><span>Adult · Sample Unit</span><i class="c warn">Expiry date</i></div></div>
+                  <div class="mk-col"><p class="mk-g">Asking to join <em>3</em></p>
+                    <div class="mk-card"><b>N Kowalski</b><span>Cadet · Initial EOI</span></div>
+                    <div class="mk-card"><b>P Achebe</b><span>Cadet · Initial EOI</span></div></div>
+                  <div class="mk-col"><p class="mk-g">Your checklist</p>
+                    <div class="mk-check"><i class="d">✓</i>Uniform fitting</div>
+                    <div class="mk-check"><i class="d">✓</i>Parent night</div>
+                    <div class="mk-check"><i></i>Welcome pack</div>
+                    <div class="mk-check"><i></i>Follow up on 20 June</div>
+                    <span class="mk-b soft sm">Ask them for what's missing</span></div>
+                </div>
+              </div>
+            </div>
+            <p class="mk-cap"><b>Applicant tracker.</b> Adults and cadets who are joining, sorted by what they need from you. It points out a missing file or an expiry date that has run out, and can write the message asking for it. Report it as a PDF or Excel.</p>
+          </div>
+
+          <!-- Ready for promotion -->
+          <div class="mk-wrap" role="tabpanel" id="sp-promo" aria-labelledby="st-promo" hidden>
+            <div class="mk" aria-hidden="true">
+              <div class="mk-bar"><i class="mk-logo"></i><b>Sample Unit</b><span class="mk-nav"><u>Home</u><u class="on">People</u><u>Activities</u><u>Learning</u><u>Units</u><u>Reports</u></span></div>
+              <div class="mk-body">
+                <p class="mk-h">Ready for promotion <em>Sample Unit</em></p>
+                <div class="mk-steps">
+                  <div><b>CDT</b><span>18</span></div>
+                  <div class="r"><b>CDTLCPL</b><span>4 ready</span></div>
+                  <div class="r on"><b>CDTCPL</b><span>3 ready</span></div>
+                  <div><b>CDTSGT</b><span>1 ready</span></div>
+                  <div><b>CDTWO2</b><span>0 ready</span></div>
+                  <div><b>CDTWO1</b><span>0 ready</span></div>
+                </div>
+                <div class="mk-two">
+                  <div>
+                    <p class="mk-k">What CEA asks for CDTCPL</p>
+                    <div class="mk-check"><i class="d">✓</i>6 months as CDTLCPL</div>
+                    <div class="mk-check"><i class="d">✓</i>Junior leadership course</div>
+                    <div class="mk-check"><i class="d">✓</i>Recommended by the unit</div>
+                  </div>
+                  <div>
+                    <p class="mk-k">Ready now</p>
+                    <div class="mk-row"><b>E Haddad</b><span>CDTLCPL for 9 months</span></div>
+                    <div class="mk-row"><b>Q Fischer</b><span>CDTLCPL for 7 months</span></div>
+                    <div class="mk-row"><b>R Tanaka</b><span>CDTLCPL for 6 months</span></div>
+                    <div class="mk-btns"><span class="mk-b">Promote in CEA</span><span class="mk-b soft">Excel</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="mk-cap"><b>Ready for promotion.</b> For staff CEA lets promote cadets in bulk. <b>Not yet</b> shows when everyone else will have the time, and <b>Look for more</b> adds the unit's own courses. The promotion is still made in CEA.</p>
+          </div>
+
+          <!-- Turning 18 -->
+          <div class="mk-wrap" role="tabpanel" id="sp-18" aria-labelledby="st-18" hidden>
+            <div class="mk" aria-hidden="true">
+              <div class="mk-bar"><i class="mk-logo"></i><b>Sample Unit</b><span class="mk-nav"><u>Home</u><u class="on">People</u><u>Activities</u><u>Learning</u><u>Units</u><u>Reports</u></span></div>
+              <div class="mk-body">
+                <p class="mk-h">Turning 18 <em>Sample Unit and sub-units</em></p>
+                <div class="mk-seg wide"><span>Already 18 · 1</span><span class="on">30 days · 2</span><span>60 days · 1</span><span>90 days · 3</span><span>180 days · 4</span></div>
+                <div class="mk-tl">
+                  <div class="mk-tl-axis"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+                  <div class="mk-tl-band"><i style="left:6%">S Kim</i><i style="left:14%">T Osei</i><i style="left:37%" class="b">U Rossi</i><i style="left:52%" class="b">V Laine</i><i style="left:61%" class="c">W Ahmed</i><i style="left:84%" class="c">X Murphy</i></div>
+                  <div class="mk-tl-today" style="left:2%"><span>Today</span></div>
+                </div>
+                <div class="mk-row"><b>S Kim</b><span>CDTSGT · 18 on 9 July · Membership ends 31 December</span></div>
+                <div class="mk-row"><b>T Osei</b><span>CDTCPL · 18 on 22 July · Membership ends 31 December</span></div>
+                <div class="mk-btns"><span class="mk-b">PDF</span><span class="mk-b soft">Excel</span></div>
+              </div>
+            </div>
+            <p class="mk-cap"><b>Turning 18.</b> For one unit, with or without its sub-units: who's 18 already, who will be within 30 to 180 days, and who's due by the end of next year. A cadet's card also says when they turn 18, if it's close.</p>
+          </div>
+
+          <!-- Header drop-downs -->
+          <div class="mk-wrap" role="tabpanel" id="sp-menu" aria-labelledby="st-menu" hidden>
+            <div class="mk" aria-hidden="true">
+              <div class="mk-bar"><i class="mk-logo"></i><b>Sample Unit</b><span class="mk-nav"><u>Home</u><u class="on open">People ▾</u><u>Activities ▾</u><u>Learning ▾</u><u>Units ▾</u><u>Reports</u></span></div>
+              <div class="mk-body mk-dim">
+                <div class="mk-drop">
+                  <div class="mk-ph-search">Find a person by name or ID</div>
+                  <div class="mk-dl"><b>People</b><span>Search everyone your access allows</span></div>
+                  <div class="mk-dl"><b>Ready for promotion</b><span>Who can go up a rank</span></div>
+                  <div class="mk-dl"><b>Applicant tracker</b><span>Everyone who's joining</span></div>
+                  <div class="mk-dl"><b>Turning 18</b><span>Cadets reaching the age limit</span></div>
+                  <div class="mk-dl"><b>Applications</b><span>One part at a time</span></div>
+                  <p class="mk-more">All People pages →</p>
+                </div>
+                <div class="mk-ghost"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <p class="mk-cap"><b>Header drop-downs.</b> People, Activities, Learning and Units each open a panel with their best pages first, a line on what each is for, and a search box. On a phone, the menu button opens the same sections.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="features">
     <div class="wrap">
-      <p class="eyebrow">What it does</p>
+      <p class="eyebrow">Every day</p>
       <h2>CEA, redrawn. Still CEA underneath.</h2>
       <p class="intro">CEA Atlas changes how CEA looks in your browser and adds a few optional extras. It never saves anything by itself: every Submit presses CEA's own button, so CEA's checks still run.</p>
       <div class="bento">
@@ -134,83 +399,110 @@
   <section id="tour" class="tour-sec">
     <div class="wrap">
       <p class="eyebrow">Take a look</p>
-      <h2>A tour, in the neutral theme</h2>
-      <p class="intro">Every picture uses made-up people and units. Select a picture to see it full size.</p>
-      <div class="tour">
-        <div class="tabs" role="tablist" aria-label="Screens">
-          <button type="button" role="tab" id="t-home" aria-controls="p-home" aria-selected="true" tabindex="0"><img src="img/home.jpg" alt="" width="1280" height="800" loading="lazy"><span>Home</span></button>
-          <button type="button" role="tab" id="t-dark" aria-controls="p-dark" aria-selected="false" tabindex="-1"><img src="img/home-dark.jpg" alt="" width="1280" height="800" loading="lazy"><span>Home in dark</span></button>
-          <button type="button" role="tab" id="t-finder" aria-controls="p-finder" aria-selected="false" tabindex="-1"><img src="img/finder.jpg" alt="" width="1280" height="800" loading="lazy"><span>Finder</span></button>
-          <button type="button" role="tab" id="t-person" aria-controls="p-person" aria-selected="false" tabindex="-1"><img src="img/person.jpg" alt="" width="1280" height="800" loading="lazy"><span>A person</span></button>
-          <button type="button" role="tab" id="t-record" aria-controls="p-record" aria-selected="false" tabindex="-1"><img src="img/full-record.jpg" alt="" width="1280" height="800" loading="lazy"><span>Full record</span></button>
-          <button type="button" role="tab" id="t-paper" aria-controls="p-paper" aria-selected="false" tabindex="-1"><img src="img/service-record.jpg" alt="" width="1280" height="800" loading="lazy"><span>Service record</span></button>
-          <button type="button" role="tab" id="t-reports" aria-controls="p-reports" aria-selected="false" tabindex="-1"><img src="img/reports-list.jpg" alt="" width="1280" height="800" loading="lazy"><span>Reports list</span></button>
-          <button type="button" role="tab" id="t-report" aria-controls="p-report" aria-selected="false" tabindex="-1"><img src="img/report-bar.jpg" alt="" width="1280" height="800" loading="lazy"><span>A report</span></button>
-          <button type="button" role="tab" id="t-options" aria-controls="p-options" aria-selected="false" tabindex="-1"><img src="img/report-options.jpg" alt="" width="1280" height="800" loading="lazy"><span>Report options</span></button>
-          <button type="button" role="tab" id="t-table" aria-controls="p-table" aria-selected="false" tabindex="-1"><img src="img/report-table.jpg" alt="" width="1280" height="800" loading="lazy"><span>Table view</span></button>
-          <button type="button" role="tab" id="t-activity" aria-controls="p-activity" aria-selected="false" tabindex="-1"><img src="img/activity.jpg" alt="" width="1280" height="800" loading="lazy"><span>An activity</span></button>
-          <button type="button" role="tab" id="t-units" aria-controls="p-units" aria-selected="false" tabindex="-1"><img src="img/unit-map.jpg" alt="" width="1280" height="800" loading="lazy"><span>Unit tree</span></button>
-          <button type="button" role="tab" id="t-route" aria-controls="p-route" aria-selected="false" tabindex="-1"><img src="img/route.jpg" alt="" width="1280" height="800" loading="lazy"><span>Workflow route</span></button>
-          <button type="button" role="tab" id="t-news" aria-controls="p-news" aria-selected="false" tabindex="-1"><img src="img/whats-new.jpg" alt="" width="1280" height="800" loading="lazy"><span>What's new</span></button>
-        </div>
-        <div class="stage">
-          <figure class="panel" role="tabpanel" id="p-home" aria-labelledby="t-home">
-            <a href="img/home.jpg" data-full><img src="img/home.jpg" width="1280" height="800" alt="CEA Atlas Home: a greeting, counts of tasks and notifications, a month calendar and lists of tasks and notifications. Made-up people and units." loading="eager"></a>
-            <figcaption><b>Home.</b> A greeting, your counts, a calendar and your tasks, in widgets you arrange.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-dark" aria-labelledby="t-dark" hidden>
-            <a href="img/home-dark.jpg" data-full><img src="img/home-dark.jpg" width="1280" height="800" alt="The same Home screen in the neutral theme's dark colours. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>Light or dark.</b> Every screen comes in both, and can follow your computer.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-finder" aria-labelledby="t-finder" hidden>
-            <a href="img/finder.jpg" data-full><img src="img/finder.jpg" width="1280" height="800" alt="The finder open over Home, with "rep" typed and matching pages, reports and searches listed. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>Finder.</b> Press <kbd>Ctrl</kbd> + <kbd>K</kbd> anywhere and type. Pages, reports, people and activities.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-person" aria-labelledby="t-person" hidden>
-            <a href="img/person.jpg" data-full><img src="img/person.jpg" width="1280" height="800" alt="A made-up cadet's record: years of service, qualifications coming due and service details. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>A person.</b> Key figures, service details and qualifications coming due, at a glance.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-record" aria-labelledby="t-record" hidden>
-            <a href="img/full-record.jpg" data-full><img src="img/full-record.jpg" width="1280" height="800" alt="The full record of a made-up cadet: ranks with how long each was held, and main positions. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>Full record.</b> Ranks, positions and qualifications, laid out clearly, with <b>As CEA shows it</b> for each part.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-paper" aria-labelledby="t-paper" hidden>
-            <a href="img/service-record.jpg" data-full><img src="img/service-record.jpg" width="1280" height="800" alt="The service record print preview: tick boxes for what goes in, beside an A4 cover with key figures and the path through the ranks. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>Service record.</b> Print it or save it as a PDF. Health, discipline, passport and Medicare details never go in, and personal details stay out unless you tick them.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-reports" aria-labelledby="t-reports" hidden>
-            <a href="img/reports-list.jpg" data-full><img src="img/reports-list.jpg" width="1280" height="800" alt="The reports list: search, groups by subject, and starred reports at the top. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>Reports list.</b> Every report on one page, in groups, with search and stars.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-report" aria-labelledby="t-report" hidden>
-            <a href="img/report-bar.jpg" data-full><img src="img/report-bar.jpg" width="1280" height="800" alt="A made-up strength report with the CEA Atlas bar for pages, find, size, options, table view and export. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>A report.</b> One bar for pages, find, size and export, and the report fills the screen.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-options" aria-labelledby="t-options" hidden>
-            <a href="img/report-options.jpg" data-full><img src="img/report-options.jpg" width="1280" height="800" alt="Report options with the unit tree open and a unit chosen. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>Report options.</b> A unit tree with search, tick lists, calendars and quick dates.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-table" aria-labelledby="t-table" hidden>
-            <a href="img/report-table.jpg" data-full><img src="img/report-table.jpg" width="1280" height="800" alt="Table view of a made-up report, with filters, groups and a button to read all pages. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>Table view.</b> Sort and filter a report, or read all its pages into one table.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-activity" aria-labelledby="t-activity" hidden>
-            <a href="img/activity.jpg" data-full><img src="img/activity.jpg" width="1280" height="800" alt="A made-up field weekend: its dates, status, description, pictures and roles open for nomination. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>An activity.</b> Dates, status, what to bring, pictures and the roles you can nominate for.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-units" aria-labelledby="t-units" hidden>
-            <a href="img/unit-map.jpg" data-full><img src="img/unit-map.jpg" width="1280" height="800" alt="The unit tree: a searchable list of made-up units beside a map of Australia. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>Unit tree.</b> Every unit, with search, and on a map of Australia.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-route" aria-labelledby="t-route" hidden>
-            <a href="img/route.jpg" data-full><img src="img/route.jpg" width="1280" height="800" alt="Workflow history for a made-up approval, drawn as a route from started to finished. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>Workflow route.</b> Each step a request took, how long it waited, and a replay.</figcaption>
-          </figure>
-          <figure class="panel" role="tabpanel" id="p-news" aria-labelledby="t-news" hidden>
-            <a href="img/whats-new.jpg" data-full><img src="img/whats-new.jpg" width="1280" height="800" alt="CEA Atlas's What's new page, for version 0.19.0, listing the changes since 0.17.0. Made-up people and units." loading="lazy"></a>
-            <figcaption><b>What's new.</b> Opens once after an update, with the changes since your last version.</figcaption>
-          </figure>
-        </div>
+      <h2>Pictures of the real screens</h2>
+      <p class="intro">Every picture uses made-up people and units, in the neutral theme. Select one to see it full size, then move through them all with the arrows, your arrow keys or a swipe.</p>
+      <div class="gal-chips" role="group" aria-label="Show pictures of">
+          <button type="button" aria-pressed="true" data-g="all">All</button>
+          <button type="button" aria-pressed="false" data-g="home">Home and finding</button>
+          <button type="button" aria-pressed="false" data-g="tasks">Tasks and applications</button>
+          <button type="button" aria-pressed="false" data-g="people">People</button>
+          <button type="button" aria-pressed="false" data-g="acts">Activities</button>
+          <button type="button" aria-pressed="false" data-g="paper">Paperwork</button>
+          <button type="button" aria-pressed="false" data-g="units">Units and reports</button>
+      </div>
+      <div class="gal" id="gal">
+        <figure style="--vt:shot-1" class="shot" data-g="home">
+          <a href="img/home.jpg" data-full><img src="img/home.jpg" width="1280" height="800" alt="CEA Atlas Home: a greeting, counts of tasks and notifications, a month calendar and lists of tasks and notifications. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Home.</b> A greeting, your counts, a calendar and your tasks, in widgets you arrange.</figcaption>
+        </figure>
+        <figure style="--vt:shot-2" class="shot" data-g="home">
+          <a href="img/home-dark.jpg" data-full><img src="img/home-dark.jpg" width="1280" height="800" alt="The same Home screen in the neutral theme's dark colours. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Light or dark.</b> Every screen comes in both, and can follow your computer.</figcaption>
+        </figure>
+        <figure style="--vt:shot-3" class="shot" data-g="home">
+          <a href="img/menu-people.jpg" data-full><img src="img/menu-people.jpg" width="1280" height="800" alt="The People drop-down open over Home, with a search box and links to People, Turning 18, Ready for promotion, the applicant tracker and more. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Header drop-downs.</b> Each section opens a panel with its best pages first, a line on what each is for, and a search box.</figcaption>
+        </figure>
+        <figure style="--vt:shot-4" class="shot" data-g="home">
+          <a href="img/finder.jpg" data-full><img src="img/finder.jpg" width="1280" height="800" alt="The finder open over Home, with matching pages, reports and searches listed. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Finder.</b> Press <kbd>Ctrl</kbd> + <kbd>K</kbd> anywhere and type. Pages, reports, people and activities.</figcaption>
+        </figure>
+        <figure style="--vt:shot-5" class="shot" data-g="tasks">
+          <a href="img/task-open.jpg" data-full><img src="img/task-open.jpg" width="1280" height="800" alt="The tasks inbox: tasks grouped by when they are due, with a field weekend plan open beside the list. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Tasks like an inbox.</b> Late, today and the next 7 days down the side, with the open task beside it.</figcaption>
+        </figure>
+        <figure style="--vt:shot-6" class="shot" data-g="tasks">
+          <a href="img/task-open-dark.jpg" data-full><img src="img/task-open-dark.jpg" width="1280" height="800" alt="The tasks inbox in dark colours. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Tasks in dark.</b> The same inbox in dark. Previous, Next and Full width move through a long list.</figcaption>
+        </figure>
+        <figure style="--vt:shot-7" class="shot" data-g="tasks">
+          <a href="img/application.jpg" data-full><img src="img/application.jpg" width="1280" height="800" alt="A made-up application with its parts listed down the side and the Personal part open. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>An application.</b> One part at a time, with what's done, what's still needed and what's optional.</figcaption>
+        </figure>
+        <figure style="--vt:shot-8" class="shot" data-g="people">
+          <a href="img/applicant-tracker.jpg" data-full><img src="img/applicant-tracker.jpg" width="1280" height="800" alt="The applicant tracker: applicants grouped into nothing missing, initial expressions of interest and more. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Applicant tracker.</b> Everyone who's joining, sorted by what they need from you, with your own checklist.</figcaption>
+        </figure>
+        <figure style="--vt:shot-9" class="shot" data-g="people">
+          <a href="img/turning-18.jpg" data-full><img src="img/turning-18.jpg" width="1280" height="800" alt="Turning 18 for a made-up unit: counts for already 18, within 90 days and after that, above a year timeline. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Turning 18.</b> Who reaches the age limit and when, as a timeline and a list, with PDF and Excel.</figcaption>
+        </figure>
+        <figure style="--vt:shot-10" class="shot" data-g="people">
+          <a href="img/full-record.jpg" data-full><img src="img/full-record.jpg" width="1280" height="800" alt="The full record of a made-up cadet: ranks with how long each was held, and main positions. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Full record.</b> Ranks, positions and qualifications, laid out clearly, with <b>As CEA shows it</b> for each part.</figcaption>
+        </figure>
+        <figure style="--vt:shot-11" class="shot" data-g="acts">
+          <a href="img/activities-timeline.jpg" data-full><img src="img/activities-timeline.jpg" width="1280" height="800" alt="Activities shown on a timeline under the search, with a summary of the search beside it. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Activities on a timeline.</b> A band for each unit, with today marked. Drag it, zoom it, or use the arrow keys.</figcaption>
+        </figure>
+        <figure style="--vt:shot-12" class="shot" data-g="acts">
+          <a href="img/activities-timeline-dark.jpg" data-full><img src="img/activities-timeline-dark.jpg" width="1280" height="800" alt="The activities timeline in dark colours. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Timeline in dark.</b> Anything not approved yet has a dashed edge.</figcaption>
+        </figure>
+        <figure style="--vt:shot-13" class="shot tall" data-g="acts">
+          <a href="img/mark-at-the-door.jpg" data-full><img src="img/mark-at-the-door.jpg" width="390" height="844" alt="Mark at the door on a phone: a count of who is here and a grid of people to tap. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Mark at the door.</b> A full-screen roll for a phone: tap people in as they arrive.</figcaption>
+        </figure>
+        <figure style="--vt:shot-14" class="shot" data-g="acts">
+          <a href="img/manage-learning.jpg" data-full><img src="img/manage-learning.jpg" width="1280" height="800" alt="Manage learning: a program's modules with what is done, beside a form to give a result. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Manage learning.</b> The whole program on the left, and a result, exemption or prior learning on the right.</figcaption>
+        </figure>
+        <figure style="--vt:shot-15" class="shot" data-g="paper">
+          <a href="img/atlas-builder.jpg" data-full><img src="img/atlas-builder.jpg" width="1280" height="800" alt="The Atlas builder: cards for an activity roll, unit roll, activity pack, service record, Turning 18, Ready for promotion and the applicant tracker. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Atlas builder.</b> Every report Atlas makes, on one screen. People see only the ones their CEA access allows.</figcaption>
+        </figure>
+        <figure style="--vt:shot-16" class="shot" data-g="paper">
+          <a href="img/atlas-builder-dark.jpg" data-full><img src="img/atlas-builder-dark.jpg" width="1280" height="800" alt="The Atlas builder in dark colours. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Builder in dark.</b> The same reports in dark colours.</figcaption>
+        </figure>
+        <figure style="--vt:shot-17" class="shot" data-g="paper">
+          <a href="img/builder-roll.jpg" data-full><img src="img/builder-roll.jpg" width="1280" height="800" alt="A sign-in sheet for a made-up field weekend, with options for days, sorting and columns beside it. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>A roll.</b> Sign in and out, tick them off, or just the names. Pick the days, group people and add columns.</figcaption>
+        </figure>
+        <figure style="--vt:shot-18" class="shot" data-g="paper">
+          <a href="img/activity-pack-pages.jpg" data-full><img src="img/activity-pack-pages.jpg" width="1280" height="800" alt="The activity pack in Page view: a cover and the following pages side by side. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Activity pack.</b> An activity on A4, zoomed out in Page view before you print.</figcaption>
+        </figure>
+        <figure style="--vt:shot-19" class="shot" data-g="paper">
+          <a href="img/service-record.jpg" data-full><img src="img/service-record.jpg" width="1280" height="800" alt="The service record print preview: tick boxes for what goes in, beside an A4 cover. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Service record.</b> Print it or save it as a PDF. Health, discipline, passport and Medicare details never go in.</figcaption>
+        </figure>
+        <figure style="--vt:shot-20" class="shot" data-g="units">
+          <a href="img/unit.jpg" data-full><img src="img/unit.jpg" width="1280" height="800" alt="A made-up unit's front page: parade night, cadet numbers by gender and the unit's details. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>A unit's front page.</b> Parade night, cadet numbers, what's still missing, and a card for each part.</figcaption>
+        </figure>
+        <figure style="--vt:shot-21" class="shot" data-g="units">
+          <a href="img/unit-map.jpg" data-full><img src="img/unit-map.jpg" width="1280" height="800" alt="The unit tree: a searchable list of made-up units beside a map of Australia. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Unit tree.</b> Every unit, with search, and on a map of Australia.</figcaption>
+        </figure>
+        <figure style="--vt:shot-22" class="shot" data-g="units">
+          <a href="img/report-table.jpg" data-full><img src="img/report-table.jpg" width="1280" height="800" alt="Table view of a made-up report, with filters, groups and a button to read all pages. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Table view.</b> Sort and filter a report, or read all its pages into one table.</figcaption>
+        </figure>
+        <figure style="--vt:shot-23" class="shot" data-g="units">
+          <a href="img/route.jpg" data-full><img src="img/route.jpg" width="1280" height="800" alt="Workflow history for a made-up approval, drawn as a route from started to finished. Made-up people and units." loading="lazy"></a>
+          <figcaption><b>Workflow route.</b> Each step a request took, how long it waited, and a replay.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -222,19 +514,19 @@
       <p class="intro">After each update, CEA Atlas opens a short What's new page of its own, once. The full list of changes for every version is on the <a href="changelog.html">What's new page</a>.</p>
       <div class="news">
         <article class="nv reveal">
-          <span class="vb">0.36</span>
-          <h3>Drop-downs in the header</h3>
-          <p>People, Activities, Learning and Units each open a panel with their best pages first, a line on what each is for, and a search box. On a phone, the menu button opens the same sections.</p>
+          <span class="vb">0.40</span>
+          <h3>Atlas builder and rolls</h3>
+          <p>Every report Atlas makes, on one full screen. Rolls for an activity or a unit, with your own columns, to print, save as a PDF or open in Excel.</p>
         </article>
         <article class="nv reveal">
-          <span class="vb">0.35</span>
-          <h3>Ready for promotion</h3>
-          <p>For staff CEA lets promote cadets in bulk: pick a unit and see every cadet rank as a step, who's ready and what CEA asks for. The promotion is still made in CEA.</p>
+          <span class="vb">0.39</span>
+          <h3>Turning 18</h3>
+          <p>Who in a unit is reaching the age limit, and when: a timeline, a list, a PDF and a real Excel workbook.</p>
         </article>
         <article class="nv reveal">
-          <span class="vb">0.33</span>
-          <h3>The applicant tracker</h3>
-          <p>Everyone who's joining, adults and cadets, with where each one is up to and what they still need, plus your own checklist for what CEA doesn't track.</p>
+          <span class="vb">0.38</span>
+          <h3>Activity pack</h3>
+          <p>An activity on A4 in your service's colours, with an emergency page at the back. Names stay out until they're ticked.</p>
         </article>
       </div>
       <p class="more"><a class="btn btn-soft" href="changelog.html">See every change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></p>
@@ -402,10 +694,15 @@
   </div>
 </footer>
 
-<dialog class="lightbox" id="lightbox" aria-label="Picture, full size">
-  <form method="dialog"><button class="lb-close" aria-label="Close">×</button></form>
-  <img id="lb-img" src="" alt="">
+<dialog class="lightbox" id="lightbox" aria-label="Pictures, full size">
+  <div class="lb-top"><span id="lb-count" aria-live="polite"></span><form method="dialog"><button class="lb-close">Close <span aria-hidden="true">×</span></button></form></div>
+  <div class="lb-pic">
+    <img id="lb-img" src="" alt="">
+    <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+    <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+  </div>
   <p id="lb-cap"></p>
+  <div class="lb-strip" id="lb-strip" aria-label="All pictures"></div>
 </dialog>
 
 <aside class="prompt" id="prompt" role="dialog" aria-labelledby="prompt-title" aria-describedby="prompt-text" hidden>
@@ -589,37 +886,77 @@
   const onScroll = () => top.classList.toggle('stuck', scrollY > 8);
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-  // Tour: one picture at a time, chosen by tab, or by the arrow keys.
-  const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
-  const show = (t, focus) => {
-    tabs.forEach(x => {
+  // Full-size pictures: one viewer that moves through the pictures on show, by button, arrow key or swipe.
+  const lb = $('lightbox'), strip = $('lb-strip');
+  const all = [...document.querySelectorAll('[data-full]')];
+  let list = all, at = 0;
+  const fill = () => {
+    list = all.filter(a => !a.closest('figure').hidden);
+    strip.replaceChildren(...list.map((a, i) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('aria-label', a.closest('figure').querySelector('figcaption b')?.textContent.replace(/\.$/, '') || 'Picture ' + (i + 1));
+      const t = document.createElement('img'); t.src = a.getAttribute('href'); t.alt = ''; t.loading = 'lazy';
+      b.append(t); b.addEventListener('click', () => go(i)); return b;
+    }));
+  };
+  const go = i => {
+    at = (i + list.length) % list.length;
+    const a = list[at], img = a.querySelector('img');
+    const swap = () => {
+      $('lb-img').src = a.getAttribute('href'); $('lb-img').alt = img.alt;
+      $('lb-cap').innerHTML = a.closest('figure').querySelector('figcaption').innerHTML;
+      $('lb-count').textContent = (at + 1) + ' of ' + list.length;
+      [...strip.children].forEach((b, n) => b.setAttribute('aria-current', n === at));
+      strip.children[at]?.scrollIntoView({ block: 'nearest', inline: 'center' });
+    };
+    lb.open && document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches ? document.startViewTransition(swap) : swap();
+  };
+  all.forEach(a => a.addEventListener('click', e => {
+    if (!lb.showModal) return;
+    e.preventDefault(); fill(); lb.showModal(); go(list.indexOf(a));
+  }));
+  $('lb-prev').addEventListener('click', () => go(at - 1));
+  $('lb-next').addEventListener('click', () => go(at + 1));
+  lb.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(at - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(at + 1); }
+  });
+  let x0 = null;
+  lb.addEventListener('pointerdown', e => { x0 = e.clientX; });
+  lb.addEventListener('pointerup', e => { if (x0 !== null && Math.abs(e.clientX - x0) > 50 && e.target.closest('.lb-pic')) go(at + (e.clientX < x0 ? 1 : -1)); x0 = null; });
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+
+  // Picture groups.
+  const chips = [...document.querySelectorAll('.gal-chips button')];
+  chips.forEach(c => c.addEventListener('click', () => {
+    const g = c.dataset.g;
+    const run = () => {
+      chips.forEach(x => x.setAttribute('aria-pressed', x === c));
+      document.querySelectorAll('.gal .shot').forEach(f => { f.hidden = g !== 'all' && f.dataset.g !== g; });
+    };
+    document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches ? document.startViewTransition(run) : run();
+  }));
+
+  // The big jobs: one drawing at a time, chosen by tab or arrow keys.
+  const stabs = [...document.querySelectorAll('.show-list [role=tab]')];
+  const sshow = (t, focus) => {
+    stabs.forEach(x => {
       const on = x === t;
       x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
       $(x.getAttribute('aria-controls')).hidden = !on;
     });
     if (focus) t.focus();
+    t.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   };
-  const pick = t => document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches
-    ? document.startViewTransition(() => show(t)) : show(t);
-  tabs.forEach((t, i) => {
-    t.addEventListener('click', () => pick(t));
+  const spick = (t, focus) => document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches
+    ? document.startViewTransition(() => sshow(t, focus)) : sshow(t, focus);
+  stabs.forEach((t, i) => {
+    t.addEventListener('click', () => spick(t));
     t.addEventListener('keydown', e => {
       const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-      if (d) { e.preventDefault(); const n = tabs[(i + d + tabs.length) % tabs.length]; show(n, true); }
+      if (d) { e.preventDefault(); spick(stabs[(i + d + stabs.length) % stabs.length], true); }
     });
   });
-
-  // Full-size pictures.
-  const lb = $('lightbox');
-  document.querySelectorAll('[data-full]').forEach(a => a.addEventListener('click', e => {
-    if (!lb.showModal) return;
-    e.preventDefault();
-    const img = a.querySelector('img');
-    $('lb-img').src = a.getAttribute('href'); $('lb-img').alt = img.alt;
-    $('lb-cap').innerHTML = a.closest('figure').querySelector('figcaption').innerHTML;
-    lb.showModal();
-  }));
-  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
 })();
 </script>
 </body>
