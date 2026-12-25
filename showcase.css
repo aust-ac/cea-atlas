@@ -13,7 +13,6 @@
 .show-list button[aria-selected=true]::before{background:var(--sky)}
 .show-list button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
 .show-stage{container-type:inline-size;min-width:0}
-.mk-wrap{view-transition-name:show-mock}
 .mk-cap{margin:16px 4px 0;color:var(--muted);font-size:16px;max-width:54em}
 .mk-cap b{color:var(--ink)}
 
@@ -188,9 +187,6 @@
 .mk-ghost{display:grid;grid-template-columns:repeat(3,1fr);gap:1em;padding:1.6em 1.8em;opacity:.45;flex:1}
 .mk-ghost i{background:var(--m-card);border:1px solid var(--m-line);border-radius:.7em}
 
-::view-transition-old(show-mock){animation:.25s ease both fade-out}
-::view-transition-new(show-mock){animation:.4s var(--ease) both fade-in}
-@keyframes fade-out{to{opacity:0}}
 
 @media (max-width:980px){
   .show{grid-template-columns:1fr}
@@ -214,16 +210,12 @@
 .lightbox .lb-top{display:flex;justify-content:space-between;align-items:center;margin:0 4px 10px;color:#d3dfee;font-size:14px}
 .lightbox .lb-close{position:static;width:auto;height:auto;font-size:14px;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:8px;padding:6px 12px;font:600 14px "Inter",sans-serif;cursor:pointer}
 .lightbox .lb-close:hover{background:rgba(255,255,255,.12)}
-.lightbox .lb-pic{position:relative}
 .lightbox .lb-strip{display:flex;gap:8px;margin-top:14px;overflow-x:auto;padding:4px;scrollbar-width:thin}
 .lightbox .lb-strip button{flex:0 0 96px;padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;background:none;cursor:pointer;opacity:.6;transition:opacity .2s,border-color .2s}
 .lightbox .lb-strip button:hover{opacity:1}
 .lightbox .lb-strip button[aria-current=true]{opacity:1;border-color:var(--sky)}
 .lightbox .lb-strip img{display:block;width:100%;border-radius:0;box-shadow:none}
 @media (max-width:620px){.lightbox .lb-prev{left:6px}.lightbox .lb-next{right:6px}.lightbox .lb-nav{width:42px;height:42px}}
-.lightbox .lb-pic{display:flex;justify-content:center}
-.lightbox #lb-img{width:auto;max-width:100%;max-height:calc(100vh - 230px);object-fit:contain}
-.lightbox{max-height:100vh}
 
 /* Pictures: groups and a grid */
 .gal-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
@@ -232,7 +224,7 @@
 .gal-chips button[aria-pressed=true]{background:var(--action);border-color:var(--action);color:#fff}
 .gal-chips button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
-.shot{margin:0;display:flex;flex-direction:column;view-transition-name:var(--vt,none)}
+.shot{margin:0;display:flex;flex-direction:column}
 .shot a{display:block;aspect-ratio:16/10;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--tint);cursor:zoom-in;transition:transform .35s var(--ease),box-shadow .35s}
 .shot a:hover{transform:translateY(-3px);box-shadow:var(--shadow-up)}
 .shot a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
@@ -242,3 +234,40 @@
 .shot figcaption{padding:10px 2px 0;font-size:14.5px;color:var(--muted);line-height:1.45}
 .shot figcaption b{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.shot a,.shot img{transition:none}}
+
+/* The viewer keeps one size, whatever the picture, so nothing jumps. */
+.lightbox{max-height:100vh;overflow:visible}
+.lightbox .lb-pic{position:relative;height:min(calc(100vh - 240px),calc(min(1400px,94vw) * .625));min-height:240px}
+.lightbox .lb-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:12px;box-shadow:none;transition:opacity .32s var(--ease),transform .32s var(--ease)}
+.lightbox .lb-pic img.in{opacity:1;transform:none}
+.lightbox .lb-pic img.out{opacity:1}
+.lightbox .lb-pic img.gone{opacity:0}
+.lightbox .lb-pic img.from-r{opacity:0;transform:translateX(28px);transition:none}
+.lightbox .lb-pic img.from-l{opacity:0;transform:translateX(-28px);transition:none}
+.lightbox .lb-pic img.from-0{opacity:0;transition:none}
+.lightbox .lb-pic img.gone,.lightbox .lb-pic img.out{pointer-events:none}
+.lightbox .lb-pic img.in{z-index:1}
+.lightbox .lb-nav{z-index:2}
+.lightbox #lb-cap{min-height:3em}
+
+/* Gentle entrances when a drawing or a group of pictures changes. */
+@media (prefers-reduced-motion:no-preference){
+  .mk-wrap:not([hidden]) .mk{animation:mk-in .42s var(--ease) both}
+  .mk-wrap:not([hidden]) .mk-cap{animation:mk-in .42s var(--ease) .05s both}
+  .gal .shot:not([hidden]){animation:mk-in .35s var(--ease) both}
+}
+@keyframes mk-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.lightbox .lb-pic img{transition:none;transform:none!important}}
+
+/* Small polish */
+@media (min-width:621px){.bento .card:last-child{grid-column:span 2}}
+@media (max-width:620px){
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .shot figcaption{font-size:13px}
+  .shot figcaption b{display:block}
+  .shot figcaption{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .gal-chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-24px;padding-right:24px;scrollbar-width:none}
+  .gal-chips button{flex:none}
+  .show-list{margin-right:-24px;padding-right:24px}
+}
+.show-list button:focus-visible,.gal-chips button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
