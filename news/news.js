@@ -7,6 +7,9 @@
 (() => {
   'use strict';
   const NEWS = [
+    { v: '0.61', t: 'Who’s in every position', items: [
+      ['users', 'A position report, for system admins', 'Every cadet force position in one place: how full each region is, which are empty, and any with more than one person in them. It prints, and opens in Excel.', '', 'Open <b>Toolbox</b>, then <b>Position report</b>'],
+    ] },
     { v: '0.60', t: 'Find the page you need', items: [
       ['magnifying-glass', 'Find knows more of CEA', 'Type “emergency contacts”, “parade address” or “mark roll” and Find lists that part, on whatever you have open or on your own record or unit. It only lists what CEA lets you open, and it lists how-to guides too.', '', 'Press <b>Find</b> at the top, or Ctrl K'],
       ['inbox', 'CEA’s emails and page text, for system admins', 'CEA keeps them in several places, under code names. They’re now in one list, with plain names, a preview and when each was last changed.', '', 'Open <b>Toolbox</b>, then <b>Emails and wording</b>'],
