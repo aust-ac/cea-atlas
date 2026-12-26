@@ -7,6 +7,9 @@
 (() => {
   'use strict';
   const NEWS = [
+    { v: '0.56', t: 'New rank slides', items: [
+      ['medal', 'Drawn for all three services', 'Embroidered slides for Army, Navy and Air Force cadets. They show when CEA has no picture of its own for a rank.', 'rkn', 'Open anyone’s record, or print a <b>Service record</b>'],
+    ] },
     { v: '0.55', t: 'Help for volunteers', items: [
       ['coins', 'Your days on Home', 'Days you have left, days you haven’t claimed yet, and days with an approver.', 'vdn', 'On <b>Home</b>, if CEA has a volunteer pay tier for you'],
       ['timeline', 'Where’s my claim?', 'Who has each claim now, how long they’ve had it, and whether it was sent back.', 'vtn', 'Open <b>My claims</b>'],
@@ -250,6 +253,7 @@
     rmn: () => [h('div', 'rmx', ...Array.from({ length: 48 }, () => h('i')))],
     cvn: () => [h('div', 'cvx', ...Array.from({ length: 4 }, () => h('i')))],
     wln: () => [h('div', 'wlx', h('p', null, h('i'), h('i'), h('i')), h('p', null, h('i'), h('i'), h('i')), h('b'))],
+    rkn: () => [h('div', 'rkx', ...['anc-cdtls', 'aac-cdtsgt', 'aafc-cfsgt', 'aac-cuo', 'anc-leut'].map((x) => { const i = h('img', null); i.src = `../img/ranks/${x}.webp`; i.alt = ''; return i; }))],
     vdn: () => [h('div', 'vdx', h('b', null), h('p', null, h('i'), h('i'), h('i')))],
     vtn: () => [h('div', 'vtx', ...Array.from({ length: 4 }, () => h('p', null, h('b'), h('i'), h('i'))))],
     vyn: () => [h('div', 'vyx', ...Array.from({ length: 12 }, () => h('i')))],
@@ -305,6 +309,8 @@
   // On the website there's no "since you last looked": the newest two versions are open, the rest wait under Earlier versions.
   // Under each version is the full list of its changes, which the page holds already in #log so it reads without the script.
   const now = root.dataset.version;
+  // Drawings made of the extension's own pictures stay in the extension. The rank slides are among them, so the site shows their icon instead.
+  const OWN = new Set(['rkn']);
   const draw = () => {
     const all = NEWS.filter((n) => num(n.v) <= num(now)), top = all.slice(0, 2), rest = all.slice(2);
     const log = [...document.querySelectorAll('#log .entry')], oldest = all.length ? num(all[all.length - 1].v) : 0;
@@ -312,7 +318,7 @@
       const d = h('details', 'all', h('summary', '', glyph('list-check'), h('span', '', `All the changes in ${e.id.slice(1)}`), glyph('chevron-down')));
       const t = e.querySelector('h2'); if (t && t.textContent.trim() !== e.id.slice(1)) d.querySelector('span').append(h('small', '', t.textContent.replace(e.id.slice(1), '').trim()));
       d.append(e.querySelector('ul')); d.id = e.id; return d; })) : null;
-    const part = (n, list) => h('section', 'ver', h('div', 'stop', h('span', 'num', n.v)), h('div', '', h('h2', '', n.t), n.items.length ? h('div', 'items', ...n.items.map(([ico, t, x, pic, where]) => {
+    const part = (n, list) => h('section', 'ver', h('div', 'stop', h('span', 'num', n.v)), h('div', '', h('h2', '', n.t), n.items.length ? h('div', 'items', ...n.items.map(([ico, t, x, pic0, where]) => { const pic = OWN.has(pic0) ? null : pic0;
       const el = h('article', pic ? 'big' : 'small', pic ? h('div', `pic ${pic}`, ...DRAW[pic]()) : icon(ico), h('div', 'say', h('h3', '', t), h('p', '', x), where ? hint(where) : null)); if (pic) el.firstElementChild.setAttribute('aria-hidden', 'true'); return el; })) : null, every(list)));
     const mine = (n) => log.filter((e) => e.dataset.v === n.v);
     document.getElementById('lead').replaceChildren(h('b', '', `Version ${now}. `), 'What changed, newest first, each with its full list.');
