@@ -3,6 +3,8 @@
   const now = root.dataset.version;
   // Drawings made of the extension's own pictures stay in the extension. The rank slides are among them, so the site shows their icon instead.
   const OWN = new Set(['rkn']);
+  // Fixes the site wants easy to find, shown first under the version that carries them.
+  const FIX = { '0.57': [['list-check', 'CEA’s own reports open again', 'A report opened from the Reports list could show “CEA has nothing on this page”. It was fixed in 0.56.4 and is in this version.', '', 'Open <b>Reports</b>, then any report']] };
   const draw = () => {
     const all = NEWS.filter((n) => num(n.v) <= num(now)), top = all.slice(0, 2), rest = all.slice(2);
     const log = [...document.querySelectorAll('#log .entry')], oldest = all.length ? num(all[all.length - 1].v) : 0;
@@ -10,6 +12,7 @@
       const d = h('details', 'all', h('summary', '', glyph('list-check'), h('span', '', `All the changes in ${e.id.slice(1)}`), glyph('chevron-down')));
       const t = e.querySelector('h2'); if (t && t.textContent.trim() !== e.id.slice(1)) d.querySelector('span').append(h('small', '', t.textContent.replace(e.id.slice(1), '').trim()));
       d.append(e.querySelector('ul')); d.id = e.id; return d; })) : null;
+    NEWS.forEach((n) => { if (FIX[n.v]) n.items = [...FIX[n.v], ...n.items]; });
     const part = (n, list) => h('section', 'ver', h('div', 'stop', h('span', 'num', n.v)), h('div', '', h('h2', '', n.t), n.items.length ? h('div', 'items', ...n.items.map(([ico, t, x, pic0, where]) => { const pic = OWN.has(pic0) ? null : pic0;
       const el = h('article', pic ? 'big' : 'small', pic ? h('div', `pic ${pic}`, ...DRAW[pic]()) : icon(ico), h('div', 'say', h('h3', '', t), h('p', '', x), where ? hint(where) : null)); if (pic) el.firstElementChild.setAttribute('aria-hidden', 'true'); return el; })) : null, every(list)));
     const mine = (n) => log.filter((e) => e.dataset.v === n.v);
