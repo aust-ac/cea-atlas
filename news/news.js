@@ -7,6 +7,12 @@
 (() => {
   'use strict';
   const NEWS = [
+    { v: '0.55', t: 'Help for volunteers', items: [
+      ['coins', 'Your days on Home', 'Days you have left, days you haven’t claimed yet, and days with an approver.', 'vdn', 'On <b>Home</b>, if CEA has a volunteer pay tier for you'],
+      ['timeline', 'Where’s my claim?', 'Who has each claim now, how long they’ve had it, and whether it was sent back.', 'vtn', 'Open <b>My claims</b>'],
+      ['chart-column', 'My volunteer year', 'Your days by month and by what they were for. Print it, or open it in Excel.', 'vyn', 'Open <b>My claims</b>, then <b>My volunteer year</b>'],
+      ['clock', 'Payments that got stuck', 'For staff. Claims still waiting on someone, longest wait first.', '', 'Open <b>Atlas builder</b> from Reports'],
+    ] },
     { v: '0.54', t: 'Every role on one map', items: [
       ['table', 'Role map', 'For system admins. What every role can do in CEA and on the older pages, side by side.', 'rmn', 'Open <b>Toolbox</b>, then <b>Role map</b>'],
       ['coins', 'Roles by CVP tier', 'Which roles get each tier, which have none set, and what changes soon.', 'cvn', 'Open <b>Role map</b>, then <b>CVP tiers</b>'],
@@ -244,6 +250,9 @@
     rmn: () => [h('div', 'rmx', ...Array.from({ length: 48 }, () => h('i')))],
     cvn: () => [h('div', 'cvx', ...Array.from({ length: 4 }, () => h('i')))],
     wln: () => [h('div', 'wlx', h('p', null, h('i'), h('i'), h('i')), h('p', null, h('i'), h('i'), h('i')), h('b'))],
+    vdn: () => [h('div', 'vdx', h('b', null), h('p', null, h('i'), h('i'), h('i')))],
+    vtn: () => [h('div', 'vtx', ...Array.from({ length: 4 }, () => h('p', null, h('b'), h('i'), h('i'))))],
+    vyn: () => [h('div', 'vyx', ...Array.from({ length: 12 }, () => h('i')))],
     rdy: () => [h('div', 'ryb', ...Array.from({ length: 4 }, (_, r) => h('p', '', h('b'), ...Array.from({ length: 6 }, () => h('i')))))],
     wcf: () => [h('div', 'wfl', h('p', '', h('i'), h('b'), h('u')), h('p', 'on', h('i'), h('b'), h('u')), h('p', '', h('i'), h('b'), h('u')))],
     flt: () => [h('div', 'fls', h('i'), h('b')), h('div', 'flp', h('u'), h('u'), h('u'), h('u')), h('div', 'flm', h('i'), h('i'), h('i')), h('div', 'fll', h('i'), h('i'), h('i'))],
