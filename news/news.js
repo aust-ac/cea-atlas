@@ -7,6 +7,21 @@
 (() => {
   'use strict';
   const NEWS = [
+    { v: '0.60', t: 'Find the page you need', items: [
+      ['magnifying-glass', 'Find knows more of CEA', 'Type “emergency contacts”, “parade address” or “mark roll” and Find lists that part, on whatever you have open or on your own record or unit. It only lists what CEA lets you open, and it lists how-to guides too.', '', 'Press <b>Find</b> at the top, or Ctrl K'],
+      ['inbox', 'CEA’s emails and page text, for system admins', 'CEA keeps them in several places, under code names. They’re now in one list, with plain names, a preview and when each was last changed.', '', 'Open <b>Toolbox</b>, then <b>Emails and wording</b>'],
+    ] },
+    { v: '0.59', t: 'Reports that fill the screen', items: [
+      ['chart-column', 'Reports use the whole width', 'CEA’s reports now grow to the edges of the box, whatever size your screen is.', '', 'For a smaller one, pick <b>Page size</b> above the report'],
+      ['users', 'Your role, set when you sign in', 'If you hold more than one role, Atlas asks which one CEA’s older pages should use. It remembers, and tells you next time if it worked.', '', 'Look at the bottom right after you sign in'],
+      ['shirt', 'A better unit list on uniform orders', 'Type part of a unit’s name to find it, instead of scrolling through a long plain list.', '', 'Open <b>Logistics</b>, then uniform orders'],
+      ['compass', 'A map of CEA, for system admins', 'Every page CEA has, drawn as a tree. Move around it, search it, and see how to get to each page.', '', 'Open <b>Toolbox</b>, then <b>CEA map</b>'],
+      ['calendar-days', 'Leave pages, for system admins', 'CEA has pages for time away that its menus don’t link to. The toolbox now lists them, with a note that leave looks turned off.', '', 'Open <b>Toolbox</b>, then <b>All of Toolbox</b>'],
+    ] },
+    { v: '0.58', t: 'Logistics', items: [
+      ['boxes-stacked', 'Uniforms and stores in one place', 'Uniform orders first, then assets, ICT assets, firearms and facilities. Each page has a name that says what it’s for.', 'lgn', 'Press <b>Logistics</b> at the top of any page'],
+      ['clock', 'Better on a slow day', 'When CEA is slow or has a fault, Atlas waits, says so and offers to try again. Before, some screens fell back to CEA’s plain page.', '', 'You don’t need to do anything'],
+    ] },
     { v: '0.57', t: 'Pick your role first', items: [
       ['users', 'Work as', 'If you hold more than one role, pick the one CEA’s older pages should use before you open them.', '', 'Press your name at the top right, then <b>Work as</b>'],
     ] },
@@ -256,6 +271,7 @@
     rmn: () => [h('div', 'rmx', ...Array.from({ length: 48 }, () => h('i')))],
     cvn: () => [h('div', 'cvx', ...Array.from({ length: 4 }, () => h('i')))],
     wln: () => [h('div', 'wlx', h('p', null, h('i'), h('i'), h('i')), h('p', null, h('i'), h('i'), h('i')), h('b'))],
+    lgn: () => [h('div', 'lgx', ...Array.from({ length: 6 }, () => h('i')))],
     rkn: () => [h('div', 'rkx', ...['anc-cdtls', 'aac-cdtsgt', 'aafc-cfsgt', 'aac-cuo', 'anc-leut'].map((x) => { const i = h('img', null); i.src = `../img/ranks/${x}.webp`; i.alt = ''; return i; }))],
     vdn: () => [h('div', 'vdx', h('b', null), h('p', null, h('i'), h('i'), h('i')))],
     vtn: () => [h('div', 'vtx', ...Array.from({ length: 4 }, () => h('p', null, h('b'), h('i'), h('i'))))],

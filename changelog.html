@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-AU" data-version="0.57.0">
+<html lang="en-AU" data-version="0.60.0">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,12 +18,63 @@
     <div class="in">
       <p class="mast"><a href="./"><i class="logo" aria-hidden="true"></i><span>CEA Atlas <small>Unofficial</small></span></a></p>
       <h1>What’s new</h1>
-      <p class="lead" id="lead"><b>Version 0.57.0.</b> What changed, newest first, each with its full list.</p>
-      <p class="acts"><a class="btn high" href="./#install">Get version 0.57.0</a> <a class="btn line" href="./">About CEA Atlas</a></p>
+      <p class="lead" id="lead"><b>Version 0.60.0.</b> What changed, newest first, each with its full list.</p>
+      <p class="acts"><a class="btn high" href="./#install">Get version 0.60.0</a> <a class="btn line" href="./">About CEA Atlas</a></p>
     </div>
   </header>
   <main id="main"></main>
   <div id="log">
+    <article class="entry" id="v0.60.0" data-v="0.60">
+      <h2><span class="vb">0.60.0</span></h2>
+      <ul>
+      <li><b>Find</b> now lists parts of an activity, a unit or a record: "mark roll", "parade address", "emergency contacts". With a record open, its own parts come first</li>
+<li>It only lists what CEA lets the person open. That comes from CEA's own menus, the parts CEA has offered that account before, and (for system admins only) the CEA map. It asks CEA for nothing extra. What it keeps in the browser is the names of parts, never whose record they were on</li>
+<li>Other words work too: "kit" finds uniforms, "passport" finds citizenship and travel. How-to guides are listed under <b>How do I…</b></li>
+<li>System admins can find every page on the CEA map. One that needs a record picked first opens on the map, which says how to get to it</li>
+<li><b>Emails and wording</b>, in the Admin toolbox, puts CEA's own list of content and the emails on its older pages together. Code names are written plainly and sorted by topic</li>
+<li>Press one to see how it looks, when it was last changed and which details CEA can fill in. <b>Edit on CEA's page</b> opens CEA's own form, and that form still does the saving</li>
+<li><b>Oldest first</b> finds wording nobody has looked at for years. <b>Look inside the wording too</b> has CEA search the text itself. The list opens in Excel</li>
+<li>It says what can't be changed from CEA, such as text every service shares and the emails on the older pages (CEA has been refusing to save those), and links to the help texts, documents and message settings</li>
+<li>It's read only. It asks CEA for the list a page at a time when it's opened, and for one item's wording when that item is pressed. Nothing is kept</li>
+<li>An activity's <b>Roll</b> tab could drop back to CEA's own page when a roll had already been made. It's drawn by Atlas again</li>
+    </ul>
+    </article>
+    <article class="entry" id="v0.59.1" data-v="0.59">
+      <h2><span class="vb">0.59.1</span></h2>
+      <ul>
+      <li>What's waiting is said first, and the question about <b>Work as</b> comes after it's gone. Before, the two piled up and covered over half of a phone</li>
+<li>On the <b>CEA map</b>, lines to the outer areas go around the ones in between, so none runs behind another branch</li>
+<li>The card in the middle of the map keeps its name when everything is open, and long area names fit</li>
+    </ul>
+    </article>
+    <article class="entry" id="v0.59.0" data-v="0.59">
+      <h2><span class="vb">0.59.0</span></h2>
+      <ul>
+      <li>CEA's reports grow to the edges of the box on any screen. Before, they stopped at 175% and left wide bands either side. <b>Show every column</b> shrinks a very wide report until all of it fits, and <b>Page size</b> keeps a small one small</li>
+<li><b>CEA map</b>, in the Admin toolbox, draws every page CEA has as a tree to move around, search and open. It says what each page is for, how to get to it, and which ones aren't normally accessible. The same pages can be read as a list or opened in Excel</li>
+<li>The map is worked out in the browser from what CEA has already sent. It asks CEA for nothing, and there's no list of pages in the extension</li>
+<li>Pages that reset something for everyone are on the map, but can't be opened from it</li>
+<li>CEA's <b>leave</b> pages have their own place in the toolbox, with a note on each that leave looks turned off</li>
+<li><b>Uniform orders</b> has a proper unit list. Type to search it, or use the arrow keys. Units are indented where CEA's own list says how far down they sit. Service and <b>Working as</b> open the same way</li>
+<li><b>Work as</b> is offered when someone signs in, bottom right for 25 seconds, if CEA lists more than one role for them. It says it's for the older pages only. Atlas uses the same role at the next sign-in, and says if it worked, if it didn't, or if they no longer have that role and nothing was changed</li>
+<li>For that, Atlas opens one older page at sign-in, and presses its role switch if it needs to. The first time it can take up to three pages to find one with the switch. <b>Don't ask again</b> and the tick box in <b>Work as</b> turn it off</li>
+<li>The browser keeps a scrambled number for the role, not its name</li>
+    </ul>
+    </article>
+    <article class="entry" id="v0.58.0" data-v="0.58">
+      <h2><span class="vb">0.58.0</span></h2>
+      <ul>
+      <li><b>Logistics</b> sits between Units and Reports, with uniforms and ordering first, then assets, ICT assets, firearms and facilities. Only pages in the person's own CEA menu are listed, and opening it asks CEA for nothing</li>
+<li>It has a front page, and its pages have names that say what they are. CEA calls most of them "Add", "Update" or "View"</li>
+<li>Some of CEA's own links spell its address with capitals, and Atlas didn't start on those pages. It does now</li>
+<li>When CEA was slow or had a fault, about a quarter of screens gave up after a few seconds and showed CEA's plain page. They now wait, say what's happening and offer to try again</li>
+<li>Tasks and notifications no longer say "Nothing waiting on you" when CEA failed to send the list</li>
+<li>A fault in CEA's background list of notifications no longer covers the page you're on</li>
+<li>When CEA's error box holds only its server's workings, it says what happened in plain words, with CEA's own words underneath</li>
+<li>The header measures itself, so it fits at any width however many sections someone has</li>
+<li>A task whose boxes CEA unlocks late is no longer drawn as if it can't be answered</li>
+    </ul>
+    </article>
     <article class="entry" id="v0.57.0" data-v="0.57">
       <h2><span class="vb">0.57.0</span></h2>
       <ul>
