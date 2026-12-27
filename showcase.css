@@ -292,3 +292,17 @@
 .mk-help-h{display:flex;justify-content:space-between;align-items:center;font-size:1.25em;padding-bottom:.4em;border-bottom:1px solid var(--m-line)}
 .mk-help-h span{font-size:.6em;padding:.2em .7em;border-radius:99em;background:color-mix(in srgb,var(--sky) 18%,var(--m-card));color:var(--m-ink);font-weight:700}
 .mk-tip{background:#fff4e5;border-left:.25em solid #d97706;padding:.4em .6em;border-radius:.3em;color:#5b3a06}
+
+/* The guide to download */
+.guide-sec{padding-block:clamp(56px,8vw,96px)}
+.guide{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.guide-cover{display:block;border-radius:6px;overflow:hidden;box-shadow:0 1px 2px #0002,0 18px 40px -12px #0b1b3366;rotate:-2deg;transition:rotate .3s,translate .3s}
+.guide-cover:hover,.guide-cover:focus-visible{rotate:0deg;translate:0 -4px}
+.guide-cover img{display:block;width:100%;height:auto}
+.guide-copy h2{margin-top:0}
+.guide-facts{margin:18px 0 0;padding-left:20px;display:grid;gap:6px}
+.guide-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.guide-acts small{font-weight:500;opacity:.8;margin-left:6px}
+.guide-note{margin-top:18px;padding:12px 16px;border-left:3px solid var(--accent,#27a3ef);background:color-mix(in oklab,currentColor 5%,transparent);border-radius:4px;max-width:62ch}
+@media (max-width:700px){.guide{grid-template-columns:1fr}.guide-cover{max-width:220px;margin-inline:auto}}
+@media (prefers-reduced-motion:reduce){.guide-cover{rotate:0deg;transition:none}}

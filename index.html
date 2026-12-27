@@ -45,7 +45,7 @@
     <a class="brand" href="./"><img src="img/icon.svg" alt="" width="36" height="36"><span class="word">CEA Atlas</span></a>
     <span class="tag">Independent and unofficial</span>
     <nav aria-label="On this page">
-      <a href="#showcase">Features</a><a href="#tour">Pictures</a><a href="changelog.html">What's new</a><a href="#install">Install</a><a href="#questions">Questions</a>
+      <a href="#showcase">Features</a><a href="#tour">Pictures</a><a href="changelog.html">What's new</a><a href="#guide">Guide</a><a href="#install">Install</a><a href="#questions">Questions</a>
     </nav>
   </div>
 </header>
@@ -626,6 +626,24 @@
     </div>
   </section>
 
+  <section id="guide" class="guide-sec">
+    <div class="wrap guide">
+      <a class="guide-cover reveal" href="download/welcome-to-cea-atlas.pdf" download><img src="img/guide-cover.jpg" width="909" height="1287" alt="The cover of Welcome to CEA Atlas: the title, and Home in CEA Atlas for a made-up cadet." loading="lazy"></a>
+      <div class="guide-copy">
+        <p class="eyebrow">Guide</p>
+        <h2>Welcome to CEA Atlas</h2>
+        <p class="intro">A handout and reference guide to share with your unit. It covers what CEA Atlas is, who it's for, what it does and doesn't do, and every Atlas report by job. It also explains privacy, how to get started, and the questions people ask.</p>
+        <ul class="guide-facts">
+          <li>13 A4 pages, made for version 0.82</li>
+          <li>Prints well, and its links and codes work on screen and on paper</li>
+          <li>Pictures use made-up people and units</li>
+        </ul>
+        <p class="guide-acts"><a class="btn btn-main" href="download/welcome-to-cea-atlas.pdf" download>Download the guide <small>PDF, 2.8 MB</small></a> <a class="btn btn-soft" href="download/welcome-to-cea-atlas.pdf" target="_blank" rel="noopener">Open it in the browser</a></p>
+        <p class="guide-note" id="guide-note" hidden>The guide recommends the Chrome Web Store, which has version <span id="guide-store"></span> for now. The newest version, <span id="guide-new"></span>, is in the <a href="#install">zip</a>, so some things in the guide aren't in the store version yet.</p>
+      </div>
+    </div>
+  </section>
+
   <section id="disclaimer">
     <div class="wrap">
       <div class="notice reveal">
@@ -783,7 +801,7 @@
   <div class="wrap">
     <a class="brand" href="./"><img src="img/icon.svg" alt="" width="32" height="32"><span class="word">CEA Atlas</span></a>
     <p><b>CEA Atlas</b> is an independent project, offered free and without warranty. It isn't made, approved or endorsed by Defence, the Australian Army Cadets, Australian Navy Cadets, Australian Air Force Cadets or CadetNet. It's an overlay that redraws CEA's pages in your browser, not a replacement for CEA, and it doesn't supply CEA's data or keep copies of anyone's records. The cadet services' names and badges belong to them. The screenshots show the look CEA Atlas gives CEA, with made-up people and units.</p>
-    <p class="links"><a href="changelog.html">What's new</a> · <a href="privacy.html">Privacy policy</a> · <a href="#disclaimer">Disclaimer</a> · <a href="https://github.com/aust-ac/cea-atlas/issues">Report a problem</a> · Font: Inter, under the <a href="fonts/OFL-Inter.txt">SIL Open Font License</a></p>
+    <p class="links"><a href="changelog.html">What's new</a> · <a href="download/welcome-to-cea-atlas.pdf">Guide (PDF)</a> · <a href="privacy.html">Privacy policy</a> · <a href="#disclaimer">Disclaimer</a> · <a href="https://github.com/aust-ac/cea-atlas/issues">Report a problem</a> · Font: Inter, under the <a href="fonts/OFL-Inter.txt">SIL Open Font License</a></p>
   </div>
 </footer>
 
@@ -1066,5 +1084,8 @@
   });
 })();
 </script>
+<script>(()=>{const S=window.SITE||{},n=document.getElementById('guide-note');if(!S.storeVersion||!n)return;
+fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{const a=S.storeVersion.split('.').map(Number),b=String(j.version).split('.').map(Number);let newer=false;for(let i=0;i<3;i++)if((b[i]||0)!==(a[i]||0)){newer=(b[i]||0)>(a[i]||0);break}
+if(!newer)return;document.getElementById('guide-store').textContent=S.storeVersion;document.getElementById('guide-new').textContent=j.version;n.hidden=false}).catch(()=>{})})()</script>
 </body>
 </html>

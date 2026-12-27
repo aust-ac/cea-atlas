@@ -6,6 +6,7 @@
   <a href="https://aust-ac.github.io/cea-atlas/"><b>Download CEA Atlas</b></a> ·
   <a href="https://aust-ac.github.io/cea-atlas/#install">How to install</a> ·
   <a href="https://aust-ac.github.io/cea-atlas/changelog.html">What's new</a> ·
+  <a href="https://aust-ac.github.io/cea-atlas/download/welcome-to-cea-atlas.pdf">Guide (PDF)</a> ·
   <a href="https://aust-ac.github.io/cea-atlas/privacy.html">Privacy</a> ·
   <a href="https://github.com/aust-ac/cea-atlas/issues">Report a problem</a>
 </p>
@@ -73,7 +74,8 @@ This repository is the download page, served by GitHub Pages from the root of `m
 
 - **New version:** replace `download/cea-atlas.zip` and commit it. That's the only file that changes. The page reads the version, size and date from the manifest inside the zip. The zip must hold one folder, `CEA Atlas`, with `manifest.json` inside it.
 - **Version file:** also change `version` and `released` in `version.json`. CEA Atlas reads it to tell zip users a new version is out, so it must match the zip. The page shows a warning in the browser console if they differ.
-- **What's new:** add the new version's changes to the top of `changelog.html`. CEA Atlas links to it from its own What's new page.
+- **What's new:** run `python3 tools/news.py "/path/to/CEA Atlas" changes-X.md ...` with the unzipped release and its change notes. It rebuilds `changelog.html` from the extension's own What's new page, and adds each version's full list of changes. CEA Atlas links to it from its own What's new page.
+- **Guide:** `download/welcome-to-cea-atlas.pdf` is the handout, and `img/guide-cover.jpg` is its cover. Replace both together when the guide changes, and update its page count, size and version in the Guide section of `index.html`.
 - **Store version:** the main button installs from the [Chrome Web Store](https://chromewebstore.google.com/detail/cea-atlas/kfagbdplfmookdhkdphfdlamlgpfiied). When the store publishes an update, change `storeVersion` near the top of `index.html`. While the zip is newer, the page says so.
 
 ## Licences
