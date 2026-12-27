@@ -7,19 +7,128 @@
 (() => {
   'use strict';
   const NEWS = [
+    { v: '0.82', t: 'Steadier when things go wrong', items: [
+      ['wifi', 'A dropped connection won’t sign you out', 'CEA signs you out if the Wi-Fi blinks. Atlas now waits for it to come back, and what you’ve typed stays on the page.', '', ''],
+      ['print', 'Pages print properly', 'Print any page and you get its words and tables in ink on white, without the menus, search boxes or blank sheets.', '', 'Press <b>Ctrl</b> and <b>P</b>'],
+      ['sliders', 'Settings you can see at once', 'The window from the Atlas icon now fits the main choices first, with the rest under More settings.', '', 'Press the <b>Atlas</b> icon in your toolbar'],
+    ] },
+    { v: '0.81', t: 'Start something', items: [
+      ['plus', 'Start from the menu', 'Each menu now has buttons for the jobs people do most, like New activity, New Sentinel report and Print a roll. You only see the ones that suit you.', '', 'Press the arrow beside <b>People</b> or <b>Activities</b>'],
+      ['location-dot', 'The Command map stays put', 'Turning the model or pressing the zoom buttons at a unit no longer jumps you in close.', '', 'Open <b>Reports</b>, then <b>Command map</b>'],
+      ['clock', 'A quicker, tidier Atlas', 'Home opens with less work for your computer, and small faults are fixed on phones and report cards.', '', ''],
+    ] },
+    { v: '0.80', t: 'Joining and leaving', items: [
+      ['users', 'Who came and who went', 'See how many people joined and how many left, by month, quarter or year, for up to ten years.', '', 'Open <b>Reports</b>, then <b>Joining and leaving</b>'],
+      ['clock', 'How long people stay', 'Atlas reads a sample of the people who left, and shows how long they’d been in, how old they were, and where they left from.', '', 'Press <b>Read 60 of them</b>'],
+      ['chart-column', 'Joined, unit by unit', 'Pick a region or a unit, and count who joined each one. Keep it all as a PDF or in Excel.', '', 'Press <b>Count</b>'],
+    ] },
+    { v: '0.79', t: 'Command map, polished', items: [
+      ['users', 'Adults count too', 'Every state, region and unit now shows its adults beside its cadets, with their ranks. See which units have no adults, or a lot of cadets to each one.', '', 'Open <b>Reports</b>, then <b>Command map</b>'],
+      ['location-dot', 'The map stays where you put it', 'Press a unit and a card opens, without the map zooming. Fly to its site when you’re ready.', '', 'Press any light on the map'],
+      ['chart-column', 'More for the columns to show', 'Everyone, adults, units, the average unit, and how many cadets have been promoted.', '', 'Press <b>Columns show</b>'],
+    ] },
+    { v: '0.78', t: 'Who’s current', items: [
+      ['circle-check', 'Am I current?', 'What’s run out, what runs out next and what’s fine, from your own record. Put the dates in your calendar, with a reminder a month before.', '', 'Open <b>Learning</b>, then <b>Am I current?</b>'],
+      ['list-check', 'Who’s current in your unit', 'Training and requirements has a new name. Start your list from what CEA asks for when someone joins, if your menu has it, then add your own.', '', 'Open <b>People</b>, then <b>Who’s current</b>'],
+      ['upload', 'Everyone on the same list', 'Save your list as a file and send it on. Whoever opens it has the same list as you. There’s nobody’s name in it.', '', 'Press <b>Change the list</b>'],
+    ] },
+    { v: '0.77', t: 'Training setup', items: [
+      ['circle-check', 'See what needs fixing', 'Programs past their end date, rules that ask for something that’s turned off, and more. Each one says how to fix it.', '', 'Open <b>Learning</b>, then <b>Training setup</b>'],
+      ['compass', 'Rules in plain words', 'Who can start each program, what’s in it and what it gives. Press a qualification to see where it comes from and what needs it.', '', ''],
+      ['users', 'What leads to what', 'A map of the programs that open the way to others, and what each kind of member needs to join.', '', ''],
+    ] },
+    { v: '0.76', t: 'Sentinel trends', items: [
+      ['compass', 'WHS events over time', 'How many events are in CEA’s Sentinel list, by month, quarter or year, beside the same time a year earlier.', '', 'Open <b>Reports</b>, then <b>Sentinel trends</b>'],
+      ['users', 'Unit by unit', 'Every area side by side. Press one to look inside it, right down to a single unit.', '', ''],
+      ['clock', 'What isn’t finished', 'How many reports are still open, and how many were saved but never sent in. The PDF and Excel copies have totals only.', '', ''],
+    ] },
+    { v: '0.75', t: 'A clearer Sentinel form', items: [
+      ['compass', 'See where you’re up to', 'All six steps are listed down the side, with the one you’re on marked. On a phone it’s a bar across the top.', '', 'Open the Sentinel form in CEA and press <b>Add</b>'],
+      ['file-lines', 'Notes you can read', 'The opening notes are a comfortable width, and what to do about Comcare stands out. Policy, security and privacy notes open with a press.', '', ''],
+      ['circle-check', 'Bigger buttons', 'Yes, No, Next and Back are easy to see and to press. If Next is missing, the form says why.', '', ''],
+    ] },
+    { v: '0.74', t: 'Strength breakdown', items: [
+      ['users', 'Count people any way you like', 'By unit, rank, gender, age, or cadet and adult. Split one by another, such as rank by gender.', '', 'Open <b>Strength breakdown</b> from Atlas tools'],
+      ['compass', 'Look closer', 'Press a unit to look inside it, or a rank to see only those people. Everyone is read once, and then every filter is instant.', '', ''],
+      ['file-lines', 'Keep a copy', 'A PDF or an Excel file, with totals only. Numbers under five can be left as “Under 5”.', '', 'Press <b>PDF</b> or <b>Excel</b>'],
+    ] },
+    { v: '0.73', t: 'Activity flyers', items: [
+      ['image', 'A poster for the wall', 'One page with when, where and a code to scan. The steps to nominate and send in the consent form are printed beside it.', '', 'Open an activity and press <b>Flyer</b>'],
+      ['file-lines', 'Handouts to cut up', 'The same flyer, four to a page. Give them out on parade night.', '', 'Pick <b>Handouts</b> on the flyer'],
+      ['compass', 'Cadets don’t need Atlas', 'The code opens the activity in CEA. Scan it yourself before you print a stack.', '', ''],
+    ] },
+    { v: '0.72', t: 'My next steps', items: [
+      ['compass', 'What to do next, for cadets', 'One page with your forms, what you can join, what you’re going to and your training. The thing to do first is at the top.', '', 'Press <b>See my next steps</b> on Home'],
+      ['user-plus', 'Put your name down', 'Activities that are open to you, with when they close and the button to nominate. Say why you’d like to go, and your unit gets it.', '', 'Open <b>My next steps</b>'],
+      ['pen', 'Consent forms in three steps', 'Get the form, get it signed, send it in. A clear photo of it is fine. The steps are on the activity’s own page as well.', '', 'Open <b>My next steps</b>, or the activity'],
+      ['house', 'A simpler Home for cadets', 'It starts with what’s next. If you’ve arranged your own Home, it stays as you left it.', '', ''],
+    ] },
+    { v: '0.71', t: 'Shorter menus', items: [
+      ['bars', 'Fewer links, in plain groups', 'Each menu at the top now holds the pages people use most, sorted by what you’re doing. Nothing has gone: press Everything in People, or another section, for the rest.', '', 'Rest the mouse on a heading, or press the arrow beside it'],
+      ['compass', 'More', 'Workflow history, all pages, Atlas tools, help and this page, in one place at the end. The toolbox is in there too, for the people who have one.', '', 'Press <b>More</b>'],
+      ['clock', 'One workflow history', 'Members, units, activities and learning are one press apart, across the top of the page. Turning 18 and Cadets over 18 work the same way.', '', 'Open <b>More</b>, then <b>Workflow history</b>'],
+    ] },
+    { v: '0.70', t: 'Your unit over time', items: [
+      ['clock', 'Year by year', 'Parade nights, activities, nights away and people who joined, for the last 3, 5 or 10 years. Press a year to see what happened in it.', '', 'Open <b>Reports</b>, then <b>Unit over time</b>'],
+      ['users', 'Look further back', 'How strong the unit was each month, who joined and left, and how long cadets stay. Atlas says how many records it needs before it starts.', '', 'Press <b>Find them</b>'],
+      ['medal', 'Who’s led it', 'Everyone CEA has in the unit’s key positions, on one timeline.', '', ''],
+      ['play', 'Show it or hand it on', 'As slides with a voice over to read, as a PDF, or in Excel. Names stay out unless you turn them on.', '', 'Press <b>Present</b>'],
+    ] },
+    { v: '0.69', t: 'The map comes alive', items: [
+      ['compass', 'Command map', 'A 3D map of Australia with a column of cadets for each state and a light for every unit. Press one to fly in, or press Fly through and watch.', '', 'Open <b>Reports</b>, then <b>Command map</b>'],
+      ['location-dot', 'All the way down to a unit', 'See where it parades, its elements, and who runs it, with their photo and rank slide.', '', 'Press a state, an area, then a unit'],
+      ['cube', 'Atlas Experiences', 'Every map, model and story in one place, with how long each takes to arrive.', '', 'Open <b>Reports</b>, then <b>Atlas Experiences</b>'],
+      ['eye', 'A quick look at big areas', 'Activity risk now says how much there is to read before it starts. For a big area it offers a sample of 150 activities first.', '', 'Open <b>Activities</b>, then <b>Activity risk</b>'],
+    ] },
+    { v: '0.68', t: 'How risky, and is it changing', items: [
+      ['chart-column', 'Activity risk', 'The ratings on your activities’ risk assessments, before and after controls, by month, quarter or year, going back up to five years.', '', 'Open <b>Activities</b>, then <b>Activity risk</b>'],
+      ['arrow-down-short-wide', 'The hazards, ranked', 'See which come up most, which are still high after controls, and which the controls barely change.', '', 'Change <b>Rank by</b>'],
+      ['table', 'Side by side', 'Compare kinds of activity, areas and units. It prints, and opens in Excel.', '', ''],
+      ['clock', 'Stop and come back', 'Atlas reads a few risk assessments at a time from CEA, newest first. It remembers finished months, so it carries on where it left off.', '', ''],
+    ] },
+    { v: '0.67', t: 'Who’s out of date', items: [
+      ['list-check', 'See whose training has expired', 'Make a list of what people must have, such as first aid. Atlas shows what’s expired, what runs out in the next 90 days, and who’s never had it, for one unit or everything under it.', '', 'Open <b>People</b>, then <b>Training and requirements</b>'],
+      ['user-check', 'Cadets over 18', 'Who’s aging out this year, who’s on an extension, whose extension is running out, and anyone past their end date.', '', 'Open <b>People</b>, then <b>Cadets over 18</b>'],
+      ['file-lines', 'Share the totals without the names', 'Both new reports print with or without names, and open in Excel.', '', 'Press <b>PDF</b>, then untick <b>Names</b>'],
+      ['cards', 'Photo board is in the menus now', 'It was only on the Atlas Reports page before. Commander’s brief, People map and Results that didn’t go through were missing from the menus too.', '', 'Open <b>People</b> or <b>Units</b>, then <b>Photo board</b>'],
+      ['expand', 'Fill the screen', 'Maps, charts and reports have a <b>Full screen</b> button, and so does everything in Atlas Reports. Press <b>Esc</b> to leave.', '', ''],
+    ] },
+    { v: '0.66', t: 'See your people', items: [
+      ['cards', 'A photo board worth printing', 'Everyone in a unit with their photo, rank slide and position, by rank, by section or A to Z. Print it on A4, or on A3 for a wall.', '', 'Open <b>Units</b>, then <b>Photo board</b>'],
+      ['sitemap', 'A map of your people', 'Move around a unit by rank or by section. Press someone for their details, or search and it takes you to them.', '', 'Open <b>Units</b>, then <b>People map</b>'],
+      ['cube', 'Stand them up in 3D', 'One press tips the map back and everyone stands up on it. If your computer finds that hard going, it offers to go back to flat.', '', 'On the People map, press <b>3D</b>'],
+      ['image', 'Huge photos don’t hold you up', 'Some photos in CEA are 10 to 30 MB. Atlas stops those downloads early and uses the small copy inside the file, and shows you which ones need replacing.', '', ''],
+    ] },
+    { v: '0.65', t: 'Results that didn’t go through', items: [
+      ['triangle-exclamation', 'Find results that faulted', 'One list of every result CEA started and never finished, across all the activities you can see. Atlas checks each one and names the people who still need it, then takes you to CEA’s Resubmit button.', '', 'Open <b>Activities</b>, then <b>Results that didn’t go through</b>'],
+      ['users', 'Did everyone get theirs?', 'Learning track can now check a whole unit’s activities, person by person. It finds anyone whose result failed, who was never given one, or who wasn’t enrolled.', '', 'In <b>Learning track</b>, press <b>Check everyone</b>'],
+    ] },
+    { v: '0.64', t: 'Learning that makes it onto the record', items: [
+      ['award', 'Learning track', 'See what an activity taught, who came, and who still doesn’t have a result. It tells you what’s in the way, such as a roll that isn’t finished or somebody who isn’t enrolled, and takes you to the right page to fix it.', '', 'Open an activity you run, then press <b>Learning track</b>'],
+      ['list-check', 'Check before you go', 'The same page works before an activity. It lists anyone who isn’t in a learning group or isn’t enrolled, while there’s still time to sort it out.', '', 'Try it on something you have coming up'],
+      ['circle-question', 'Results nobody gave', 'Look back over a unit’s activities and find the ones that finished without the learning being awarded.', '', 'Open <b>Activities</b>, then <b>Learning track</b>'],
+    ] },
+    { v: '0.63', t: 'Everything Atlas does, in one place', items: [
+      ['compass', 'Atlas tools', 'One page with every tool you can use, grouped by what you’re trying to do, such as running an activity or looking after your unit. You only see what your role lets you use.', '', 'Press your name at the top right, then <b>Atlas tools</b>'],
+      ['print', 'The same buttons everywhere', 'Every tool now has its Excel and PDF buttons in the same spot, with the same names.', '', 'Look at the top right of any tool'],
+      ['flag', 'Your unit stays picked', 'Choose a unit in one tool and the next tool starts with it too, until you refresh CEA.', '', 'Try it in <b>Turning 18</b>, then <b>Who holds what</b>'],
+    ] },
+    { v: '0.62', t: 'Your cadets on the map', items: [
+      ['compass', 'A command report', 'Head counts drawn on a map of Australia, with places filled, unit sizes, ranks and more. Show it full screen, or keep it as a PDF or a PowerPoint you can edit, with a script to read out. It’s for people whose CEA menu has the strength report.', '', 'Open <b>Reports</b>, then <b>Atlas builder</b>, then <b>Command report</b>'],
+    ] },
     { v: '0.61', t: 'Who’s in every position', items: [
-      ['users', 'A position report, for system admins', 'Every cadet force position in one place: how full each region is, which are empty, and any with more than one person in them. It prints, and opens in Excel.', '', 'Open <b>Toolbox</b>, then <b>Position report</b>'],
+      ['users', 'A position report, for system admins', 'Every cadet force position in one place: how full each region is, which are empty, and any with more than one person in them. It prints, and opens in Excel.', '', 'Open <b>More</b>, then <b>Position report</b>'],
     ] },
     { v: '0.60', t: 'Find the page you need', items: [
       ['magnifying-glass', 'Find knows more of CEA', 'Type “emergency contacts”, “parade address” or “mark roll” and Find lists that part, on whatever you have open or on your own record or unit. It only lists what CEA lets you open, and it lists how-to guides too.', '', 'Press <b>Find</b> at the top, or Ctrl K'],
-      ['inbox', 'CEA’s emails and page text, for system admins', 'CEA keeps them in several places, under code names. They’re now in one list, with plain names, a preview and when each was last changed.', '', 'Open <b>Toolbox</b>, then <b>Emails and wording</b>'],
+      ['inbox', 'CEA’s emails and page text, for system admins', 'CEA keeps them in several places, under code names. They’re now in one list, with plain names, a preview and when each was last changed.', '', 'Open <b>More</b>, then <b>Emails and wording</b>'],
     ] },
     { v: '0.59', t: 'Reports that fill the screen', items: [
       ['chart-column', 'Reports use the whole width', 'CEA’s reports now grow to the edges of the box, whatever size your screen is.', '', 'For a smaller one, pick <b>Page size</b> above the report'],
       ['users', 'Your role, set when you sign in', 'If you hold more than one role, Atlas asks which one CEA’s older pages should use. It remembers, and tells you next time if it worked.', '', 'Look at the bottom right after you sign in'],
       ['shirt', 'A better unit list on uniform orders', 'Type part of a unit’s name to find it, instead of scrolling through a long plain list.', '', 'Open <b>Logistics</b>, then uniform orders'],
-      ['compass', 'A map of CEA, for system admins', 'Every page CEA has, drawn as a tree. Move around it, search it, and see how to get to each page.', '', 'Open <b>Toolbox</b>, then <b>CEA map</b>'],
-      ['calendar-days', 'Leave pages, for system admins', 'CEA has pages for time away that its menus don’t link to. The toolbox now lists them, with a note that leave looks turned off.', '', 'Open <b>Toolbox</b>, then <b>All of Toolbox</b>'],
+      ['compass', 'A map of CEA, for system admins', 'Every page CEA has, drawn as a tree. Move around it, search it, and see how to get to each page.', '', 'Open <b>More</b>, then <b>CEA map</b>'],
+      ['calendar-days', 'Leave pages, for system admins', 'CEA has pages for time away that its menus don’t link to. The toolbox now lists them, with a note that leave looks turned off.', '', 'Open <b>More</b>, then <b>All of the toolbox</b>'],
     ] },
     { v: '0.58', t: 'Logistics', items: [
       ['boxes-stacked', 'Uniforms and stores in one place', 'Uniform orders first, then assets, ICT assets, firearms and facilities. Each page has a name that says what it’s for.', 'lgn', 'Press <b>Logistics</b> at the top of any page'],
@@ -38,7 +147,7 @@
       ['clock', 'Payments that got stuck', 'For staff. Claims still waiting on someone, longest wait first.', '', 'Open <b>Atlas builder</b> from Reports'],
     ] },
     { v: '0.54', t: 'Every role on one map', items: [
-      ['table', 'Role map', 'For system admins. What every role can do in CEA and on the older pages, side by side.', 'rmn', 'Open <b>Toolbox</b>, then <b>Role map</b>'],
+      ['table', 'Role map', 'For system admins. What every role can do in CEA and on the older pages, side by side.', 'rmn', 'Open <b>More</b>, then <b>Role map</b>'],
       ['coins', 'Roles by CVP tier', 'Which roles get each tier, which have none set, and what changes soon.', 'cvn', 'Open <b>Role map</b>, then <b>CVP tiers</b>'],
       ['magnifying-glass', 'Worth a look', 'Roles that do the same thing, roles that do nothing, and permissions nobody uses.', 'wln', 'Open <b>Role map</b>, then <b>Worth a look</b>'],
     ] },
@@ -141,7 +250,7 @@
       ['list-check', 'Look for more than CEA does', 'Add up to four courses or qualifications your unit cares about, and see who has them. When you’ve decided, one button takes you to CEA to promote them.'],
     ] },
     { v: '0.34', t: 'Uniform orders, by size', items: [
-      ['boxes-stacked', 'See an order at a glance', 'Every size is a tag, in order, with how many were asked for and how many are in. A line across the top shows how far the order has got.', 'tags', 'Open <b>All pages</b>, then <b>Organisation</b>, <b>Uniforms</b> and <b>View</b>'],
+      ['boxes-stacked', 'See an order at a glance', 'Every size is a tag, in order, with how many were asked for and how many are in. A line across the top shows how far the order has got.', 'tags', 'Open <b>Logistics</b>, then <b>Uniform orders</b>'],
       ['magnifying-glass', 'Find the right order', 'Pick a stage, or type part of a unit’s name. Press a size for its notes, or copy the lot into a spreadsheet.'],
       ['bars', 'Tasks as a list', 'If you’d rather see your tasks in columns, press the list button beside To do, On hold and Completed. Sort by any heading. Atlas remembers which one you like.'],
     ] },
@@ -156,7 +265,7 @@
       ['coins', 'Volunteer days in a few taps', 'Endorse everyone, or only supervisors, and watch the days add up.'],
     ] },
     { v: '0.31', t: 'A front page for every section', items: [
-      ['coins', 'See how the money moves', 'Cashbook opens on a drawing: an invoice is paid by a receipt, receipts go to the bank together, and everything is checked at the end. Press any step to open it.', 'flow', 'Open <b>All pages</b>, then <b>Organisation</b>, <b>Cashbook</b> and <b>All of Cashbook</b>'],
+      ['coins', 'See how the money moves', 'Cashbook opens on a drawing: an invoice is paid by a receipt, receipts go to the bank together, and everything is checked at the end. Press any step to open it.', 'flow', 'Open <b>Units</b>, then <b>Cashbook</b>'],
       ['flag', 'Your unit comes first', 'Units opens with your own parade night, place and phone number, and a box to find any other unit. Learning opens with yours, and People with a search.'],
       ['circle-info', 'What each page is for', 'The pages people use most have a picture and a plain line on what they do. Everything else in CEA’s menu is listed underneath.'],
     ] },
@@ -238,6 +347,33 @@
       ['chart-column', 'One bar for every report', 'Pages, finding, size, full screen and exports, all in one place.'],
       ['table', 'Table view', 'Read a report as a table you can sort and filter.'],
     ] },
+  ];
+
+  // Someone who's many versions behind gets this instead of a page for each one: the few things worth knowing, by who they're for.
+  // The number is the version it came in, so only what's new to them is shown.
+  const SHORT = [
+    ['For everyone', [
+      ['0.81', 'plus', 'Start something', 'Buttons in each menu for the jobs people do most, such as New activity or New Sentinel report.', 'Press the arrow beside <b>Activities</b>'],
+      ['0.71', 'bars', 'Shorter menus', 'The headings are the same, with fewer links under them. Everything else is one press away.', 'Press <b>Everything in…</b> at the foot of a menu'],
+      ['0.78', 'circle-check', 'Am I current?', 'What’s run out, what runs out next and what’s fine, from your own record.', 'Open <b>Learning</b>, then <b>Am I current?</b>'],
+    ]],
+    ['For cadets', [
+      ['0.72', 'compass', 'My next steps', 'Forms to get signed, activities you can join and training to finish, on one page.', 'Press <b>See my next steps</b> on Home'],
+      ['0.72', 'pen', 'Consent forms in three steps', 'Get the form, get it signed, send it in. A clear photo of it is fine.', 'Open <b>My next steps</b>'],
+    ]],
+    ['For unit staff', [
+      ['0.64', 'award', 'Learning track', 'What an activity taught, who still needs a result, and results that didn’t go through.', 'Open <b>Activities</b>, then <b>Learning track</b>'],
+      ['0.66', 'cards', 'Photo board and People map', 'Everyone in the unit with their photo and rank, to print or move around.', 'Open <b>Units</b>, then <b>People and photos</b>'],
+      ['0.67', 'list-check', 'Who’s current', 'Whose training has expired, whose is about to, and who’s never had it.', 'Open <b>People</b>, then <b>Who’s current</b>'],
+      ['0.73', 'image', 'Activity flyers', 'A poster with a code to scan, so cadets can put their name down from a phone.', 'Open an activity and press <b>Flyer</b>'],
+      ['0.70', 'timeline', 'Unit over time', 'Parade nights, activities and who’s led the unit, year by year.', 'Open <b>Reports</b>, then <b>Unit over time</b>'],
+      ['0.75', 'clipboard-check', 'A clearer Sentinel form', 'All the steps down the side, with the one you’re on marked.', 'Open <b>People</b>, then <b>New Sentinel report</b>'],
+    ]],
+    ['For headquarters', [
+      ['0.69', 'cube', 'Command map', 'Australia in 3D. Fly from a state to a region to a single unit.', 'Open <b>Reports</b>, then <b>Command map</b>'],
+      ['0.68', 'triangle-exclamation', 'Risk and Sentinel trends', 'How risky activities are before and after controls, and WHS events over time.', 'Open <b>Reports</b>, then <b>Activity risk</b> or <b>Sentinel trends</b>'],
+      ['0.80', 'users', 'Joining, leaving and strength', 'Who came and went, how long people stay, and strength split any way you like.', 'Open <b>Reports</b>, then <b>Joining and leaving</b>'],
+    ]],
   ];
 
   const A = window.__aacCea, root = document.documentElement, NS = 'http://www.w3.org/2000/svg';

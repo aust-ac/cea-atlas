@@ -245,6 +245,10 @@ footer{position:relative;margin-top:130px;background:var(--frame);color:#fff;fon
 @media (prefers-reduced-motion:reduce){.rkx img{animation:none!important}}
 /* Logistics: shirts on a rail */
 .lgx{position:relative;display:flex;justify-content:space-between;align-items:flex-start;width:86%;margin:auto;padding-top:22px;height:96px}.lgx::before{content:"";position:absolute;left:-4%;right:-4%;top:10px;height:4px;border-radius:2px;background:currentColor;opacity:.55}.lgx i{flex:none;width:14%;aspect-ratio:1/1.05;clip-path:polygon(28% 0,38% 13%,50% 17%,62% 13%,72% 0,100% 17%,91% 45%,79% 40%,79% 100%,21% 100%,21% 40%,9% 45%,0 17%);background:#3f6fb5;transform-origin:50% -20px;animation:lgx 2.4s ease-out both}.lgx i:nth-child(3n+2){background:#e0a93b}.lgx i:nth-child(4n){background:#8797ab}@keyframes lgx{0%{rotate:-14deg}35%{rotate:9deg}65%{rotate:-4deg}to{rotate:0deg}}@media (prefers-reduced-motion:reduce){.lgx i{animation:none}}
+/* The short version, for someone many versions behind */
+.grp{padding-bottom:52px}.grp h2{font-size:clamp(32px,3.6vw,44px);margin-bottom:20px}.grp .small{grid-column:span 2}.grp .small:first-child:nth-last-child(2),.grp .small:first-child:nth-last-child(2)+.small{grid-column:span 3}.more+.more{margin-top:14px}
+@media (min-width:1060px){main:has(>.grp) .more>summary{margin-left:0}}
+@media (max-width:800px){.grp .small{grid-column:1/-1!important}}
 
 /* The website's own parts. The rest is the extension's What's new page, copied by tools/news.py. */
 .mast a{color:inherit;text-decoration:none;display:inherit;align-items:inherit;gap:inherit}
