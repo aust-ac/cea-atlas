@@ -54,7 +54,7 @@
   <div class="hero-bg" aria-hidden="true"><span class="c1"></span><span class="c2"></span><span class="glow"></span></div>
   <div class="wrap hero-main">
     <div class="hero-copy">
-      <a class="pill" href="changelog.html" id="pill"><span class="pill-v" id="pill-v">New</span><span id="pill-t">Steadier when your connection drops, and 20 versions of new reports</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="pill" href="changelog.html" id="pill"><span class="pill-v" id="pill-v">New</span><span id="pill-t">Health brief, and CEA’s report bar fixed</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
       <h1><span class="l1">A clearer way</span> <span class="l2">around <em>CEA</em></span></h1>
       <p class="lede">CEA Atlas is a browser extension that gives the Cadet Enterprise Application clearer, faster screens. CEA still runs underneath: it signs you in, decides what you can see, checks what you type and saves it.</p>
       <div class="get">
@@ -607,6 +607,11 @@
       <p class="intro">After each update, CEA Atlas opens a short What's new page of its own, once. The full list of changes for every version is on the <a href="changelog.html">What's new page</a>.</p>
       <div class="news">
         <article class="nv reveal">
+          <span class="vb">0.83</span>
+          <h3>Health brief</h3>
+          <p>CEA's health conditions report sorted out, for people CEA already lets run it: one entry for each person, most serious first, with a medication list and a sheet for the kitchen. Nothing is kept.</p>
+        </article>
+        <article class="nv reveal">
           <span class="vb">0.82</span>
           <h3>Steadier when things go wrong</h3>
           <p>If your connection drops for a moment, Atlas waits for it to come back instead of letting CEA sign you out, and what you've typed stays on the page. Pages print properly, too.</p>
@@ -615,11 +620,6 @@
           <span class="vb">0.81</span>
           <h3>Start something</h3>
           <p>Each menu has buttons for the jobs people do most, like a new activity or printing a roll. You only see the ones CEA lets you do.</p>
-        </article>
-        <article class="nv reveal">
-          <span class="vb">0.80</span>
-          <h3>Joining and leaving</h3>
-          <p>How many people joined and left, by month, quarter or year, for up to ten years, and how long people stay. Keep it as a PDF or in Excel.</p>
         </article>
       </div>
       <p class="more"><a class="btn btn-soft" href="changelog.html">See every change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></p>
@@ -639,7 +639,7 @@
           <li>Pictures use made-up people and units</li>
         </ul>
         <p class="guide-acts"><a class="btn btn-main" href="download/welcome-to-cea-atlas.pdf" download>Download the guide <small>PDF, 2.8 MB</small></a> <a class="btn btn-soft" href="download/welcome-to-cea-atlas.pdf" target="_blank" rel="noopener">Open it in the browser</a></p>
-        <p class="guide-note" id="guide-note" hidden>The guide recommends the Chrome Web Store, which has version <span id="guide-store"></span> for now. The newest version, <span id="guide-new"></span>, is in the <a href="#install">zip</a>, so some things in the guide aren't in the store version yet.</p>
+        <p class="guide-note" id="guide-note" data-guide="0.82.0" hidden>The guide recommends the Chrome Web Store, which has version <span id="guide-store"></span> for now. The newest version, <span id="guide-new"></span>, is in the <a href="#install">zip</a>, so some things in the guide aren't in the store version yet.</p>
       </div>
     </div>
   </section>
@@ -1085,7 +1085,7 @@
 })();
 </script>
 <script>(()=>{const S=window.SITE||{},n=document.getElementById('guide-note');if(!S.storeVersion||!n)return;
-fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{const a=S.storeVersion.split('.').map(Number),b=String(j.version).split('.').map(Number);let newer=false;for(let i=0;i<3;i++)if((b[i]||0)!==(a[i]||0)){newer=(b[i]||0)>(a[i]||0);break}
+fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{const a=S.storeVersion.split('.').map(Number),b=String(n.dataset.guide).split('.').map(Number);let newer=false;for(let i=0;i<3;i++)if((b[i]||0)!==(a[i]||0)){newer=(b[i]||0)>(a[i]||0);break}
 if(!newer)return;document.getElementById('guide-store').textContent=S.storeVersion;document.getElementById('guide-new').textContent=j.version;n.hidden=false}).catch(()=>{})})()</script>
 </body>
 </html>

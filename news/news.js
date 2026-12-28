@@ -7,6 +7,11 @@
 (() => {
   'use strict';
   const NEWS = [
+    { v: '0.83', t: 'Health brief', items: [
+      ['users', 'One entry for each person', 'CEA’s health conditions report, sorted out: each person’s conditions, medication and dietary needs together, with the most serious first.', '', 'Open <b>Reports</b>, then <b>Atlas Reports</b>, then <b>Health brief</b>'],
+      ['list-check', 'Lists for the day', 'A medication list that starts with people who don’t self-medicate, and a kitchen sheet with food needs and allergies only.', '', 'Press <b>Medication list</b> or <b>For the kitchen</b>'],
+      ['table', 'Report buttons back in one row', 'The bar above every CEA report had stretched into a tall block with a black box in it. That’s fixed.', '', ''],
+    ] },
     { v: '0.82', t: 'Steadier when things go wrong', items: [
       ['wifi', 'A dropped connection won’t sign you out', 'CEA signs you out if the Wi-Fi blinks. Atlas now waits for it to come back, and what you’ve typed stays on the page.', '', ''],
       ['print', 'Pages print properly', 'Print any page and you get its words and tables in ink on white, without the menus, search boxes or blank sheets.', '', 'Press <b>Ctrl</b> and <b>P</b>'],
@@ -362,6 +367,7 @@
       ['0.72', 'pen', 'Consent forms in three steps', 'Get the form, get it signed, send it in. A clear photo of it is fine.', 'Open <b>My next steps</b>'],
     ]],
     ['For unit staff', [
+      ['0.83', 'clipboard-check', 'Health brief', 'Conditions, medication and dietary needs, one entry for each person, with a sheet for the kitchen.', 'Open <b>Atlas Reports</b>, then <b>Health brief</b>'],
       ['0.64', 'award', 'Learning track', 'What an activity taught, who still needs a result, and results that didn’t go through.', 'Open <b>Activities</b>, then <b>Learning track</b>'],
       ['0.66', 'cards', 'Photo board and People map', 'Everyone in the unit with their photo and rank, to print or move around.', 'Open <b>Units</b>, then <b>People and photos</b>'],
       ['0.67', 'list-check', 'Who’s current', 'Whose training has expired, whose is about to, and who’s never had it.', 'Open <b>People</b>, then <b>Who’s current</b>'],
